@@ -1,5 +1,5 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
+//using UnityEngine.InputSystem;
 
 [System.Serializable]
 public class StepTarget
@@ -27,6 +27,6 @@ public class StageProgress : MonoBehaviour
     //해골 처리 대신 k키
     private void Update()
     {
-        if(Keyboard.current.kKey.wasPressedThisFrame) Advance();
+        //if(Keyboard.current.kKey.wasPressedThisFrame) Advance();
     }
 }

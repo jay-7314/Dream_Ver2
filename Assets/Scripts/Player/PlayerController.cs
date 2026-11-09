@@ -1,3 +1,4 @@
+using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -17,6 +18,11 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float dashTime = 0.15f;
     [SerializeField] private float dashCooldown = 0.5f;
     [SerializeField] private float jumpLockTime = 0.15f;
+    [SerializeField] float attackTime = 0.35f;
+    [SerializeField] Transform attackPoint;
+    [SerializeField] Vector2 attackSize = new Vector2(1.2f, 1f);
+    [SerializeField] LayerMask enemyLayer;
+    [SerializeField] int attackDamage = 1;
 
     private float jumpLockTimer;
     private float dashTimer;
@@ -33,6 +39,7 @@ public class PlayerController : MonoBehaviour
     private bool isGround;
     bool inputLocked;
     Animator anim;
+    float attackTimer;
     #endregion
 
     private void Awake()
@@ -92,6 +99,18 @@ public class PlayerController : MonoBehaviour
             jumpBufferCounter = 0f;
             jumpLockTimer = jumpLockTime;
         }
+        anim.SetBool("isGround", isGround);
+        anim.SetFloat("yVelocity", rb.linearVelocity.y);
+        anim.SetBool("isDashing", dashTimer > 0f);
+
+        attackTimer -= Time.deltaTime;
+        if (!inputLocked && kb.jKey.wasPressedThisFrame && dashTimer <= 0f && attackTimer <= 0f)
+        {
+            anim.SetInteger("attackType", Random.Range(0,2));
+            anim.SetTrigger("attack");
+            attackTimer = attackTime;
+        }
+        anim.SetBool("isAttacking", attackTimer > 0f);
     }
 
     private void FixedUpdate()
@@ -140,5 +159,22 @@ public class PlayerController : MonoBehaviour
     {
         rb.position = position;
         rb.linearVelocity = Vector2.zero;
+    }
+
+    public void OnAttackHit()
+    {
+        Collider2D[] hits = Physics2D.OverlapBoxAll(attackPoint.position, attackSize, 0f, enemyLayer);
+        foreach(Collider2D h in hits)
+        {
+            Health hp = h.GetComponent<Health>();
+            if (hp != null) hp.TakeDamage(attackDamage);
+        }
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        if (attackPoint == null) return;
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireCube(attackPoint.position, attackSize);
     }
 }
