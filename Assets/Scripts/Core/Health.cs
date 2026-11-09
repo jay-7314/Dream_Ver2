@@ -6,6 +6,7 @@ public class Health : MonoBehaviour
 {
     [SerializeField] int maxHealth = 3;
     public UnityEvent onDied;
+    public UnityEvent onDamaged;
 
     int current;
     bool dead;
@@ -21,6 +22,8 @@ public class Health : MonoBehaviour
 
         current -= amount;
         Debug.Log($"{name} 체력 {current} / {maxHealth}");
+        onDamaged.Invoke();
+
         if(current <= 0)
         {
             dead = true;
