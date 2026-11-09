@@ -3,7 +3,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
-    #region √ ±‚ ∫Øºˆ º≥¡§
+    #region Ï¥àÍ∏∞ Î≥ÄÏàò ÏÑ§Ï†ï
     [SerializeField] private float moveSpeed = 6f;
     [SerializeField] private Transform groundCheck;
     [SerializeField] private float groundCheckRadius = 0.1f;
@@ -31,6 +31,8 @@ public class PlayerController : MonoBehaviour
     private Rigidbody2D rb;
     private float moveInput;
     private bool isGround;
+    bool inputLocked;
+    Animator anim;
     #endregion
 
     private void Awake()
@@ -38,6 +40,7 @@ public class PlayerController : MonoBehaviour
         col = GetComponent<CapsuleCollider2D>();
         rb = GetComponent<Rigidbody2D>();
         defaultGravity = rb.gravityScale;
+        anim = GetComponent<Animator>();
     }
 
     private void Update()
@@ -45,32 +48,43 @@ public class PlayerController : MonoBehaviour
         var kb = Keyboard.current;
         if (kb == null) return;
 
+        // 1) Ïù¥Îèô ÏûÖÎ†•
         moveInput = 0f;
-        if (kb.aKey.isPressed) moveInput -= 1f;
-        if (kb.dKey.isPressed) moveInput += 1f;
-
-        if (moveInput != 0f) facing = moveInput;
-
-        dashCooldownCounter -= Time.deltaTime;
-        if (kb.leftShiftKey.wasPressedThisFrame && dashCooldownCounter <= 0f && dashTimer <= 0f)
+        if (!inputLocked)
         {
-            dashRequested = true;
+            if (kb.aKey.isPressed) moveInput -= 1f;
+            if (kb.dKey.isPressed) moveInput += 1f;
         }
+        if (moveInput != 0f) facing = moveInput;
+        anim.SetBool("isMoving", moveInput != 0);
+        Vector3 s = transform.localScale;
+        s.x = Mathf.Abs(s.x) * facing;
+        transform.localScale = s;
 
+
+        // 2) ÎåÄÏãú ÏûÖÎ†•
+        dashCooldownCounter -= Time.deltaTime;
+        if (!inputLocked && kb.leftShiftKey.wasPressedThisFrame && dashCooldownCounter <= 0f && dashTimer <= 0f)
+            dashRequested = true;
+
+        // 3) ÎïÖ ÌåêÏ†ï
         bool grounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
         if (grounded != isGround)
         {
             isGround = grounded;
-            Debug.Log(isGround ? "∂•ø° ¥Í¿Ω" : "∞¯¡ﬂ");
+            Debug.Log(isGround ? "ÎïÖÏóê ÎãøÏùå" : "Í≥µÏ§ë");
         }
 
-        jumpLockTime -= Time.deltaTime;
-        if (grounded && jumpLockTimer <= 0.1f) coyoteCounter = coyoteTime;
+        // 4) ÏΩîÏöîÌÖå ÌÉÄÏù¥Î®∏
+        jumpLockTimer -= Time.deltaTime;
+        if (grounded && jumpLockTimer <= 0f) coyoteCounter = coyoteTime;
         else coyoteCounter -= Time.deltaTime;
 
-        if (kb.spaceKey.wasPressedThisFrame) jumpBufferCounter = jumpBufferTime;
+        // 5) Ï†êÌîÑ Î≤ÑÌçº
+        if (!inputLocked && kb.spaceKey.wasPressedThisFrame) jumpBufferCounter = jumpBufferTime;
         else jumpBufferCounter -= Time.deltaTime;
 
+        // 6) Ï†êÌîÑ ÌåêÏ†ï
         if (coyoteCounter > 0f && jumpBufferCounter > 0f)
         {
             jumpRequested = true;
@@ -111,4 +125,20 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    public void SetInputLocked(bool locked)
+    {
+        inputLocked = locked;
+        if (locked)
+        {
+            moveInput = 0f;
+            dashRequested = false;
+            jumpBufferCounter = 0f;
+        }
+    }
+
+    public void Respawn(Vector2 position)
+    {
+        rb.position = position;
+        rb.linearVelocity = Vector2.zero;
+    }
 }

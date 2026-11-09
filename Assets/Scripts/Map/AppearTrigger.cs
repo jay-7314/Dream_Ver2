@@ -1,0 +1,22 @@
+using UnityEngine;
+
+public class AppearTrigger : MonoBehaviour
+{
+    [SerializeField] private GameObject[] targets;
+    [SerializeField] DialogueUI dialogue;
+
+    private bool used;
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (used || !other.CompareTag("Player")) return;
+        used = true;
+
+        Debug.Log("구역에 들어옴");
+        foreach(GameObject t in targets)
+        {
+            t.SetActive(true);
+        }
+        if (dialogue != null) dialogue.Play();
+    }
+}
