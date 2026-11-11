@@ -4317,6 +4317,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1279239066}
+  - {fileID: 1128066139}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &670465418
@@ -4442,13 +4443,13 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 670465415}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7cd32c6f9c8bbf5468ffe071231b0078, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyChase
   player: {fileID: 874129759}
-  moveSpeed: 2
+  moveSpeed: 1.5
   detectRange: 3
   stopRange: 0.6
   groundLayer:
@@ -4456,8 +4457,20 @@ MonoBehaviour:
     m_Bits: 64
   ledgeOffset: 0.2
   ledgeRayLength: 0.92
-  patrolRange: 4
+  patrolRange: 2
   spriteFacing: 1
+  walkTimeMin: 3
+  walkTimeMax: 5
+  idleTimeMin: 1
+  idleTimeMax: 2
+  attackTime: 0.5
+  attackCooldown: 0.5
+  attackPoint: {fileID: 1128066139}
+  attackSize: {x: 1.2, y: 1}
+  playerLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  attackDamage: 1
 --- !u!50 &670465422
 Rigidbody2D:
   serializedVersion: 5
@@ -4545,6 +4558,7 @@ GameObject:
   - component: {fileID: 874129760}
   - component: {fileID: 874129761}
   - component: {fileID: 874129762}
+  - component: {fileID: 874129763}
   m_Layer: 7
   m_Name: Player
   m_TagString: Player
@@ -4761,6 +4775,25 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &874129763
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 874129755}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5df2de5617158b499af6894e4e10834, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  maxHealth: 5
+  onDied:
+    m_PersistentCalls:
+      m_Calls: []
+  onDamaged:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1079146186
 GameObject:
   m_ObjectHideFlags: 0
@@ -4840,6 +4873,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1128066138
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1128066139}
+  m_Layer: 8
+  m_Name: AttackPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1128066139
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1128066138}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.394, y: -0.037, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 670465417}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1267342096
 GameObject:
   m_ObjectHideFlags: 0
@@ -4881,6 +4945,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1279239066}
   - component: {fileID: 1279239065}
+  - component: {fileID: 1279239067}
+  - component: {fileID: 1279239068}
   m_Layer: 8
   m_Name: Visual
   m_TagString: Untagged
@@ -4962,6 +5028,40 @@ Transform:
   m_Children: []
   m_Father: {fileID: 670465417}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &1279239067
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1279239064}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: b4f5c966d5940de4798c535543b7990a, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1279239068
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1279239064}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97d901a891857524caa43d3fad18c918, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAnimEvents
 --- !u!1 &1406526255
 GameObject:
   m_ObjectHideFlags: 0

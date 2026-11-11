@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Rendering;
 
 public class EnemyChase : MonoBehaviour
 {
@@ -11,21 +12,48 @@ public class EnemyChase : MonoBehaviour
     [SerializeField] float ledgeRayLength = 0.5f;
     [SerializeField] float patrolRange = 4f;
     [SerializeField] float spriteFacing = 1f;   // 원본 스프라이트가 오른쪽을 보면 1, 왼쪽이면 -1
+    [SerializeField] float walkTimeMin = 3f;
+    [SerializeField] float walkTimeMax = 5f;
+    [SerializeField] float idleTimeMin = 1f;
+    [SerializeField] float idleTimeMax = 2f;
+    [SerializeField] float attackTime = 0.8f;
+    [SerializeField] float attackCooldown = 1.5f;
+    [SerializeField] Transform attackPoint;
+    [SerializeField] Vector2 attackSize = new Vector2(1.2f, 1f);
+    [SerializeField] LayerMask playerLayer;
+    [SerializeField] int attackDamage = 1;
 
+    float attackTimer;
+    float cooldownTimer;
     float startX;
     float patroDir = 1f;
     Rigidbody2D rb;
     Collider2D col;
+    Animator anim;
+    float patrolTimer;
+    bool patrolPausing;
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         col = GetComponent<Collider2D>();
         startX = col.bounds.center.x;
+        anim = GetComponentInChildren<Animator>();
+        patrolTimer = Random.Range(walkTimeMin, walkTimeMax);
     }
 
     private void FixedUpdate()
     {
+        cooldownTimer -= Time.fixedDeltaTime;
+
+        if (attackTimer > 0f)
+        {
+            attackTimer -= Time.fixedDeltaTime;
+            anim.SetBool("isMoving", false);
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+            return;
+        }
+
         float dx = player.position.x - col.bounds.center.x;
         float dist = Mathf.Abs(dx);
 
@@ -34,22 +62,44 @@ public class EnemyChase : MonoBehaviour
 
         if (dist <= detectRange)
         {
-            // 추격: 멈춰 있어도 플레이어를 바라본다
+            // 추적: 쉬지 않는다
+            patrolPausing = false;
+            patrolTimer = Random.Range(walkTimeMin, walkTimeMax);
+
             face = Mathf.Sign(dx);
             if (dist > stopRange) dir = face;
+            if (dist <= stopRange && cooldownTimer <= 0f)
+            {
+                attackTimer = attackTime;
+                cooldownTimer = attackCooldown;
+                anim.SetTrigger("attack");
+            }
             if (dir != 0f && !HasGroundAgead(dir)) dir = 0f;
         }
         else
         {
-            // 순찰: 정찰 범위 끝이나 절벽에서 유턴
+            // 순찰: 걷기 <-> 쉬기 전환
+            patrolTimer -= Time.fixedDeltaTime;
+            if (patrolTimer <= 0f)
+            {
+                patrolPausing = !patrolPausing;
+                patrolTimer = patrolPausing
+                    ? Random.Range(idleTimeMin, idleTimeMax)
+                    : Random.Range(walkTimeMin, walkTimeMax);
+            }
+
+            // 정찰 범위 끝이나 절벽에서 유턴
             float fromStart = col.bounds.center.x - startX;
             if (fromStart >= patrolRange) patroDir = -1f;
             else if (fromStart <= -patrolRange) patroDir = 1f;
 
             if (!HasGroundAgead(patroDir)) patroDir = -patroDir;
-            dir = patroDir;
+
+            dir = patrolPausing ? 0f : patroDir;
             face = patroDir;
         }
+
+        anim.SetBool("isMoving", dir != 0f);
 
         // 바라보는 방향으로 뒤집기
         Vector3 s = transform.localScale;
@@ -66,4 +116,23 @@ public class EnemyChase : MonoBehaviour
         Debug.DrawRay(origin, Vector2.down * ledgeRayLength, Color.red);
         return Physics2D.Raycast(origin, Vector2.down, ledgeRayLength, groundLayer);
     }
+
+    public void OnAttackHit()
+    {
+        Collider2D[] hits = Physics2D.OverlapBoxAll(attackPoint.position, attackSize, 0f, playerLayer);
+        foreach(Collider2D h in hits)
+        {
+            if (!h.CompareTag("Player")) return;
+
+            Health hp = h.GetComponent<Health>();
+            if (hp != null) hp.TakeDamage(attackDamage);
+        }
+    }
+    void OnDrawGizmosSelected()
+    {
+        if (attackPoint == null) return;
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireCube(attackPoint.position, attackSize);
+    }
+
 }
