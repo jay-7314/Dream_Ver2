@@ -16,4 +16,9 @@ public class HealthBarUI : MonoBehaviour
             label.text = $"{Mathf.Max(0, target.Current)} / {target.Max}";
         }
     }
+
+    public void Setup(Health h)
+    {
+        target = h;
+    }
 }
