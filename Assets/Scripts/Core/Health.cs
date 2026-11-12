@@ -1,24 +1,32 @@
-using UnityEditor.Experimental;
 using UnityEngine;
 using UnityEngine.Events;
 
 public class Health : MonoBehaviour
 {
     [SerializeField] int maxHealth = 3;
+    [SerializeField] float invincibleTime = 0f;
+
     public UnityEvent onDied;
     public UnityEvent onDamaged;
 
     int current;
     bool dead;
+    float invincibleUntil;
+
+    public int Current => current;
+    public int Max => maxHealth;
 
     private void Awake()
     {
         current = maxHealth;
     }
 
-    public void TakeDamage(int amount)
+    public bool TakeDamage(int amount)
     {
-        if (dead) return;
+        if (dead) return false;
+
+        if (Time.time < invincibleUntil) return false;
+        invincibleUntil = Time.time + invincibleTime;
 
         current -= amount;
         Debug.Log($"{name} 체력 {current} / {maxHealth}");
@@ -29,5 +37,12 @@ public class Health : MonoBehaviour
             dead = true;
             onDied.Invoke();
         }
+        return true;
+    }
+
+    public void ResetHealth()
+    {
+        current = maxHealth;
+        dead = false;
     }
 }

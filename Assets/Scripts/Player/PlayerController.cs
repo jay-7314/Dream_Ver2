@@ -1,4 +1,3 @@
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -40,6 +39,7 @@ public class PlayerController : MonoBehaviour
     bool inputLocked;
     Animator anim;
     float attackTimer;
+    float knockbackTimer;
     #endregion
 
     private void Awake()
@@ -52,27 +52,32 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
+        knockbackTimer -= Time.deltaTime;
         var kb = Keyboard.current;
         if (kb == null) return;
 
-        // 1) 이동 입력
-        moveInput = 0f;
-        if (!inputLocked)
+        if (knockbackTimer <= 0f)
         {
-            if (kb.aKey.isPressed) moveInput -= 1f;
-            if (kb.dKey.isPressed) moveInput += 1f;
+            // 1) 이동 입력
+            moveInput = 0f;
+            if (!inputLocked)
+            {
+                if (kb.aKey.isPressed) moveInput -= 1f;
+                if (kb.dKey.isPressed) moveInput += 1f;
+            }
+            if (moveInput != 0f) facing = moveInput;
+            anim.SetBool("isMoving", moveInput != 0);
+            Vector3 s = transform.localScale;
+            s.x = Mathf.Abs(s.x) * facing;
+            transform.localScale = s;
+
+
+            // 2) 대시 입력
+            dashCooldownCounter -= Time.deltaTime;
+            if (!inputLocked && kb.leftShiftKey.wasPressedThisFrame && dashCooldownCounter <= 0f && dashTimer <= 0f)
+                dashRequested = true;
         }
-        if (moveInput != 0f) facing = moveInput;
-        anim.SetBool("isMoving", moveInput != 0);
-        Vector3 s = transform.localScale;
-        s.x = Mathf.Abs(s.x) * facing;
-        transform.localScale = s;
 
-
-        // 2) 대시 입력
-        dashCooldownCounter -= Time.deltaTime;
-        if (!inputLocked && kb.leftShiftKey.wasPressedThisFrame && dashCooldownCounter <= 0f && dashTimer <= 0f)
-            dashRequested = true;
 
         // 3) 땅 판정
         bool grounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
@@ -106,7 +111,7 @@ public class PlayerController : MonoBehaviour
         attackTimer -= Time.deltaTime;
         if (!inputLocked && kb.jKey.wasPressedThisFrame && dashTimer <= 0f && attackTimer <= 0f)
         {
-            anim.SetInteger("attackType", Random.Range(0,2));
+            anim.SetInteger("attackType", Random.Range(0, 2));
             anim.SetTrigger("attack");
             attackTimer = attackTime;
         }
@@ -115,6 +120,7 @@ public class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (knockbackTimer > 0f) return;
         if (dashRequested)
         {
             dashRequested = false;
@@ -164,11 +170,22 @@ public class PlayerController : MonoBehaviour
     public void OnAttackHit()
     {
         Collider2D[] hits = Physics2D.OverlapBoxAll(attackPoint.position, attackSize, 0f, enemyLayer);
-        foreach(Collider2D h in hits)
+        foreach (Collider2D h in hits)
         {
             Health hp = h.GetComponent<Health>();
             if (hp != null) hp.TakeDamage(attackDamage);
         }
+    }
+
+    public void KnockBack(Vector2 velocity, float time)
+    {
+        knockbackTimer = time;
+        dashTimer = 0f;
+        dashRequested = false;
+        rb.gravityScale = defaultGravity;
+        moveInput = 0f;
+        anim.SetBool("isMoving", false);
+        rb.linearVelocity = velocity;
     }
 
     private void OnDrawGizmosSelected()

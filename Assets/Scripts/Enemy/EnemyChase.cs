@@ -3,11 +3,10 @@ using UnityEngine.Rendering;
 
 public class EnemyChase : MonoBehaviour
 {
-    [SerializeField] Transform player;
+    #region 초기 매개변수
     [SerializeField] float moveSpeed = 2f;
     [SerializeField] float detectRange = 8f;
     [SerializeField] float stopRange = 1.2f;
-    [SerializeField] LayerMask groundLayer;
     [SerializeField] float ledgeOffset = 0.2f;
     [SerializeField] float ledgeRayLength = 0.5f;
     [SerializeField] float patrolRange = 4f;
@@ -18,6 +17,11 @@ public class EnemyChase : MonoBehaviour
     [SerializeField] float idleTimeMax = 2f;
     [SerializeField] float attackTime = 0.8f;
     [SerializeField] float attackCooldown = 1.5f;
+    [SerializeField] float knockbackPower = 6f;
+    [SerializeField] float knockbackUp = 4f;
+    [SerializeField] float knockbackTime = 0.2f;
+    [SerializeField] LayerMask groundLayer;
+    [SerializeField] Transform player;
     [SerializeField] Transform attackPoint;
     [SerializeField] Vector2 attackSize = new Vector2(1.2f, 1f);
     [SerializeField] LayerMask playerLayer;
@@ -32,6 +36,7 @@ public class EnemyChase : MonoBehaviour
     Animator anim;
     float patrolTimer;
     bool patrolPausing;
+    #endregion
 
     private void Awake()
     {
@@ -122,12 +127,21 @@ public class EnemyChase : MonoBehaviour
         Collider2D[] hits = Physics2D.OverlapBoxAll(attackPoint.position, attackSize, 0f, playerLayer);
         foreach(Collider2D h in hits)
         {
-            if (!h.CompareTag("Player")) return;
+            if (!h.CompareTag("Player")) continue;
 
             Health hp = h.GetComponent<Health>();
-            if (hp != null) hp.TakeDamage(attackDamage);
+            if(hp == null || !hp.TakeDamage(attackDamage)) continue;
+            //if (hp != null) hp.TakeDamage(attackDamage);
+
+            PlayerController pc = h.GetComponent<PlayerController>();
+            if (pc != null)
+            {
+                float dirX = Mathf.Sign(h.transform.position.x - transform.position.x);
+                pc.KnockBack(new Vector2(dirX * knockbackPower, knockbackUp), knockbackTime);
+            }
         }
     }
+
     void OnDrawGizmosSelected()
     {
         if (attackPoint == null) return;
