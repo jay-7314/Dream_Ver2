@@ -31,6 +31,7 @@ public class EnemyChase : MonoBehaviour
     float cooldownTimer;
     float startX;
     float patroDir = 1f;
+    float knockbackTimer;
     Rigidbody2D rb;
     Collider2D col;
     Animator anim;
@@ -50,6 +51,12 @@ public class EnemyChase : MonoBehaviour
     private void FixedUpdate()
     {
         cooldownTimer -= Time.fixedDeltaTime;
+        if(knockbackTimer > 0f)
+        {
+            knockbackTimer -= Time.fixedDeltaTime;
+            anim.SetBool("isMoving", false);
+            return;
+        }
 
         if (attackTimer > 0f)
         {
@@ -140,6 +147,13 @@ public class EnemyChase : MonoBehaviour
                 pc.KnockBack(new Vector2(dirX * knockbackPower, knockbackUp), knockbackTime);
             }
         }
+    }
+
+    public void KnockBack(Vector2 velocity, float time)
+    {
+        if (attackTimer > 0f) return;
+        knockbackTimer = time;
+        rb.linearVelocity = velocity;
     }
 
     void OnDrawGizmosSelected()

@@ -22,6 +22,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] Vector2 attackSize = new Vector2(1.2f, 1f);
     [SerializeField] LayerMask enemyLayer;
     [SerializeField] int attackDamage = 1;
+    [SerializeField] float enemyKnockbackPower = 3f;
+    [SerializeField] float enemyKnockbackUp = 2f;
+    [SerializeField] float enemyKnockbackTime = 0.15f;
 
     private float jumpLockTimer;
     private float dashTimer;
@@ -71,13 +74,11 @@ public class PlayerController : MonoBehaviour
             s.x = Mathf.Abs(s.x) * facing;
             transform.localScale = s;
 
-
             // 2) 대시 입력
             dashCooldownCounter -= Time.deltaTime;
             if (!inputLocked && kb.leftShiftKey.wasPressedThisFrame && dashCooldownCounter <= 0f && dashTimer <= 0f)
                 dashRequested = true;
         }
-
 
         // 3) 땅 판정
         bool grounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
@@ -173,7 +174,13 @@ public class PlayerController : MonoBehaviour
         foreach (Collider2D h in hits)
         {
             Health hp = h.GetComponent<Health>();
-            if (hp != null) hp.TakeDamage(attackDamage);
+            if (hp == null || !hp.TakeDamage(attackDamage)) continue;
+
+            EnemyChase ec = h.GetComponent<EnemyChase>();
+            if(ec != null && ec.enabled)
+            {
+                ec.KnockBack(new Vector2(facing * enemyKnockbackPower, enemyKnockbackUp), enemyKnockbackTime);
+            }
         }
     }
 
