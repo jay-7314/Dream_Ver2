@@ -1,0 +1,112 @@
+using UnityEngine;
+
+public class BossAI : MonoBehaviour, IAttacker
+{
+    [Header("이동")]
+    [SerializeField] Transform player;
+    [SerializeField] float moveSpeed = 1.5f;
+    [SerializeField] float stopRange = 1.5f;
+    [SerializeField] float spriteFacing = 1f;
+
+    [Header("공격 선택")]
+    [SerializeField] float meleeRange = 2f;
+    [SerializeField] float rangedRange = 5f;
+    [SerializeField] float attack1Time = 0.6f;
+    [SerializeField] float attack2Time = 0.6f;
+    [SerializeField] float attackCooldown = 2f;
+
+    [Header("근접 공격")]
+    [SerializeField] Transform attackPoint;
+    [SerializeField] Vector2 attackSize = new Vector2(1.6f, 1.4f);
+    [SerializeField] LayerMask playerLayer;
+    [SerializeField] int attackDamage = 1;
+    [SerializeField] float knockbackPower = 6f;
+    [SerializeField] float knockbackUp = 4f;
+    [SerializeField] float knockbackTime = 0.2f;
+
+    Rigidbody2D rb;
+    Animator anim;
+    float attackTimer;
+    float cooldownTimer;
+
+    void Awake()
+    {
+        rb = GetComponent<Rigidbody2D>();
+        anim = GetComponentInChildren<Animator>();
+    }
+
+    void FixedUpdate()
+    {
+        if (cooldownTimer > 0f) cooldownTimer -= Time.fixedDeltaTime;
+
+        if (attackTimer > 0f)
+        {
+            attackTimer -= Time.fixedDeltaTime;
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+            anim.SetBool("isMoving", false);
+            return;
+        }
+
+        float dx = player.position.x - transform.position.x;
+        float dist = Mathf.Abs(dx);
+        float dir = Mathf.Sign(dx);
+
+        Vector3 s = transform.localScale;
+        s.x = Mathf.Abs(s.x) * dir * spriteFacing;
+        transform.localScale = s;
+
+        if (cooldownTimer <= 0f)
+        {
+            if (dist <= meleeRange) { StartAttack("attack1", attack1Time); return; }
+            if (dist >= rangedRange) { StartAttack("attack2", attack2Time); return; }
+        }
+
+        bool move = dist > stopRange;
+        rb.linearVelocity = new Vector2(move ? dir * moveSpeed : 0f, rb.linearVelocity.y);
+        anim.SetBool("isMoving", move);
+    }
+
+    void StartAttack(string trigger, float time)
+    {
+        anim.SetTrigger(trigger);
+        attackTimer = time;
+        cooldownTimer = attackCooldown;
+        rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+        anim.SetBool("isMoving", false);
+    }
+
+    public void OnAttackHit()
+    {
+        Collider2D[] hits = Physics2D.OverlapBoxAll(attackPoint.position, attackSize, 0f, playerLayer);
+        foreach (Collider2D h in hits)
+        {
+            if (!h.CompareTag("Player")) continue;
+
+            Health hp = h.GetComponent<Health>();
+            if (hp == null || !hp.TakeDamage(attackDamage)) continue;
+
+            PlayerController pc = h.GetComponent<PlayerController>();
+            if (pc == null) continue;
+
+            float dirX = Mathf.Sign(h.transform.position.x - transform.position.x);
+            pc.KnockBack(new Vector2(dirX * knockbackPower, knockbackUp), knockbackTime);
+        }
+    }
+
+    public void OnShoot()
+    {
+        Debug.Log("보스 발사!");
+    }
+
+    void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireCube(attackPoint != null ? attackPoint.position : transform.position, attackSize);
+
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawLine(transform.position + Vector3.left * meleeRange, transform.position + Vector3.right * meleeRange);
+        Gizmos.color = Color.cyan;
+        Gizmos.DrawLine(transform.position + Vector3.up * 0.2f + Vector3.left * rangedRange,
+                        transform.position + Vector3.up * 0.2f + Vector3.right * rangedRange);
+    }
+}

@@ -7,5 +7,13 @@ AnimatorOverrideController:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: SpearKnight_Override
-  m_Controller: {fileID: 0}
-  m_Clips: []
+  m_Controller: {fileID: 9100000, guid: b4f5c966d5940de4798c535543b7990a, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 2e9f0dc9cc4d2ed4c8c86332ca7578b4, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 724e9fd4e30d746408d05b6343e24d73, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1ab1a5cdd56f1f342b71d5a78819f2b8, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 08a6c17be77b4a54fa74b861ce873884, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 666e36476058d6a4eaf0127f9c5c90c8, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 22e1856820f2d2e409e3720e504b4c9b, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a156c72fe2998e54aaa0761787c94c6a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 21334efc06f135946b63b637ebaa79c3, type: 2}

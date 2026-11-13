@@ -12,4 +12,10 @@ public class EnemyAnimEvents : MonoBehaviour
     {
         owner.OnAttackHit();
     }
+
+    public void Shoot()
+    {
+        BossAI boss = GetComponentInParent<BossAI>();
+        if(boss!= null) boss.OnShoot();
+    }
 }
