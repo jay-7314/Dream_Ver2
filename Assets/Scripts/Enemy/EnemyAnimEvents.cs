@@ -2,10 +2,10 @@ using UnityEngine;
 
 public class EnemyAnimEvents : MonoBehaviour
 {
-    EnemyChase owner;
+    IAttacker owner;
     private void Awake()
     {
-        owner = GetComponentInParent<EnemyChase>();
+        owner = GetComponentInParent<IAttacker>();
     }
 
     public void AttackHit()

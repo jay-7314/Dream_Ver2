@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.Rendering;
 
-public class EnemyChase : MonoBehaviour
+public class EnemyChase : MonoBehaviour, IAttacker
 {
     #region 초기 매개변수
     [SerializeField] float moveSpeed = 2f;
