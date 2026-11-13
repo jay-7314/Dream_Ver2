@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.Rendering;
 
-public class EnemyChase : MonoBehaviour, IAttacker
+public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
 {
     #region 초기 매개변수
     [SerializeField] float moveSpeed = 2f;
@@ -37,7 +37,11 @@ public class EnemyChase : MonoBehaviour, IAttacker
     Animator anim;
     float patrolTimer;
     bool patrolPausing;
+    float facing = 1f;
     #endregion
+
+    public float Facing => facing;
+    public bool IsAttacking => attackTimer > 0f;
 
     private void Awake()
     {
@@ -110,7 +114,7 @@ public class EnemyChase : MonoBehaviour, IAttacker
             dir = patrolPausing ? 0f : patroDir;
             face = patroDir;
         }
-
+        facing = face;
         anim.SetBool("isMoving", dir != 0f);
 
         // 바라보는 방향으로 뒤집기

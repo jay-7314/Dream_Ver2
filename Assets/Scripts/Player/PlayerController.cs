@@ -25,6 +25,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] float enemyKnockbackPower = 3f;
     [SerializeField] float enemyKnockbackUp = 2f;
     [SerializeField] float enemyKnockbackTime = 0.15f;
+    [SerializeField] float blockBouncePower = 4f;
+    [SerializeField] float blockBounceUp = 1.5f;
+    [SerializeField] float blockBounceTime = 0.12f;
 
     private float jumpLockTimer;
     private float dashTimer;
@@ -44,6 +47,8 @@ public class PlayerController : MonoBehaviour
     float attackTimer;
     float knockbackTimer;
     #endregion
+
+    public bool IsFalling => !isGround && rb.linearVelocity.y < -0.5f;
 
     private void Awake()
     {
@@ -173,14 +178,21 @@ public class PlayerController : MonoBehaviour
         Collider2D[] hits = Physics2D.OverlapBoxAll(attackPoint.position, attackSize, 0f, enemyLayer);
         foreach (Collider2D h in hits)
         {
+            ShieldGuard guard = h.GetComponent<ShieldGuard>();
+            if(guard!= null && guard.Blocks(transform.position))
+            {
+                guard.OnBlocked();
+                KnockBack(new Vector2(-facing * blockBouncePower, blockBounceUp), blockBounceTime);
+                continue;
+            }
             Health hp = h.GetComponent<Health>();
             if (hp == null || !hp.TakeDamage(attackDamage)) continue;
 
-            EnemyChase ec = h.GetComponent<EnemyChase>();
-            if(ec != null && ec.enabled)
+            IKnockbackable knockable = h.GetComponent<IKnockbackable>();
+            if(knockable != null && !hp.IsDead)
             {
-                ec.KnockBack(new Vector2(facing * enemyKnockbackPower, enemyKnockbackUp), enemyKnockbackTime);
-            }
+                knockable.KnockBack(new Vector2(facing * enemyKnockbackPower, enemyKnockbackUp), enemyKnockbackTime);
+            } 
         }
     }
 

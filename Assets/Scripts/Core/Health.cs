@@ -15,6 +15,7 @@ public class Health : MonoBehaviour
 
     public int Current => current;
     public int Max => maxHealth;
+    public bool IsDead => dead;
 
     private void Awake()
     {

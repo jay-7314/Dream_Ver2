@@ -1,8 +1,8 @@
 using UnityEngine;
 
-public class BatAI : MonoBehaviour, IAttacker
+public class BatAI : MonoBehaviour, IAttacker, IKnockbackable
 {
-    enum State { Hover, Approach, Attack, Retreat }
+    enum State { Hover, Approach, Attack, Retreat, Knockback }
 
     #region 초기 매개변수
     // 떠다니기
@@ -35,12 +35,15 @@ public class BatAI : MonoBehaviour, IAttacker
     [SerializeField] float knockbackPower = 5f;
     [SerializeField] float knockbackUp = 3f;
     [SerializeField] float knockbackTime = 0.2f;
+    [SerializeField] float loneFallbackTime = 8f;
+    [SerializeField] float busyRange = 4f;
 
     State state = State.Hover;
     float stateTimer;
     Rigidbody2D rb;
     Animator anim;
     float side = 1f;
+    PlayerController playerCtrl;
     #endregion
 
     void Awake()
@@ -53,6 +56,7 @@ public class BatAI : MonoBehaviour, IAttacker
     {
         side = rb.position.x >= player.position.x ? 1f : -1f;
         stateTimer = Random.Range(attackIntervalMin, attackIntervalMax);
+        playerCtrl = player.GetComponent<PlayerController>();
     }
 
     void FixedUpdate()
@@ -63,7 +67,7 @@ public class BatAI : MonoBehaviour, IAttacker
         {
             case State.Hover:
                 MoveTo(GoalPoint(), maxSpeed);
-                if (stateTimer <= 0f) ChangeState(State.Approach, approachTimeout);
+                if (stateTimer <= 0 && ShouldAttack()) ChangeState(State.Approach, approachTimeout);
                 break;
 
             case State.Approach:
@@ -89,6 +93,9 @@ public class BatAI : MonoBehaviour, IAttacker
                 MoveTo(GoalPoint() + new Vector2(side * retreatOffset.x, retreatOffset.y), maxSpeed);
                 if (stateTimer <= 0f)
                     ChangeState(State.Hover, Random.Range(attackIntervalMin, attackIntervalMax));
+                break;
+            case State.Knockback:
+                if (stateTimer <= 0f) ChangeState(State.Retreat, retreatTime);
                 break;
         }
 
@@ -128,6 +135,12 @@ public class BatAI : MonoBehaviour, IAttacker
                            player.position.y + standOffset.y);
     }
 
+    public void KnockBack(Vector2 velocity, float time)
+    {
+        rb.linearVelocity = velocity;
+        ChangeState(State.Knockback, time);
+    }
+
     public void OnAttackHit()
     {
         Collider2D[] hits = Physics2D.OverlapCircleAll(attackPoint.position, attackRadius, playerLayer);
@@ -147,6 +160,39 @@ public class BatAI : MonoBehaviour, IAttacker
         }
     }
 
+    bool PlayerBusy()
+    {
+        foreach(EnemyRegistry e in EnemyRegistry.All)
+        {
+            if(e.isBat) continue;
+            if (e.Health != null && e.Health.IsDead) continue;
+            if(Vector2.Distance(e.transform.position, player.position)<= busyRange) return true;
+        }
+        return false;
+    }
+
+    bool AnyOtherEnemyAlive()
+    {
+        foreach(EnemyRegistry e in EnemyRegistry.All)
+        {
+            if (e.isBat) continue;
+            if (e.Health != null && e.Health.IsDead) continue;
+            return true;
+        }
+        return false;
+    }
+
+    bool ShouldAttack()
+    {
+        if (PlayerBusy()) return true;
+        if (!AnyOtherEnemyAlive())
+        {
+            if (playerCtrl.IsFalling) return true;
+            if (stateTimer <= -loneFallbackTime) return true;
+        }
+        return false;
+    }
+
     void OnDrawGizmosSelected()
     {
         if (player == null) return;
@@ -154,6 +200,9 @@ public class BatAI : MonoBehaviour, IAttacker
         Gizmos.DrawWireSphere(GoalPoint(), 0.2f);
         Gizmos.color = Color.yellow;
         Gizmos.DrawWireSphere(transform.position, attackRange);
+
+        Gizmos.color = Color.magenta;
+        Gizmos.DrawWireSphere(player.position, busyRange);
 
         if(attackPoint != null)
         {
