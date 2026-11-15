@@ -20,7 +20,7 @@ public class StageProgress : MonoBehaviour
 
         foreach(StepTarget  t in targets)
         {
-            if(t.appearStep <= step) t.target.SetActive(true);
+            if(t.appearStep == step) t.target.SetActive(true);
         }
     }
 
