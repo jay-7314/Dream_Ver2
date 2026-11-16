@@ -1,3 +1,4 @@
+using JetBrains.Annotations;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -45,5 +46,18 @@ public class Health : MonoBehaviour
     {
         current = maxHealth;
         dead = false;
+    }
+
+    public void GiveInvincible(float seconds)
+    {
+        invincibleUntil = Time.time + seconds;  
+    }
+
+    public void FallPenalty(float ratio)
+    {
+        if (dead) return;
+        int loss = Mathf.CeilToInt(maxHealth * ratio);
+        current = Mathf.Max(1, current - loss);
+        Debug.Log($"{name} 낙사 체력 {current}/{maxHealth}");
     }
 }

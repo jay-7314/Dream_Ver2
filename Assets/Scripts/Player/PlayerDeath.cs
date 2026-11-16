@@ -5,6 +5,7 @@ public class PlayerDeath : MonoBehaviour
 {
     [SerializeField] Transform respawnPoint;
     [SerializeField] float respawnDelay = 1f;
+    [SerializeField] float respawnInvincible = 1f;
 
     PlayerController pc;
     Health health;
@@ -19,6 +20,8 @@ public class PlayerDeath : MonoBehaviour
 
     public void OnDied()
     {
+        GameSession.deathCount++;
+        Debug.Log($"Á×Àº È½¼ö {GameSession.deathCount}");
         StartCoroutine(DieRoutine());
     }
 
@@ -28,8 +31,10 @@ public class PlayerDeath : MonoBehaviour
         anim.SetBool("isDead", true);
         yield return CoroutineData.GetWaitForSeconds(respawnDelay);
 
-        pc.Respawn(respawnPoint.position);
+        Vector3 pos = GameSession.hasRespawn ? GameSession.respawnPosition : respawnPoint.position;
+        pc.Respawn(pos);
         health.ResetHealth();
+        health.GiveInvincible(respawnInvincible);
         anim.SetBool("isDead", false);
         pc.SetInputLocked(false);
     }

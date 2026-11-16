@@ -48,6 +48,7 @@ public class BatAI : MonoBehaviour, IAttacker, IKnockbackable
 
     void Awake()
     {
+        if (player == null) player = GameObject.FindWithTag("Player").transform;
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponentInChildren<Animator>();
     }

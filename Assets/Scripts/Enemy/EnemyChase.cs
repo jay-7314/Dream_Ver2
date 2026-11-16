@@ -45,6 +45,7 @@ public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
 
     private void Awake()
     {
+        if (player == null) player = GameObject.FindWithTag("Player").transform;
         rb = GetComponent<Rigidbody2D>();
         col = GetComponent<Collider2D>();
         startX = col.bounds.center.x;
