@@ -24,6 +24,11 @@ public class BossAI : MonoBehaviour, IAttacker
     [SerializeField] float knockbackUp = 4f;
     [SerializeField] float knockbackTime = 0.2f;
 
+    [Header("원거리 공격")]
+    [SerializeField] BossProjectile projectilePrefab;
+    [SerializeField] Transform firePoint;
+
+    float facing; 
     Rigidbody2D rb;
     Animator anim;
     float attackTimer;
@@ -50,6 +55,7 @@ public class BossAI : MonoBehaviour, IAttacker
         float dx = player.position.x - transform.position.x;
         float dist = Mathf.Abs(dx);
         float dir = Mathf.Sign(dx);
+        facing = dir;
 
         Vector3 s = transform.localScale;
         s.x = Mathf.Abs(s.x) * dir * spriteFacing;
@@ -95,7 +101,8 @@ public class BossAI : MonoBehaviour, IAttacker
 
     public void OnShoot()
     {
-        Debug.Log("보스 발사!");
+        BossProjectile p = Instantiate(projectilePrefab, firePoint.position, Quaternion.identity);
+        p.Launch(facing);
     }
 
     void OnDrawGizmosSelected()
