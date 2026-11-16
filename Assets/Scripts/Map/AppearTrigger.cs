@@ -3,6 +3,7 @@ using UnityEngine;
 public class AppearTrigger : MonoBehaviour
 {
     [SerializeField] private GameObject[] targets;
+    [SerializeField] private GameObject[] hideTargets;
     [SerializeField] DialogueUI dialogue;
 
     private bool used;
@@ -16,6 +17,10 @@ public class AppearTrigger : MonoBehaviour
         foreach(GameObject t in targets)
         {
             t.SetActive(true);
+        }
+        foreach(GameObject h in hideTargets)
+        {
+            h.SetActive(false);
         }
         if (dialogue != null) dialogue.Play();
     }

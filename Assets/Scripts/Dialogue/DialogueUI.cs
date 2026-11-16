@@ -41,6 +41,7 @@ public class DialogueUI : MonoBehaviour
     {
         index = 0;
         playing = true;
+        Time.timeScale = 0f;
         panel.SetActive(true);
         if (player != null) player.SetInputLocked(true);
         ShowLine();
@@ -57,11 +58,17 @@ public class DialogueUI : MonoBehaviour
         {
             playing = false;
             panel.SetActive(false);
+            Time.timeScale = 1f;
             onFinished.Invoke();
             if (player != null) player.SetInputLocked(false);
             return;
         }
         ShowLine();
+    }
+
+    private void OnDisable()
+    {
+        if (playing) Time.timeScale = 1f;
     }
 
     void ShowLine()
