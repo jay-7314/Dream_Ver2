@@ -356,6 +356,7 @@ UnityEngine.Application::get_unityVersionMaj
 UnityEngine.Application::get_unityVersionVer
 UnityEngine.Application::OpenURL_Injected
 UnityEngine.Application::get_streamingAssetsPath_Injected
+UnityEngine.Application::get_unityVersion_Injected
 UnityEngine.Application::get_platform
 UnityEngine.AssetBundle::LoadAsset_Internal_Injected
 UnityEngine.AsyncOperation::InternalDestroy

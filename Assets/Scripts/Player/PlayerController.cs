@@ -57,13 +57,19 @@ public class PlayerController : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         defaultGravity = rb.gravityScale;
         anim = GetComponent<Animator>();
+        TouchInput.Reset();
     }
 
     private void Update()
     {
         knockbackTimer -= Time.deltaTime;
+
         var kb = Keyboard.current;
-        if (kb == null) return;
+        bool leftHeld = TouchInput.left || (kb != null && kb.aKey.isPressed);
+        bool rightHeld = TouchInput.right || (kb != null && kb.dKey.isPressed);
+        bool dashPressed = TouchInput.ConsumeDash() || (kb != null && kb.leftShiftKey.wasPressedThisFrame);
+        bool jumpPressed = TouchInput.ConsumeJump() || (kb != null && kb.spaceKey.wasPressedThisFrame);
+        bool attackPressed = TouchInput.ConsumeAttack() || (kb != null && kb.jKey.wasPressedThisFrame);
 
         if (knockbackTimer <= 0f)
         {
@@ -71,8 +77,8 @@ public class PlayerController : MonoBehaviour
             moveInput = 0f;
             if (!inputLocked)
             {
-                if (kb.aKey.isPressed) moveInput -= 1f;
-                if (kb.dKey.isPressed) moveInput += 1f;
+                if (leftHeld) moveInput -= 1f;
+                if (rightHeld) moveInput += 1f;
             }
             if (moveInput != 0f) facing = moveInput;
             anim.SetBool("isMoving", moveInput != 0);
@@ -82,7 +88,7 @@ public class PlayerController : MonoBehaviour
 
             // 2) 대시 입력
             dashCooldownCounter -= Time.deltaTime;
-            if (!inputLocked && kb.leftShiftKey.wasPressedThisFrame && dashCooldownCounter <= 0f && dashTimer <= 0f)
+            if (!inputLocked && dashPressed && dashCooldownCounter <= 0f && dashTimer <= 0f)
                 dashRequested = true;
         }
 
@@ -100,7 +106,7 @@ public class PlayerController : MonoBehaviour
         else coyoteCounter -= Time.deltaTime;
 
         // 5) 점프 버퍼
-        if (!inputLocked && kb.spaceKey.wasPressedThisFrame) jumpBufferCounter = jumpBufferTime;
+        if (!inputLocked && jumpPressed) jumpBufferCounter = jumpBufferTime;
         else jumpBufferCounter -= Time.deltaTime;
 
         // 6) 점프 판정
@@ -116,7 +122,7 @@ public class PlayerController : MonoBehaviour
         anim.SetBool("isDashing", dashTimer > 0f);
 
         attackTimer -= Time.deltaTime;
-        if (!inputLocked && kb.jKey.wasPressedThisFrame && dashTimer <= 0f && attackTimer <= 0f)
+        if (!inputLocked && attackPressed && dashTimer <= 0f && attackTimer <= 0f)
         {
             anim.SetInteger("attackType", Random.Range(0, 2));
             anim.SetTrigger("attack");
