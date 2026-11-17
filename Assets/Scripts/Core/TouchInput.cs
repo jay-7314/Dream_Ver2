@@ -1,37 +1,17 @@
-
 public static class TouchInput
 {
-    public static bool left;
-    public static bool right;
-
-    static bool jump;
-    static bool attack;
-    static bool dash;
+    public static bool left, right;
+    static bool jump, attack, dash, interact;
 
     public static void PressJump() { jump = true; }
     public static void PressAttack() { attack = true; }
     public static void PressDash() { dash = true; }
+    public static void PressInteract() { interact = true; }
 
-    public static bool ConsumeJump()
-    {
-        bool value = jump;
-        jump = false;
-        return value;
-    }
-
-    public static bool ConsumeAttack()
-    {
-        bool value = attack;
-        attack = false;
-        return value;
-    }
-
-    public static bool ConsumeDash()
-    {
-        bool value = dash;
-        dash = false;
-        return value;
-    }
+    public static bool ConsumeJump() { bool v = jump; jump = false; return v; }
+    public static bool ConsumeAttack() { bool v = attack; attack = false; return v; }
+    public static bool ConsumeDash() { bool v = dash; dash = false; return v; }
+    public static bool ConsumeInteract() { bool v = interact; interact = false; return v; }
 
     public static void Reset()
     {
@@ -40,6 +20,6 @@ public static class TouchInput
         jump = false;
         attack = false;
         dash = false;
+        interact = false;
     }
-        
 }

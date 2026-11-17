@@ -12,7 +12,6 @@ public class DialogueLine
     public Side side;
     [TextArea] public string text;
 }
-
 public class DialogueUI : MonoBehaviour
 {
     [SerializeField] GameObject panel;
@@ -31,6 +30,8 @@ public class DialogueUI : MonoBehaviour
 
     int index;
     bool playing;
+    int startFrame;
+    public bool IsPlaying => playing;
 
     private void Awake()
     {
@@ -41,6 +42,7 @@ public class DialogueUI : MonoBehaviour
     {
         index = 0;
         playing = true;
+        startFrame = Time.frameCount;
         Time.timeScale = 0f;
         panel.SetActive(true);
         if (player != null) player.SetInputLocked(true);
@@ -50,6 +52,7 @@ public class DialogueUI : MonoBehaviour
     private void Update()
     {
         if (!playing) return;
+        if (Time.frameCount == startFrame) return;
         bool next = (Keyboard.current != null && Keyboard.current.enterKey.wasPressedThisFrame) || (Pointer.current != null && Pointer.current.press.wasPressedThisFrame);
         if (!next) return;
 
@@ -59,8 +62,8 @@ public class DialogueUI : MonoBehaviour
             playing = false;
             panel.SetActive(false);
             Time.timeScale = 1f;
-            onFinished.Invoke();
             if (player != null) player.SetInputLocked(false);
+            onFinished.Invoke();
             return;
         }
         ShowLine();

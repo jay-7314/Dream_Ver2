@@ -5,6 +5,7 @@ public static class SaveData
     const string ClearKey = "ClearCount";
     const string GoldKey = "Gold";
     const string ScoreKey = "TotalScore";
+    const string PotionKey = "PotionCount";
 
     public static int ClearCount
     {
@@ -19,6 +20,22 @@ public static class SaveData
     public static int TotalScore
     {
         get { return PlayerPrefs.GetInt(ScoreKey, 0); }
+    }
+
+    public static int Potion => PlayerPrefs.GetInt(PotionKey, 0);
+
+    public static bool SpendGold(int price)
+    {
+        if (Gold < price) return false;
+        PlayerPrefs.SetInt(GoldKey, Gold - price);
+        PlayerPrefs.Save();
+        return true;
+    }
+
+    public static void AddPotion(int count)
+    {
+        PlayerPrefs.SetInt(PotionKey, Potion+count);
+        PlayerPrefs.Save();
     }
 
     public static void AddClearResult(int gold, int score)
