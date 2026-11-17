@@ -30,7 +30,7 @@ public class NpcInteractZone : MonoBehaviour
     {
         if (other.GetComponent<PlayerController>() == null) return;
         inRange = false;
-        interactButton.SetActive(false);
-        npc.Resume();
+        if (interactButton != null) interactButton.SetActive(false);
+        if (npc != null) npc.Resume();
     }
 }

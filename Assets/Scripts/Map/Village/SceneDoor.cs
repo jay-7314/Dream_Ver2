@@ -28,6 +28,6 @@ public class SceneDoor : MonoBehaviour
     {
         if (other.GetComponent<PlayerController>() == null) return;
         inRange = false;
-        enterButton.SetActive(false);
+        if (enterButton != null) enterButton.SetActive(false);
     }
 }
