@@ -369,6 +369,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   attackDamage: 1
+  attackSound: {fileID: 8300000, guid: 273e53420b720d441baac7b2e7d50d5e, type: 3}
 --- !u!114 &1886583418239670728
 MonoBehaviour:
   m_ObjectHideFlags: 0

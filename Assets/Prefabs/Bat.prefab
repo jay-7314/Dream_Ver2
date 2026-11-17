@@ -255,6 +255,7 @@ MonoBehaviour:
   knockbackTime: 0.2
   loneFallbackTime: 1
   busyRange: 4
+  attackSound: {fileID: 8300000, guid: 45d0691ac9dfb604aa066e4173e3948f, type: 3}
 --- !u!114 &522693817882097234
 MonoBehaviour:
   m_ObjectHideFlags: 0

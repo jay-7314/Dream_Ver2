@@ -339,6 +339,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   attackDamage: 1
+  attackSound: {fileID: 8300000, guid: de2fad5bf5a6d4243989dbce37b8ea4f, type: 3}
 --- !u!114 &4567903730410648724
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -400,6 +401,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a57d79cd470a3124b95115a6ffe975ca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShieldGuard
+  bolckSound: {fileID: 8300000, guid: dcba9752ce33a5b4888e4306de085dad, type: 3}
 --- !u!1 &8503891226497290329
 GameObject:
   m_ObjectHideFlags: 0

@@ -28,6 +28,10 @@ public class BossAI : MonoBehaviour, IAttacker
     [SerializeField] BossProjectile projectilePrefab;
     [SerializeField] Transform firePoint;
 
+    [Header("소리")]
+    [SerializeField] AudioClip meleeSound;
+    [SerializeField] AudioClip magicSound;
+
     float facing; 
     Rigidbody2D rb;
     Animator anim;
@@ -83,6 +87,7 @@ public class BossAI : MonoBehaviour, IAttacker
 
     public void OnAttackHit()
     {
+        SoundManager.Play(meleeSound);
         Collider2D[] hits = Physics2D.OverlapBoxAll(attackPoint.position, attackSize, 0f, playerLayer);
         foreach (Collider2D h in hits)
         {
@@ -101,6 +106,7 @@ public class BossAI : MonoBehaviour, IAttacker
 
     public void OnShoot()
     {
+        SoundManager.Play(magicSound);
         BossProjectile p = Instantiate(projectilePrefab, firePoint.position, Quaternion.identity);
         p.Launch(facing);
     }

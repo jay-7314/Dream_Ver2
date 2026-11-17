@@ -6,6 +6,8 @@ public class PlayerDeath : MonoBehaviour
     [SerializeField] Transform respawnPoint;
     [SerializeField] float respawnDelay = 1f;
     [SerializeField] float respawnInvincible = 1f;
+    [SerializeField] AudioClip hitSound;
+    [SerializeField] AudioClip deathSound;
 
     PlayerController pc;
     Health health;
@@ -18,10 +20,17 @@ public class PlayerDeath : MonoBehaviour
         anim = GetComponent<Animator>();
     }
 
+    public void OnDamage()
+    {
+        if (health.IsDead) return;
+        SoundManager.Play(hitSound);
+    }
+
     public void OnDied()
     {
+        SoundManager.Play(deathSound);
         GameSession.deathCount++;
-        Debug.Log($"Á×Àº È½¼ö {GameSession.deathCount}");
+        Debug.Log($"ì£½ì€ íšŸìˆ˜ {GameSession.deathCount}");
         StartCoroutine(DieRoutine());
     }
 

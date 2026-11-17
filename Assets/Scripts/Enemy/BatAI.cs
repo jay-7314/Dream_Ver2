@@ -37,6 +37,7 @@ public class BatAI : MonoBehaviour, IAttacker, IKnockbackable
     [SerializeField] float knockbackTime = 0.2f;
     [SerializeField] float loneFallbackTime = 8f;
     [SerializeField] float busyRange = 4f;
+    [SerializeField] AudioClip attackSound;
 
     State state = State.Hover;
     float stateTimer;
@@ -144,6 +145,7 @@ public class BatAI : MonoBehaviour, IAttacker, IKnockbackable
 
     public void OnAttackHit()
     {
+        SoundManager.Play(attackSound);
         Collider2D[] hits = Physics2D.OverlapCircleAll(attackPoint.position, attackRadius, playerLayer);
         foreach(Collider2D h in hits)
         {

@@ -26,6 +26,7 @@ public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
     [SerializeField] Vector2 attackSize = new Vector2(1.2f, 1f);
     [SerializeField] LayerMask playerLayer;
     [SerializeField] int attackDamage = 1;
+    [SerializeField] AudioClip attackSound;
 
     float attackTimer;
     float cooldownTimer;
@@ -136,6 +137,7 @@ public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
 
     public void OnAttackHit()
     {
+        SoundManager.Play(attackSound);
         Collider2D[] hits = Physics2D.OverlapBoxAll(attackPoint.position, attackSize, 0f, playerLayer);
         foreach(Collider2D h in hits)
         {

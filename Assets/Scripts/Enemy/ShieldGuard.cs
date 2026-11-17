@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class ShieldGuard : MonoBehaviour
 {
+    [SerializeField] AudioClip bolckSound;
+
     EnemyChase chase;
     Animator anim;
 
@@ -23,6 +25,7 @@ public class ShieldGuard : MonoBehaviour
 
     public void OnBlocked()
     {
+        SoundManager.Play(bolckSound);
         Debug.Log("막힘");
         anim.SetTrigger("block");
     }

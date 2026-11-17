@@ -1,5 +1,6 @@
 using System.Collections;
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -7,8 +8,10 @@ public class StageClear : MonoBehaviour
 {
     [SerializeField] float delay = 2f;
     [SerializeField] DialogueUI clearDialogue;
+    [SerializeField] AudioClip clearSound;
+    [SerializeField] GameObject doubleButton;
 
-    [Header("Å¬¸®¾î È­¸é")]
+    [Header("í´ë¦¬ì–´ í™”ë©´")]
     [SerializeField] PlayerController player;
     [SerializeField] GameObject clearCanvas;
     [SerializeField] TextMeshProUGUI scoreText;
@@ -17,6 +20,8 @@ public class StageClear : MonoBehaviour
     [SerializeField] int clearScore = 1000;
 
     bool done;
+    int lastGold;
+    bool doubled;
 
     public void OnBossDied()
     {
@@ -37,12 +42,15 @@ public class StageClear : MonoBehaviour
         done = true;
         int gold = GameSession.CalcClearGold();
         SaveData.AddClearResult(gold, clearScore);
-        Debug.Log($"ÀúÀåµÊ : Å¬¸®¾î {SaveData.ClearCount}È¸, °ñµå {SaveData.Gold}, ´©Àû Á¡¼ö {SaveData.TotalScore}");
+        lastGold = gold;
+        Debug.Log($"ì €ì¥ë¨ : í´ë¦¬ì–´ {SaveData.ClearCount}íšŒ, ê³¨ë“œ {SaveData.Gold}, ëˆ„ì  ì ìˆ˜ {SaveData.TotalScore}");
 
-        scoreText.text = "Å¬¸®¾î Á¡¼ö : " + clearScore;
-        goldText.text = "È¹µæ °ñµå : " + gold;
-        deathText.text = "Á×Àº È½¼ö : " + GameSession.deathCount;
+        scoreText.text = "í´ë¦¬ì–´ ì ìˆ˜ : " + clearScore;
+        goldText.text = "íšë“ ê³¨ë“œ : " + gold;
+        deathText.text = "ì£½ì€ íšŸìˆ˜ : " + GameSession.deathCount;
+        SoundManager.Play(clearSound);
         clearCanvas.SetActive(true);
+        if (doubleButton != null) doubleButton.SetActive(AdManager.IsReady());
         if (player != null) player.SetInputLocked(true);
         Time.timeScale = 0f;
     }
@@ -52,5 +60,23 @@ public class StageClear : MonoBehaviour
         Time.timeScale = 1f;
         GameSession.ResetRun();
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+
+    public void WatchAd()
+    {
+        if (doubled) return;
+        AdManager.Show(GiveBonus);
+    }
+
+    void GiveBonus()
+    {
+        if (doubled) return;
+        doubled = true;
+
+        SaveData.AddGold(lastGold);
+        goldText.text = $"íšë“ ê³¨ë“œ : {lastGold * 2} (2ë°°!)";
+        doubleButton.SetActive(false);
+
+        Debug.Log($"ë³´ë„ˆìŠ¤ ê³¨ë“œ {lastGold}ì €ì¥. ì´ ê³¨ë“œ {SaveData.Gold}");
     }
 }

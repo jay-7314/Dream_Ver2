@@ -22,6 +22,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] Vector2 attackSize = new Vector2(1.2f, 1f);
     [SerializeField] LayerMask enemyLayer;
     [SerializeField] int attackDamage = 1;
+    [SerializeField] AudioClip attackSound;
     [SerializeField] float enemyKnockbackPower = 3f;
     [SerializeField] float enemyKnockbackUp = 2f;
     [SerializeField] float enemyKnockbackTime = 0.15f;
@@ -119,6 +120,7 @@ public class PlayerController : MonoBehaviour
         {
             anim.SetInteger("attackType", Random.Range(0, 2));
             anim.SetTrigger("attack");
+            SoundManager.Play(attackSound);
             attackTimer = attackTime;
         }
         anim.SetBool("isAttacking", attackTimer > 0f);

@@ -28,4 +28,10 @@ public static class SaveData
         PlayerPrefs.SetInt(ScoreKey, TotalScore + score);
         PlayerPrefs.Save();
     }
+
+    public static void AddGold(int gold)
+    {
+        PlayerPrefs.SetInt(GoldKey, Gold + gold);
+        PlayerPrefs.Save();
+    }
 }
