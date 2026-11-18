@@ -11,35 +11,28 @@ public class AdManager : MonoBehaviour
 
     LevelPlayRewardedAd rewardedAd;
     Action pendingReward;
-    bool initialized;
 
     void Awake()
     {
         if (instance != null)
         {
-            Debug.Log("AdManager 중복 : 제거");
             Destroy(gameObject);
             return;
         }
         instance = this;
         DontDestroyOnLoad(gameObject);
-        Debug.Log("AdManager 등록");
     }
 
     void Start()
     {
         if (instance != this) return;
-        Debug.Log("AdManager Start : 앱 키 " + appKey.Length + "자, 광고 단위 " + rewardedAdUnitId.Length + "자");
         LevelPlay.OnInitSuccess += OnInitSuccess;
         LevelPlay.OnInitFailed += OnInitFailed;
-        Debug.Log("구독 완료 : Init 호출 직전");
         LevelPlay.Init(appKey);
-        Debug.Log("Init 호출 완료");
     }
 
     void OnInitSuccess(LevelPlayConfiguration config)
     {
-        initialized = true;
         Debug.Log("LevelPlay 초기화 성공");
         CreateRewardedAd();
     }

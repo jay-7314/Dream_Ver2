@@ -50,7 +50,6 @@ public class StageClear : MonoBehaviour
         deathText.text = "죽은 횟수 : " + GameSession.deathCount;
         SoundManager.Play(clearSound);
         clearCanvas.SetActive(true);
-        Debug.Log("광고 준비 : " + AdManager.IsReady());
         if (doubleButton != null) doubleButton.SetActive(AdManager.IsReady());
         if (player != null) player.SetInputLocked(true);
         Time.timeScale = 0f;

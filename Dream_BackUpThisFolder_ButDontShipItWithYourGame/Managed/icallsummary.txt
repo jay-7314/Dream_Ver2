@@ -1753,6 +1753,7 @@ UnityEngine.SpriteRenderer::get_sprite_Injected
 UnityEngine.SpriteRenderer::get_color_Injected
 UnityEngine.SpriteRenderer::get_size_Injected
 UnityEngine.SpriteRenderer::set_color_Injected
+UnityEngine.SpriteRenderer::set_flipX_Injected
 UnityEngine.SpriteRenderer::set_hasSpriteChangeEvents_Injected
 UnityEngine.SpriteRenderer::set_sprite_Injected
 UnityEngine.SpriteRenderer::get_drawMode_Injected

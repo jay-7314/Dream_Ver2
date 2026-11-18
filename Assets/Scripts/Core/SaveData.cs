@@ -38,6 +38,14 @@ public static class SaveData
         PlayerPrefs.Save();
     }
 
+    public static bool UsePotion()
+    {
+        if(Potion <= 0) return false;
+        PlayerPrefs.SetInt(PotionKey, Potion - 1);
+        PlayerPrefs.Save();
+        return true;
+    }
+
     public static void AddClearResult(int gold, int score)
     {
         PlayerPrefs.SetInt(ClearKey, ClearCount + 1);

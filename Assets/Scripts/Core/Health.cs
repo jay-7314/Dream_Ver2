@@ -34,7 +34,7 @@ public class Health : MonoBehaviour
         Debug.Log($"{name} 체력 {current} / {maxHealth}");
         onDamaged.Invoke();
 
-        if(current <= 0)
+        if (current <= 0)
         {
             dead = true;
             onDied.Invoke();
@@ -50,7 +50,17 @@ public class Health : MonoBehaviour
 
     public void GiveInvincible(float seconds)
     {
-        invincibleUntil = Time.time + seconds;  
+        invincibleUntil = Time.time + seconds;
+    }
+
+    public bool Heal(int amount)
+    {
+        if (dead) return false;
+        if(current >= maxHealth) return false;
+
+        current = Mathf.Min(maxHealth, current + amount);
+        Debug.Log($"{name} 회복 체력 {current}/{maxHealth}");
+        return true;
     }
 
     public void FallPenalty(float ratio)
