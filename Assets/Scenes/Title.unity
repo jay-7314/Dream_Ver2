@@ -290,7 +290,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -30, y: 0}
+  m_AnchoredPosition: {x: 0, y: 150}
   m_SizeDelta: {x: 700, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &168983529
@@ -593,19 +593,19 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 349808542}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1847714097}
-  m_Father: {fileID: 1732752388}
+  m_Father: {fileID: 1334755473}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 30, y: 25}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 170, y: -75}
   m_SizeDelta: {x: 150, y: 80}
-  m_Pivot: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 1}
 --- !u!114 &349808544
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1047,6 +1047,7 @@ MonoBehaviour:
   nameText: {fileID: 168983530}
   traitText: {fileID: 1517417568}
   storyText: {fileID: 491894201}
+  titleText: {fileID: 1090871114}
   characters:
   - {fileID: 1393251614}
   - {fileID: 803561654}
@@ -1138,8 +1139,8 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -1198,11 +1199,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1732752388}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -230, y: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -120}
   m_SizeDelta: {x: 700, y: 180}
-  m_Pivot: {x: 0, y: 1}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &498099588
 GameObject:
   m_ObjectHideFlags: 0
@@ -1667,7 +1668,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 25}
+  m_AnchoredPosition: {x: 0, y: -120}
   m_SizeDelta: {x: 420, y: 80}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &537061225
@@ -2296,7 +2297,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8262d730484968e419476d6ab5834d01, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TitleCharacter
-  controller: {fileID: 0}
+  controller: {fileID: 479526281}
   data: {fileID: 11400000, guid: 64d88777c4c62a84392a8c57df5edae0, type: 2}
 --- !u!1 &878018258
 GameObject:
@@ -3464,6 +3465,7 @@ RectTransform:
   - {fileID: 1090871113}
   - {fileID: 235106370}
   - {fileID: 1732752388}
+  - {fileID: 349808543}
   - {fileID: 1476316095}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -3646,7 +3648,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8262d730484968e419476d6ab5834d01, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TitleCharacter
-  controller: {fileID: 0}
+  controller: {fileID: 479526281}
   data: {fileID: 11400000, guid: 1dc8f4956c6656741bee908cee55bc43, type: 2}
 --- !u!1 &1476316094
 GameObject:
@@ -3783,7 +3785,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -120, y: 0}
+  m_AnchoredPosition: {x: 0, y: 50}
   m_SizeDelta: {x: 700, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1517417567
@@ -4656,12 +4658,11 @@ RectTransform:
   - {fileID: 1517417566}
   - {fileID: 491894203}
   - {fileID: 537061224}
-  - {fileID: 349808543}
   m_Father: {fileID: 1334755473}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -190}
+  m_AnchoredPosition: {x: 380, y: -30}
   m_SizeDelta: {x: 800, y: 520}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1732752389
@@ -5351,7 +5352,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8262d730484968e419476d6ab5834d01, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TitleCharacter
-  controller: {fileID: 0}
+  controller: {fileID: 479526281}
   data: {fileID: 11400000, guid: 14c8c64ef491b06418c538ba169d959a, type: 2}
 --- !u!61 &1967268057
 BoxCollider2D:
@@ -5391,7 +5392,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.3, y: 0.32}
+    oldSize: {x: 0.34, y: 0.33}
     newSize: {x: 0.34, y: 0.33}
     adaptiveTilingThreshold: 0.5
     drawMode: 0

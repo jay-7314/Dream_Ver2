@@ -11,6 +11,7 @@ public class TitleController : MonoBehaviour
     [SerializeField] TMP_Text nameText;
     [SerializeField] TMP_Text traitText;
     [SerializeField] TMP_Text storyText;
+    [SerializeField] TMP_Text titleText;
     [SerializeField] TitleCharacter[] characters;
 
     bool selecting;
@@ -27,6 +28,7 @@ public class TitleController : MonoBehaviour
     {
         enemies.SetActive(false);
         mainMenu.SetActive(false);
+        titleText.gameObject.SetActive(false);
         infoPanel.SetActive(true);
         selecting = true;
         SelectCharacter(characters[0]);
@@ -50,10 +52,8 @@ public class TitleController : MonoBehaviour
 
     public void OnConfirmPressed()
     {
-        if (!selecting || selected == null) return;
-
-        pendingSlot = -1;
-        slotPanel.Open(false, OnNewGameSlot);
+        SaveData.StartTemporaryGame(System.Array.IndexOf(characters, selected));
+        SceneManager.LoadScene("Village");
     }
 
     public void OnBackpressed()
@@ -63,25 +63,12 @@ public class TitleController : MonoBehaviour
         infoPanel.SetActive(false);
         enemies.SetActive(true);
         mainMenu.SetActive(true);
+        titleText.gameObject.SetActive(true);
 
-        foreach(var c in characters)
+        foreach (var c in characters)
         {
             c.SetRunning(true);
         }
-    }
-
-    void OnNewGameSlot(int slot)
-    {
-        if (SaveData.HasSlot(slot) && pendingSlot != slot)
-        {
-            pendingSlot = slot;
-            slotPanel.SetLable(slot, "슬롯 " + (slot + 1) + " : 덮어쓰려면 한 번 더 누르세요");
-            return;
-        }
-
-        int index = System.Array.IndexOf(characters, selected);
-        SaveData.StartNewGame(slot, index);
-        SceneManager.LoadScene("Village");
     }
 
     public void OnLoadPressed()

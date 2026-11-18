@@ -11,6 +11,7 @@ public class TitleCharacter : MonoBehaviour, IPointerClickHandler
     private void Awake()
     {
         animator = GetComponent<Animator>();
+        animator.SetBool("Running", true);
     }
 
     public void SetRunning(bool running)

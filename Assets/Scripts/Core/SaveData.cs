@@ -3,6 +3,7 @@ using UnityEngine;
 public static class SaveData
 {
     public const int SlotCount = 5;
+    public const int TempSlot = SlotCount;
     public const int StageCount = 5;
 
     const string ExistsKey = "Exists";
@@ -47,6 +48,14 @@ public static class SaveData
         SelectSlot(slot);
         PlayerPrefs.SetInt(Key(slot, ExistsKey), 1);
         PlayerPrefs.SetInt(Key(slot, CharacterKey), characterIndex);
+        PlayerPrefs.Save();
+    }
+
+    public static void StartTemporaryGame(int characterIndex)
+    {
+        DeleteSlot(TempSlot);
+        CurrentSlot = TempSlot;
+        PlayerPrefs.SetInt(Key(TempSlot, CharacterKey), characterIndex);
         PlayerPrefs.Save();
     }
 
