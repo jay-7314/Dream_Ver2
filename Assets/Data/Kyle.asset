@@ -22,3 +22,19 @@ MonoBehaviour:
   dashCooldown: 0.5
   attackDamage: 1
   overrideController: {fileID: 22100000, guid: b076873e9d5159444bdd29e42e0ab0bc, type: 2}
+  mapIdle: {fileID: 1182017412, guid: bca52103b333b3349b1d6a156a9cb77b, type: 3}
+  mapRunFrames:
+  - {fileID: -1616317294, guid: d310e29bdc948c44ba591599ae055ad3, type: 3}
+  - {fileID: 274124682, guid: 66471688175ff2144a9a0edc31bb5373, type: 3}
+  - {fileID: 740342978, guid: 2ab98239be6e6c046be407e7eaa0c2ce, type: 3}
+  - {fileID: -386023992, guid: 2829bcace39284a4f925434fae21e48d, type: 3}
+  - {fileID: -1484728797, guid: 1bd1d45d2cfcd2d4d9825611f5e59e17, type: 3}
+  - {fileID: 1935524444, guid: 1c3a94947ac4af84185dbe4a1428e82a, type: 3}
+  - {fileID: 1478967160, guid: 99b40b308f7142c47821dbc0916aeacd, type: 3}
+  - {fileID: 2060448728, guid: 18a6b2fcb923450478664e32f47a7cf6, type: 3}
+  - {fileID: 82263549, guid: 75155e94af5b2e04aae8d8ed48b8ca8f, type: 3}
+  - {fileID: -802298156, guid: 075d2d22ff358ac429ffb3782f8f31ad, type: 3}
+  - {fileID: 959694711, guid: 67385722c2c9c054d9f63a8dabf2fd70, type: 3}
+  - {fileID: -1381387944, guid: 262b9d32f6cff96458014abcc93c4966, type: 3}
+  - {fileID: -995567508, guid: dfd01c2334d6d4f4199ea14f0c8ac1e6, type: 3}
+  - {fileID: 1178559246, guid: 3daa36664bd412346af865f13ce1dbd0, type: 3}

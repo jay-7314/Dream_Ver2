@@ -16,8 +16,19 @@ MonoBehaviour:
   trait: "\uD559\uC0DD\uC784"
   story: "\uD559\uC0DD\uC774\uB2E4."
   maxHealth: 5
-  maveSpeed: 4
+  moveSpeed: 4
   jumpPower: 12
   dashSpeed: 12
   dashCooldown: 0.5
   attackDamage: 1
+  overrideController: {fileID: 0}
+  mapIdle: {fileID: 4723107735738678597, guid: 9645111ec024edb4a8af3fe812f274a6, type: 3}
+  mapRunFrames:
+  - {fileID: 4944230376442633554, guid: 7c0919ac1890c204ab3904f7933ac42a, type: 3}
+  - {fileID: -2274363484027164459, guid: 7c0919ac1890c204ab3904f7933ac42a, type: 3}
+  - {fileID: 8284087734974297348, guid: 7c0919ac1890c204ab3904f7933ac42a, type: 3}
+  - {fileID: 5304202850863732263, guid: 7c0919ac1890c204ab3904f7933ac42a, type: 3}
+  - {fileID: 2833043080597125133, guid: 7c0919ac1890c204ab3904f7933ac42a, type: 3}
+  - {fileID: -2217414122262695004, guid: 7c0919ac1890c204ab3904f7933ac42a, type: 3}
+  - {fileID: -4440497016933152808, guid: 7c0919ac1890c204ab3904f7933ac42a, type: 3}
+  - {fileID: 8676454946275842879, guid: 7c0919ac1890c204ab3904f7933ac42a, type: 3}

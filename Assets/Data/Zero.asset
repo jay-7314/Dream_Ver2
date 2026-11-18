@@ -22,3 +22,13 @@ MonoBehaviour:
   dashCooldown: 0.5
   attackDamage: 1
   overrideController: {fileID: 22100000, guid: af75faded773b7949bfd2811bc281ef8, type: 2}
+  mapIdle: {fileID: -7665798452422916851, guid: 14d05f0e834881a49bcab2d9a04d9157, type: 3}
+  mapRunFrames:
+  - {fileID: -4338152921262531995, guid: 14d05f0e834881a49bcab2d9a04d9157, type: 3}
+  - {fileID: 3167162719685559004, guid: 14d05f0e834881a49bcab2d9a04d9157, type: 3}
+  - {fileID: 8818564233701796544, guid: 14d05f0e834881a49bcab2d9a04d9157, type: 3}
+  - {fileID: 5979606941033246369, guid: 14d05f0e834881a49bcab2d9a04d9157, type: 3}
+  - {fileID: 1964908372728735976, guid: 14d05f0e834881a49bcab2d9a04d9157, type: 3}
+  - {fileID: 6554882457633446681, guid: 14d05f0e834881a49bcab2d9a04d9157, type: 3}
+  - {fileID: 8376465405476413565, guid: 14d05f0e834881a49bcab2d9a04d9157, type: 3}
+  - {fileID: 6569725051790290273, guid: 14d05f0e834881a49bcab2d9a04d9157, type: 3}
