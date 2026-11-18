@@ -181,6 +181,15 @@ public class PlayerController : MonoBehaviour
         rb.linearVelocity = Vector2.zero;
     }
 
+    public void ApplyStats(CharacterData data)
+    {
+        moveSpeed = data.moveSpeed;
+        jumpPower = data.jumpPower;
+        dashSpeed = data.dashSpeed;
+        dashCooldown = data.dashCooldown;
+        attackDamage = data.attackDamage;
+    }
+
     public void OnAttackHit()
     {
         Collider2D[] hits = Physics2D.OverlapBoxAll(attackPoint.position, attackSize, 0f, enemyLayer);

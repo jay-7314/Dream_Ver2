@@ -1,0 +1,22 @@
+using UnityEngine;
+
+[CreateAssetMenu(fileName = "CharacterData", menuName = "Dream/Character Data")]
+public class CharacterData : ScriptableObject
+{
+    public string displayName;
+    [TextArea(2, 4)] public string trait;
+    [TextArea(4, 10)] public string story;
+
+    [Header("능력치")]
+    public int maxHealth = 5;
+    public float moveSpeed = 4f;
+    public float jumpPower = 12f;
+    public float dashSpeed = 12f;
+    public float dashCooldown = 0.5f;
+    public int attackDamage = 1;
+
+    [Header("외형")]
+    public AnimatorOverrideController overrideController;
+    public Sprite mapIdle;
+    public Sprite[] mapRunFrames;
+}

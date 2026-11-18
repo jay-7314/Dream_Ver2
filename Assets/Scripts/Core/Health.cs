@@ -56,12 +56,13 @@ public class Health : MonoBehaviour
     public bool Heal(int amount)
     {
         if (dead) return false;
-        if(current >= maxHealth) return false;
+        if (current >= maxHealth) return false;
 
         current = Mathf.Min(maxHealth, current + amount);
         Debug.Log($"{name} 회복 체력 {current}/{maxHealth}");
         return true;
     }
+
 
     public void FallPenalty(float ratio)
     {
@@ -70,4 +71,11 @@ public class Health : MonoBehaviour
         current = Mathf.Max(1, current - loss);
         Debug.Log($"{name} 낙사 체력 {current}/{maxHealth}");
     }
+
+    public void SetMaxHealth(int value)
+    {
+        maxHealth = value;
+        current = maxHealth;
+    }
+
 }
