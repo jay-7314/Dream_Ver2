@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public static class SaveData
 {
@@ -20,6 +21,7 @@ public static class SaveData
     };
 
     public static int CurrentSlot { get; private set; }
+    public static bool IsTemporary => CurrentSlot == TempSlot;
 
     static string Key(int slot, string name)
     {
@@ -56,6 +58,25 @@ public static class SaveData
         DeleteSlot(TempSlot);
         CurrentSlot = TempSlot;
         PlayerPrefs.SetInt(Key(TempSlot, CharacterKey), characterIndex);
+        PlayerPrefs.Save();
+    }
+
+    public static void SaveTemporaryToSlot(int slot)
+    {
+        if (!IsTemporary) return;
+        slot = Mathf.Clamp(slot, 0, SlotCount - 1);
+
+        DeleteSlot(slot);
+        foreach(string name in allKeys)
+        {
+            if (PlayerPrefs.HasKey(Key(TempSlot, name)))
+            {
+                PlayerPrefs.SetInt(Key(slot, name), PlayerPrefs.GetInt(Key(TempSlot, name)));
+            }
+        }
+        PlayerPrefs.SetInt(Key(slot, ExistsKey), 1);
+        DeleteSlot(TempSlot);
+        SelectSlot(slot);
         PlayerPrefs.Save();
     }
 

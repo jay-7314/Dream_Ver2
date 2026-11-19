@@ -599,11 +599,11 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1847714097}
-  m_Father: {fileID: 1334755473}
+  m_Father: {fileID: 1732752388}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 170, y: -75}
+  m_AnchoredPosition: {x: -770, y: 235}
   m_SizeDelta: {x: 150, y: 80}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &349808544
@@ -2276,8 +2276,8 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0.25599998}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.1}
-    oldSize: {x: 0.65, y: 0.64}
+    pivot: {x: 0.5, y: 0.046875}
+    oldSize: {x: 0.9285714, y: 0.9142857}
     newSize: {x: 0.65, y: 0.64}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -3465,7 +3465,6 @@ RectTransform:
   - {fileID: 1090871113}
   - {fileID: 235106370}
   - {fileID: 1732752388}
-  - {fileID: 349808543}
   - {fileID: 1476316095}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -4658,6 +4657,7 @@ RectTransform:
   - {fileID: 1517417566}
   - {fileID: 491894203}
   - {fileID: 537061224}
+  - {fileID: 349808543}
   m_Father: {fileID: 1334755473}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
