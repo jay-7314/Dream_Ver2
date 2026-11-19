@@ -257,7 +257,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5df2de5617158b499af6894e4e10834, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  maxHealth: 4
+  maxHealth: 40
   invincibleTime: 0
   onDied:
     m_PersistentCalls:
@@ -368,7 +368,7 @@ MonoBehaviour:
   playerLayer:
     serializedVersion: 2
     m_Bits: 128
-  attackDamage: 1
+  attackDamage: 10
   attackSound: {fileID: 8300000, guid: 273e53420b720d441baac7b2e7d50d5e, type: 3}
 --- !u!114 &1886583418239670728
 MonoBehaviour:

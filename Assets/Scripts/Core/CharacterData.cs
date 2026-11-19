@@ -14,6 +14,7 @@ public class CharacterData : ScriptableObject
     public float dashSpeed = 12f;
     public float dashCooldown = 0.5f;
     public int attackDamage = 1;
+    public int defense;
 
     [Header("외형")]
     public AnimatorOverrideController overrideController;

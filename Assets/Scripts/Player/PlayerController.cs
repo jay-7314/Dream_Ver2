@@ -47,12 +47,14 @@ public class PlayerController : MonoBehaviour
     Animator anim;
     float attackTimer;
     float knockbackTimer;
+    PlayerEquipStats equipStats;
     #endregion
 
     public bool IsFalling => !isGround && rb.linearVelocity.y < -0.5f;
 
     private void Awake()
     {
+        equipStats = GetComponent<PlayerEquipStats>();
         col = GetComponent<CapsuleCollider2D>();
         rb = GetComponent<Rigidbody2D>();
         defaultGravity = rb.gravityScale;
@@ -203,7 +205,7 @@ public class PlayerController : MonoBehaviour
                 continue;
             }
             Health hp = h.GetComponent<Health>();
-            if (hp == null || !hp.TakeDamage(attackDamage)) continue;
+            if (hp == null || !hp.TakeDamage(attackDamage + (equipStats != null ? equipStats.AttackBonus : 0))) continue;
 
             IKnockbackable knockable = h.GetComponent<IKnockbackable>();
             if(knockable != null && !hp.IsDead)

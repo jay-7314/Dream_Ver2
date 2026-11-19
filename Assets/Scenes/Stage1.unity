@@ -6835,6 +6835,7 @@ GameObject:
   - component: {fileID: 874129766}
   - component: {fileID: 874129767}
   - component: {fileID: 874129768}
+  - component: {fileID: 874129769}
   m_Layer: 7
   m_Name: Player
   m_TagString: Player
@@ -7070,7 +7071,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5df2de5617158b499af6894e4e10834, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  maxHealth: 5
+  maxHealth: 50
   invincibleTime: 1
   onDied:
     m_PersistentCalls:
@@ -7188,6 +7189,20 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 1dc8f4956c6656741bee908cee55bc43, type: 2}
   - {fileID: 11400000, guid: 64d88777c4c62a84392a8c57df5edae0, type: 2}
   - {fileID: 11400000, guid: 14c8c64ef491b06418c538ba169d959a, type: 2}
+--- !u!114 &874129769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 874129755}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbab742b5e1d34d418d403434d4fff64, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerEquipStats
+  database: {fileID: 11400000, guid: bc200052697f09841bc06440d23a3cee, type: 2}
+  defenseScale: 5
 --- !u!1 &895688398
 GameObject:
   m_ObjectHideFlags: 0
@@ -10682,7 +10697,7 @@ MonoBehaviour:
   moveSpeed: 1.5
   stopRange: 1.5
   spriteFacing: 1
-  meleeRange: 2
+  meleeRange: 30
   rangedRange: 5
   attack1Time: 0.6
   attack2Time: 0.6
@@ -10692,7 +10707,7 @@ MonoBehaviour:
   playerLayer:
     serializedVersion: 2
     m_Bits: 128
-  attackDamage: 2
+  attackDamage: 20
   knockbackPower: 6
   knockbackUp: 4
   knockbackTime: 0.2
@@ -10806,7 +10821,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5df2de5617158b499af6894e4e10834, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  maxHealth: 15
+  maxHealth: 150
   invincibleTime: 0
   onDied:
     m_PersistentCalls:

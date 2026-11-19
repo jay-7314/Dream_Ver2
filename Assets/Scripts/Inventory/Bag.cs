@@ -144,6 +144,93 @@ public class Bag
         return equipped[(int)slot];
     }
 
+    // 가방 칸의 장비를 장비칸에 끼운다. 이미 낀 장비는 그 가방 칸으로 돌아온다.
+    public bool Equip(int bagIndex, ItemData item, WeaponKind allowedWeapon, out string message)
+    {
+        message = "";
+
+        if (bagIndex < 0 || bagIndex >= SlotCount || item == null)
+        {
+            message = "장착할 수 없습니다.";
+            return false;
+        }
+
+        ItemSlot bagSlot = slots[bagIndex];
+
+        if (bagSlot.IsEmpty || bagSlot.itemId != item.itemId)
+        {
+            message = "장착할 수 없습니다.";
+            return false;
+        }
+
+        if (item.type != ItemType.Equipment)
+        {
+            message = "장비가 아닙니다.";
+            return false;
+        }
+
+        if (item.equipSlot == EquipSlot.Weapon && item.weaponKind != allowedWeapon)
+        {
+            message = "이 캐릭터는 사용할 수 없는 무기입니다.";
+            return false;
+        }
+
+        ItemSlot equipSlot = equipped[(int)item.equipSlot];
+
+        string oldId = equipSlot.itemId;
+        int oldCount = equipSlot.count;
+        int oldLevel = equipSlot.level;
+        bool hadOld = !equipSlot.IsEmpty;
+
+        equipSlot.itemId = bagSlot.itemId;
+        equipSlot.count = 1;
+        equipSlot.level = bagSlot.level;
+
+        if (hadOld)
+        {
+            bagSlot.itemId = oldId;
+            bagSlot.count = oldCount;
+            bagSlot.level = oldLevel;
+        }
+        else
+        {
+            bagSlot.Clear();
+        }
+
+        message = "장착했습니다.";
+        return true;
+    }
+
+    // 장비칸의 장비를 가방의 빈 칸으로 옮긴다.
+    public bool Unequip(EquipSlot slot, out string message)
+    {
+        message = "";
+
+        ItemSlot equipSlot = equipped[(int)slot];
+
+        if (equipSlot.IsEmpty)
+        {
+            message = "낀 장비가 없습니다.";
+            return false;
+        }
+
+        foreach (ItemSlot bagSlot in slots)
+        {
+            if (!bagSlot.IsEmpty) continue;
+
+            bagSlot.itemId = equipSlot.itemId;
+            bagSlot.count = equipSlot.count;
+            bagSlot.level = equipSlot.level;
+            equipSlot.Clear();
+
+            message = "해제했습니다.";
+            return true;
+        }
+
+        message = "가방이 가득 찼습니다.";
+        return false;
+    }
+
     public string GetBelt(int index)
     {
         return belt[index];

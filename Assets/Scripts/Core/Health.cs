@@ -12,6 +12,7 @@ public class Health : MonoBehaviour
     int current;
     bool dead;
     float invincibleUntil;
+    PlayerEquipStats equip;
 
     public int Current => current;
     public int Max => maxHealth;
@@ -20,6 +21,7 @@ public class Health : MonoBehaviour
     private void Awake()
     {
         current = maxHealth;
+        equip = GetComponent<PlayerEquipStats>();
     }
 
     public bool TakeDamage(int amount)
@@ -28,6 +30,8 @@ public class Health : MonoBehaviour
 
         if (Time.time < invincibleUntil) return false;
         invincibleUntil = Time.time + invincibleTime;
+
+        if (equip != null) amount = equip.ReduceDamage(amount);
 
         current -= amount;
         Debug.Log($"{name} 체력 {current} / {maxHealth}");

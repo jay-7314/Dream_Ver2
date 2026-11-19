@@ -12,6 +12,7 @@ public class BagUI : MonoBehaviour
     [SerializeField] TMP_Text nameText;
     [SerializeField] TMP_Text descText;
     [SerializeField] TMP_Text priceText;
+    [SerializeField] Button equipButton;
 
     BagSlotUI[] slotUIs;
     int selected = -1;
@@ -58,6 +59,22 @@ public class BagUI : MonoBehaviour
         ShowDetail();
     }
 
+    public void OnEquipPressed()
+    {
+        if (selected < 0) return;
+
+        ItemSlot slot = Inventory.Bag.slots[selected];
+        if (slot.IsEmpty) return;
+
+        ItemData item = database.Get(slot.itemId);
+        if (item == null) return;
+
+        Inventory.Equip(selected, item, CharacterApplier.AllowedWeapon, out string message);
+
+        Refresh();
+        descText.text = message;
+    }
+
     void Refresh()
     {
         Bag bag = Inventory.Bag;
@@ -75,6 +92,8 @@ public class BagUI : MonoBehaviour
 
     void ShowDetail()
     {
+        equipButton.interactable = false;
+
         if (selected < 0)
         {
             nameText.text = "아이템을 선택하세요";
@@ -103,6 +122,7 @@ public class BagUI : MonoBehaviour
             return;
         }
 
+        equipButton.interactable = item.type == ItemType.Equipment;
         nameText.text = item.displayName;
         descText.text = item.description;
         priceText.text = "가격 " + item.price + "G";

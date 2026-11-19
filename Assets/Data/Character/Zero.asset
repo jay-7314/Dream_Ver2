@@ -15,12 +15,13 @@ MonoBehaviour:
   displayName: "\uC81C\uB85C"
   trait: "\uC5EC\uAE30\uC11C \uD0DC\uC5B4\uB09C \uC544\uC774"
   story: "\uC5EC\uAE30\uC5D0\uC11C \uD0DC\uC5B4\uB0AC\uB300"
-  maxHealth: 5
-  moveSpeed: 4
+  maxHealth: 50
+  moveSpeed: 5
   jumpPower: 12
   dashSpeed: 12
   dashCooldown: 0.5
-  attackDamage: 1
+  attackDamage: 10
+  defense: 0
   overrideController: {fileID: 22100000, guid: af75faded773b7949bfd2811bc281ef8, type: 2}
   mapIdle: {fileID: -1082626120, guid: 2ca88a89899d81c4d87d0a2aa225770d, type: 3}
   mapRunFrames:

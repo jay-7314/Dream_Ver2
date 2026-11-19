@@ -1,5 +1,3 @@
-using Unity.VisualScripting;
-
 public static class Inventory
 {
     static Bag bag;
@@ -9,7 +7,7 @@ public static class Inventory
     {
         get
         {
-            if(bag == null || loadedSlot != SaveData.CurrentSlot)
+            if (bag == null || loadedSlot != SaveData.CurrentSlot)
             {
                 bag = InventorySave.Load(SaveData.CurrentSlot);
                 loadedSlot = SaveData.CurrentSlot;
@@ -26,12 +24,13 @@ public static class Inventory
 
     public static bool CanAdd(ItemData item, int amount)
     {
-        return bag.CanAdd(item, amount);
+        return Bag.CanAdd(item, amount);
     }
 
     public static bool Add(ItemData item, int amount)
     {
-        if(!Bag.Add(item, amount)) return false;
+        if (!Bag.Add(item, amount)) return false;
+
         Save();
         return true;
     }
@@ -44,6 +43,22 @@ public static class Inventory
     public static bool Remove(string itemId, int amount)
     {
         if (!Bag.Remove(itemId, amount)) return false;
+
+        Save();
+        return true;
+    }
+
+    public static bool Equip(int bagIndex, ItemData item, WeaponKind allowedWeapon, out string message)
+    {
+        if (!Bag.Equip(bagIndex, item, allowedWeapon, out message)) return false;
+
+        Save();
+        return true;
+    }
+
+    public static bool Unequip(EquipSlot slot, out string message)
+    {
+        if (!Bag.Unequip(slot, out message)) return false;
 
         Save();
         return true;

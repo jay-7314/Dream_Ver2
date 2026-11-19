@@ -170,7 +170,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossProjectile
   speed: 6
-  damage: 1
+  damage: 10
   lifeTime: 4
   groundLayer:
     serializedVersion: 2
