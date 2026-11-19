@@ -347,7 +347,9 @@ UnityEngine.Animator::SetFloatString_Injected
 UnityEngine.Animator::SetIntegerString_Injected
 UnityEngine.Animator::SetTriggerID_Injected
 UnityEngine.Animator::SetTriggerString_Injected
+UnityEngine.Animator::set_runtimeAnimatorController_Injected
 UnityEngine.AnimatorClipInfo::InstanceIDToAnimationClipPPtr_Injected
+UnityEngine.AnimatorOverrideController::Internal_Create_Injected
 UnityEngine.Application::get_isBatchMode
 UnityEngine.Application::get_isFocused
 UnityEngine.Application::get_isPlaying
@@ -538,6 +540,7 @@ UnityEngine.CanvasRenderer::set_cull_Injected
 UnityEngine.CanvasRenderer::set_hasPopInstruction_Injected
 UnityEngine.CanvasRenderer::set_materialCount_Injected
 UnityEngine.CanvasRenderer::set_popMaterialCount_Injected
+UnityEngine.CapsuleCollider2D::set_size_Injected
 UnityEngine.Collider::get_enabled_Injected
 UnityEngine.Collider::get_attachedRigidbody_Injected
 UnityEngine.Collider::ClosestPoint_Injected
@@ -553,6 +556,7 @@ UnityEngine.Collider2D::GetShapeHash_Injected
 UnityEngine.Collider2D::GetShapeBounds_Injected
 UnityEngine.Collider2D::get_bounds_Injected
 UnityEngine.Collider2D::get_offset_Injected
+UnityEngine.Collider2D::set_offset_Injected
 UnityEngine.Collider2D::set_sharedMaterial_Injected
 UnityEngine.ColorGamutUtility::GetColorPrimaries
 UnityEngine.ColorGamutUtility::GetTransferFunction
@@ -1263,8 +1267,10 @@ UnityEngine.PlayerConnectionInternal::PollInternal
 UnityEngine.PlayerConnectionInternal::RegisterInternal_Injected
 UnityEngine.PlayerConnectionInternal::SendMessage_Injected
 UnityEngine.PlayerConnectionInternal::UnregisterInternal_Injected
+UnityEngine.PlayerPrefs::HasKey_Injected
 UnityEngine.PlayerPrefs::TrySetInt_Injected
 UnityEngine.PlayerPrefs::GetInt_Injected
+UnityEngine.PlayerPrefs::DeleteKey_Injected
 UnityEngine.PlayerPrefs::Save
 UnityEngine.PolygonCollider2D::GetTotalPointCount_Injected
 UnityEngine.PolygonCollider2D::get_pathCount_Injected
@@ -1969,6 +1975,7 @@ UnityEngine.Time::get_maximumDeltaTime
 UnityEngine.Time::get_realtimeSinceStartup
 UnityEngine.Time::get_smoothDeltaTime
 UnityEngine.Time::get_time
+UnityEngine.Time::get_timeScale
 UnityEngine.Time::get_unscaledDeltaTime
 UnityEngine.Time::get_unscaledTime
 UnityEngine.Time::get_timeAsRational_Injected

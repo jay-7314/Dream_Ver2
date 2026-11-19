@@ -34,3 +34,4 @@ MonoBehaviour:
   - {fileID: 8676454946275842879, guid: 7c0919ac1890c204ab3904f7933ac42a, type: 3}
   colliderOffset: {x: 0, y: 0.1}
   colliderSize: {x: 0.328125, y: 1.135715}
+  weaponKind: 1

@@ -10,6 +10,7 @@ public class SystemMenu : MonoBehaviour
     [SerializeField] GameObject saveButton;
     [SerializeField] GameObject unsavedText;
     [SerializeField] GameObject confirmPanel;
+    [SerializeField] BagUI bagUI;
 
     float prevTimeScale = 1f;
     int pendingSlot = -1;
@@ -23,6 +24,7 @@ public class SystemMenu : MonoBehaviour
 
     public void Open()
     {
+        if (bagUI.IsOpen) return;
         prevTimeScale = Time.timeScale;
         Time.timeScale = 0f;
         RefreshSaveState();
@@ -114,5 +116,17 @@ public class SystemMenu : MonoBehaviour
         Time.timeScale = 1f;
         GameSession.ResetRun();
         SceneManager.LoadScene("Title");
+    }
+
+    public void OnBagPressed()
+    {
+        menuPanel.SetActive(false);
+        bagUI.Open();
+    }
+
+    public void OnBagClosed()
+    {
+        bagUI.Close();
+        menuPanel.SetActive(true);
     }
 }

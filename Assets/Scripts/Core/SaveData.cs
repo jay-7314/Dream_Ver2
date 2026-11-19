@@ -1,23 +1,19 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public static class SaveData
 {
     public const int SlotCount = 5;
     public const int TempSlot = SlotCount;
-    public const int StageCount = 5;
 
     const string ExistsKey = "Exists";
     const string ClearKey = "ClearCount";
     const string GoldKey = "Gold";
     const string ScoreKey = "TotalScore";
-    const string PotionKey = "PotionCount";
     const string CharacterKey = "SelectedCharacter";
-    const string StageClearKey = "StageCleared_";
 
     static readonly string[] allKeys =
     {
-        ExistsKey, ClearKey, GoldKey, ScoreKey, PotionKey, CharacterKey
+        ExistsKey, ClearKey, GoldKey, ScoreKey, CharacterKey
     };
 
     public static int CurrentSlot { get; private set; }
@@ -42,6 +38,7 @@ public static class SaveData
     public static void SelectSlot(int slot)
     {
         CurrentSlot = Mathf.Clamp(slot, 0, SlotCount - 1);
+        Inventory.Reset();
     }
 
     public static void StartNewGame(int slot, int characterIndex)
@@ -57,6 +54,7 @@ public static class SaveData
     {
         DeleteSlot(TempSlot);
         CurrentSlot = TempSlot;
+        Inventory.Reset();
         PlayerPrefs.SetInt(Key(TempSlot, CharacterKey), characterIndex);
         PlayerPrefs.Save();
     }
@@ -67,7 +65,7 @@ public static class SaveData
         slot = Mathf.Clamp(slot, 0, SlotCount - 1);
 
         DeleteSlot(slot);
-        foreach(string name in allKeys)
+        foreach (string name in allKeys)
         {
             if (PlayerPrefs.HasKey(Key(TempSlot, name)))
             {
@@ -75,6 +73,7 @@ public static class SaveData
             }
         }
         PlayerPrefs.SetInt(Key(slot, ExistsKey), 1);
+        InventorySave.Copy(TempSlot, slot);
         DeleteSlot(TempSlot);
         SelectSlot(slot);
         PlayerPrefs.Save();
@@ -86,10 +85,7 @@ public static class SaveData
         {
             PlayerPrefs.DeleteKey(Key(slot, name));
         }
-        for (int stage = 1; stage <= StageCount; stage++)
-        {
-            PlayerPrefs.DeleteKey(Key(slot, StageClearKey + stage));
-        }
+        InventorySave.Delete(slot);
         PlayerPrefs.Save();
     }
 
@@ -125,39 +121,12 @@ public static class SaveData
         get { return PlayerPrefs.GetInt(Key(ScoreKey), 0); }
     }
 
-    public static int Potion => PlayerPrefs.GetInt(Key(PotionKey), 0);
-
     public static int SelectedCharacter => PlayerPrefs.GetInt(Key(CharacterKey), 0);
-
-    public static bool IsStageCleared(int stage)
-    {
-        return PlayerPrefs.GetInt(Key(StageClearKey + stage), 0) == 1;
-    }
-
-    public static void SetStageCleared(int stage)
-    {
-        PlayerPrefs.SetInt(Key(StageClearKey + stage), 1);
-        PlayerPrefs.Save();
-    }
 
     public static bool SpendGold(int price)
     {
         if (Gold < price) return false;
         PlayerPrefs.SetInt(Key(GoldKey), Gold - price);
-        PlayerPrefs.Save();
-        return true;
-    }
-
-    public static void AddPotion(int count)
-    {
-        PlayerPrefs.SetInt(Key(PotionKey), Potion + count);
-        PlayerPrefs.Save();
-    }
-
-    public static bool UsePotion()
-    {
-        if (Potion <= 0) return false;
-        PlayerPrefs.SetInt(Key(PotionKey), Potion - 1);
         PlayerPrefs.Save();
         return true;
     }

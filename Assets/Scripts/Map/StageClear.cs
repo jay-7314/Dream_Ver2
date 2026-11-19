@@ -18,7 +18,6 @@ public class StageClear : MonoBehaviour
     [SerializeField] TextMeshProUGUI deathText;
     [SerializeField] int clearScore = 1000;
 
-    [SerializeField] int stageNumber = 1;
 
     bool done;
     int lastGold;
@@ -43,7 +42,6 @@ public class StageClear : MonoBehaviour
         done = true;
         int gold = GameSession.CalcClearGold();
         SaveData.AddClearResult(gold, clearScore);
-        SaveData.SetStageCleared(stageNumber);
         lastGold = gold;
         Debug.Log($"저장됨 : 클리어 {SaveData.ClearCount}회, 골드 {SaveData.Gold}, 누적 점수 {SaveData.TotalScore}");
 

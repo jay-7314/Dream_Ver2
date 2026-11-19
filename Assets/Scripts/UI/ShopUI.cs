@@ -8,11 +8,17 @@ public class ShopUI : MonoBehaviour
     [SerializeField] TextMeshProUGUI potionText;
     [SerializeField] TextMeshProUGUI messageText;
     [SerializeField] PlayerController player;
-    [SerializeField] int potionPrice = 300;
+    [SerializeField] ItemData[] potionItems;
+    [SerializeField] TextMeshProUGUI[] buyButtonLabels;
 
     void Awake()
     {
         panel.SetActive(false);
+
+        for (int i = 0; i < potionItems.Length && i < buyButtonLabels.Length; i++)
+        {
+            buyButtonLabels[i].text = potionItems[i].displayName + "  " + potionItems[i].price + "G";
+        }
     }
 
     public void Open()
@@ -31,23 +37,37 @@ public class ShopUI : MonoBehaviour
         if (player != null) player.SetInputLocked(false);
     }
 
-    public void BuyPotion()
+    public void BuyPotion(int index)
     {
-        if (SaveData.SpendGold(potionPrice))
+        ItemData item = potionItems[index];
+
+        if (!Inventory.CanAdd(item, 1))
         {
-            SaveData.AddPotion(1);
-            messageText.text = "체력 물약을 구매했습니다.";
+            messageText.text = "가방이 가득 찼습니다.";
+            return;
+        }
+
+        if (SaveData.SpendGold(item.price))
+        {
+            Inventory.Add(item, 1);
+            messageText.text = item.displayName + "을(를) 구매했습니다.";
         }
         else
         {
             messageText.text = "골드가 부족합니다.";
         }
+
         Refresh();
     }
 
     void Refresh()
     {
         goldText.text = "보유 골드 : " + SaveData.Gold;
-        potionText.text = "보유 물약 : " + SaveData.Potion;
+
+        int total = 0;
+        foreach (ItemData item in potionItems)
+            total += Inventory.Bag.CountOf(item.itemId);
+
+        potionText.text = "보유 물약 : " + total;
     }
 }

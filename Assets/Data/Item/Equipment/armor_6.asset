@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40f01ca1021740648ae24fad13f9df64, type: 3}
+  m_Name: armor_6
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemId: armor_6
+  displayName: "\uAC11\uC637 6\uB4F1\uAE09"
+  description: "\uBC29\uC5B4\uB825 +12"
+  icon: {fileID: -1097344358660043632, guid: 46ee9df1d9a2cb54891e27bc87e66cba, type: 3}
+  type: 1
+  maxStack: 1
+  price: 18000
+  healRatio: 0
+  equipSlot: 2
+  grade: 6
+  attackBonus: 0
+  defenseBonus: 12
+  weaponKind: 0

@@ -23,4 +23,7 @@ public class CharacterData : ScriptableObject
     [Header("충돌영역")]
     public Vector2 colliderOffset = new Vector2(0f, 0.5163f);
     public Vector2 colliderSize = new Vector2(0.328125f, 1.135715f);
+
+    [Header("장비")]
+    public WeaponKind weaponKind;
 }

@@ -16,7 +16,6 @@ public class TitleController : MonoBehaviour
 
     bool selecting;
     TitleCharacter selected;
-    int pendingSlot = -1;
 
     void Awake()
     {
@@ -73,7 +72,6 @@ public class TitleController : MonoBehaviour
 
     public void OnLoadPressed()
     {
-        pendingSlot = -1;
         slotPanel.Open(true, OnLoadSlot);
     }
 

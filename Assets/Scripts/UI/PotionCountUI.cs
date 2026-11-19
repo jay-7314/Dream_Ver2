@@ -7,9 +7,11 @@ public class PotionCountUI : MonoBehaviour
 
     int lastCount = -1;
 
-    private void Update()
+    void Update()
     {
-        int count = SaveData.Potion;
+        string id = Inventory.Bag.GetBelt(0);
+        int count = string.IsNullOrEmpty(id) ? 0 : Inventory.CountOf(id);
+
         if (count == lastCount) return;
 
         lastCount = count;
