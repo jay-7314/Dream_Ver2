@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemId: ring_4
   displayName: "\uBC18\uC9C0 4\uB4F1\uAE09"
-  description: "\uACF5\uACA9\uB825 +4"
+  description: "\uACF5\uACA9\uB825 +8"
   icon: {fileID: -539408104399558635, guid: b74b77dfbd292634e9dacd89c15c1446, type: 3}
   type: 1
   maxStack: 1
-  price: 10000
+  price: 11500
   healRatio: 0
   equipSlot: 5
   grade: 4
-  attackBonus: 4
+  attackBonus: 8
   defenseBonus: 0
   weaponKind: 0

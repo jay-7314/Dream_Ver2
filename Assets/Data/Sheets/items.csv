@@ -1,60 +1,60 @@
-itemId,displayName,description,type,equipSlot,weaponKind,grade,price,maxStack,healRatio,attackBonus,defenseBonus
-potion_large,´ëÇü Ã¼·Â ¹°¾à,80% Ã¼·ÂÀÌ Ã¤¿öÁı´Ï´Ù.,Potion,Weapon,None,1,500,99,0.8,0,0
-potion_medium,ÁßÇü Ã¼·Â ¹°¾à,50% Ã¼·ÂÀÌ Ã¤¿öÁı´Ï´Ù.,Potion,Weapon,None,1,250,99,0.5,0,0
-potion_small,¼ÒÇë Ã¼·Â ¹°¾à,20% Ã¼·ÂÀÌ Ã¤¿öÁı´Ï´Ù.,Potion,Weapon,None,1,100,99,0.2,0,0
-axe_1,µµ³¢ 1µî±Ş,°ø°İ·Â +1,Equipment,Weapon,Axe,1,3000,1,0,1,0
-axe_2,µµ³¢ 2µî±Ş,°ø°İ·Â +2,Equipment,Weapon,Axe,2,6000,1,0,2,0
-axe_3,µµ³¢ 3µî±Ş,°ø°İ·Â +3,Equipment,Weapon,Axe,3,9000,1,0,3,0
-axe_4,µµ³¢ 4µî±Ş,°ø°İ·Â +4,Equipment,Weapon,Axe,4,12000,1,0,4,0
-axe_5,µµ³¢ 5µî±Ş,°ø°İ·Â +5,Equipment,Weapon,Axe,5,15000,1,0,5,0
-axe_6,µµ³¢ 6µî±Ş,°ø°İ·Â +6,Equipment,Weapon,Axe,6,18000,1,0,6,0
-axe_7,µµ³¢ 7µî±Ş,°ø°İ·Â +7,Equipment,Weapon,Axe,7,21000,1,0,7,0
-sword_1,°Ë 1µî±Ş,°ø°İ·Â +1,Equipment,Weapon,Sword,1,3000,1,0,1,0
-sword_2,°Ë 2µî±Ş,°ø°İ·Â +2,Equipment,Weapon,Sword,2,6000,1,0,2,0
-sword_3,°Ë 3µî±Ş,°ø°İ·Â +3,Equipment,Weapon,Sword,3,9000,1,0,3,0
-sword_4,°Ë 4µî±Ş,°ø°İ·Â +4,Equipment,Weapon,Sword,4,12000,1,0,4,0
-sword_5,°Ë 5µî±Ş,°ø°İ·Â +5,Equipment,Weapon,Sword,5,15000,1,0,5,0
-sword_6,°Ë 6µî±Ş,°ø°İ·Â +6,Equipment,Weapon,Sword,6,18000,1,0,6,0
-sword_7,°Ë 7µî±Ş,°ø°İ·Â +7,Equipment,Weapon,Sword,7,21000,1,0,7,0
-helmet_1,Çï¸ä 1µî±Ş,¹æ¾î·Â +1,Equipment,Helmet,None,1,1500,1,0,0,1
-helmet_2,Çï¸ä 2µî±Ş,¹æ¾î·Â +2,Equipment,Helmet,None,2,3000,1,0,0,2
-helmet_3,Çï¸ä 3µî±Ş,¹æ¾î·Â +3,Equipment,Helmet,None,3,4500,1,0,0,3
-helmet_4,Çï¸ä 4µî±Ş,¹æ¾î·Â +4,Equipment,Helmet,None,4,6000,1,0,0,4
-helmet_5,Çï¸ä 5µî±Ş,¹æ¾î·Â +5,Equipment,Helmet,None,5,7500,1,0,0,5
-helmet_6,Çï¸ä 6µî±Ş,¹æ¾î·Â +6,Equipment,Helmet,None,6,9000,1,0,0,6
-helmet_7,Çï¸ä 7µî±Ş,¹æ¾î·Â +7,Equipment,Helmet,None,7,10500,1,0,0,7
-armor_1,°©¿Ê 1µî±Ş,¹æ¾î·Â +2,Equipment,Armor,None,1,3000,1,0,0,2
-armor_2,°©¿Ê 2µî±Ş,¹æ¾î·Â +4,Equipment,Armor,None,2,6000,1,0,0,4
-armor_3,°©¿Ê 3µî±Ş,¹æ¾î·Â +6,Equipment,Armor,None,3,9000,1,0,0,6
-armor_4,°©¿Ê 4µî±Ş,¹æ¾î·Â +8,Equipment,Armor,None,4,12000,1,0,0,8
-armor_5,°©¿Ê 5µî±Ş,¹æ¾î·Â +10,Equipment,Armor,None,5,15000,1,0,0,10
-armor_6,°©¿Ê 6µî±Ş,¹æ¾î·Â +12,Equipment,Armor,None,6,18000,1,0,0,12
-armor_7,°©¿Ê 7µî±Ş,¹æ¾î·Â +14,Equipment,Armor,None,7,21000,1,0,0,14
-pants_1,¹ÙÁö 1µî±Ş,¹æ¾î·Â +1,Equipment,Pants,None,1,2000,1,0,0,1
-pants_2,¹ÙÁö 2µî±Ş,¹æ¾î·Â +2,Equipment,Pants,None,2,4000,1,0,0,2
-pants_3,¹ÙÁö 3µî±Ş,¹æ¾î·Â +3,Equipment,Pants,None,3,6000,1,0,0,3
-pants_4,¹ÙÁö 4µî±Ş,¹æ¾î·Â +4,Equipment,Pants,None,4,8000,1,0,0,4
-pants_5,¹ÙÁö 5µî±Ş,¹æ¾î·Â +5,Equipment,Pants,None,5,10000,1,0,0,5
-pants_6,¹ÙÁö 6µî±Ş,¹æ¾î·Â +6,Equipment,Pants,None,6,12000,1,0,0,6
-pants_7,¹ÙÁö 7µî±Ş,¹æ¾î·Â +7,Equipment,Pants,None,7,14000,1,0,0,7
-boots_1,ºÎÃ÷ 1µî±Ş,¹æ¾î·Â +1,Equipment,Boots,None,1,1500,1,0,0,1
-boots_2,ºÎÃ÷ 2µî±Ş,¹æ¾î·Â +2,Equipment,Boots,None,2,3000,1,0,0,2
-boots_3,ºÎÃ÷ 3µî±Ş,¹æ¾î·Â +3,Equipment,Boots,None,3,4500,1,0,0,3
-boots_4,ºÎÃ÷ 4µî±Ş,¹æ¾î·Â +4,Equipment,Boots,None,4,6000,1,0,0,4
-boots_5,ºÎÃ÷ 5µî±Ş,¹æ¾î·Â +5,Equipment,Boots,None,5,7500,1,0,0,5
-boots_6,ºÎÃ÷ 6µî±Ş,¹æ¾î·Â +6,Equipment,Boots,None,6,9000,1,0,0,6
-boots_7,ºÎÃ÷ 7µî±Ş,¹æ¾î·Â +7,Equipment,Boots,None,7,10500,1,0,0,7
-ring_1,¹İÁö 1µî±Ş,°ø°İ·Â +1,Equipment,Ring,None,1,2500,1,0,1,0
-ring_2,¹İÁö 2µî±Ş,°ø°İ·Â +2,Equipment,Ring,None,2,5000,1,0,2,0
-ring_3,¹İÁö 3µî±Ş,°ø°İ·Â +3,Equipment,Ring,None,3,7500,1,0,3,0
-ring_4,¹İÁö 4µî±Ş,°ø°İ·Â +4,Equipment,Ring,None,4,10000,1,0,4,0
-ring_5,¹İÁö 5µî±Ş,°ø°İ·Â +5,Equipment,Ring,None,5,12500,1,0,5,0
-ring_6,¹İÁö 6µî±Ş,°ø°İ·Â +6,Equipment,Ring,None,6,15000,1,0,6,0
-ring_7,¹İÁö 7µî±Ş,°ø°İ·Â +7,Equipment,Ring,None,7,17500,1,0,7,0
-necklace_1,¸ñ°ÉÀÌ 1µî±Ş,¹æ¾î·Â +1,Equipment,Necklace,None,1,2500,1,0,0,1
-necklace_2,¸ñ°ÉÀÌ 2µî±Ş,¹æ¾î·Â +2,Equipment,Necklace,None,2,5000,1,0,0,2
-necklace_3,¸ñ°ÉÀÌ 3µî±Ş,¹æ¾î·Â +3,Equipment,Necklace,None,3,7500,1,0,0,3
-necklace_4,¸ñ°ÉÀÌ 4µî±Ş,¹æ¾î·Â +4,Equipment,Necklace,None,4,10000,1,0,0,4
-necklace_5,¸ñ°ÉÀÌ 5µî±Ş,¹æ¾î·Â +5,Equipment,Necklace,None,5,12500,1,0,0,5
-necklace_6,¸ñ°ÉÀÌ 6µî±Ş,¹æ¾î·Â +6,Equipment,Necklace,None,6,15000,1,0,0,6
-necklace_7,¸ñ°ÉÀÌ 7µî±Ş,¹æ¾î·Â +7,Equipment,Necklace,None,7,17500,1,0,0,7
+ï»¿itemId,displayName,description,type,equipSlot,weaponKind,grade,price,maxStack,healRatio,attackBonus,defenseBonus
+potion_large,ëŒ€í˜• ì²´ë ¥ ë¬¼ì•½,80% ì²´ë ¥ì´ ì±„ì›Œì§‘ë‹ˆë‹¤.,Potion,Weapon,None,1,500,99,0.8,0,0
+potion_medium,ì¤‘í˜• ì²´ë ¥ ë¬¼ì•½,50% ì²´ë ¥ì´ ì±„ì›Œì§‘ë‹ˆë‹¤.,Potion,Weapon,None,1,250,99,0.5,0,0
+potion_small,ì†Œí˜• ì²´ë ¥ ë¬¼ì•½,20% ì²´ë ¥ì´ ì±„ì›Œì§‘ë‹ˆë‹¤.,Potion,Weapon,None,1,100,99,0.2,0,0
+axe_1,ë„ë¼ 1ë“±ê¸‰,ê³µê²©ë ¥ +3,Equipment,Weapon,Axe,1,3000,1,0,3,0
+axe_2,ë„ë¼ 2ë“±ê¸‰,ê³µê²©ë ¥ +6,Equipment,Weapon,Axe,2,6000,1,0,6,0
+axe_3,ë„ë¼ 3ë“±ê¸‰,ê³µê²©ë ¥ +9,Equipment,Weapon,Axe,3,9000,1,0,9,0
+axe_4,ë„ë¼ 4ë“±ê¸‰,ê³µê²©ë ¥ +12,Equipment,Weapon,Axe,4,15000,1,0,12,0
+axe_5,ë„ë¼ 5ë“±ê¸‰,ê³µê²©ë ¥ +15,Equipment,Weapon,Axe,5,24000,1,0,15,0
+axe_6,ë„ë¼ 6ë“±ê¸‰,ê³µê²©ë ¥ +18,Equipment,Weapon,Axe,6,36000,1,0,18,0
+axe_7,ë„ë¼ 7ë“±ê¸‰,ê³µê²©ë ¥ +21,Equipment,Weapon,Axe,7,48000,1,0,21,0
+sword_1,ê²€ 1ë“±ê¸‰,ê³µê²©ë ¥ +3,Equipment,Weapon,Sword,1,3000,1,0,3,0
+sword_2,ê²€ 2ë“±ê¸‰,ê³µê²©ë ¥ +6,Equipment,Weapon,Sword,2,6000,1,0,6,0
+sword_3,ê²€ 3ë“±ê¸‰,ê³µê²©ë ¥ +9,Equipment,Weapon,Sword,3,9000,1,0,9,0
+sword_4,ê²€ 4ë“±ê¸‰,ê³µê²©ë ¥ +12,Equipment,Weapon,Sword,4,15000,1,0,12,0
+sword_5,ê²€ 5ë“±ê¸‰,ê³µê²©ë ¥ +15,Equipment,Weapon,Sword,5,24000,1,0,15,0
+sword_6,ê²€ 6ë“±ê¸‰,ê³µê²©ë ¥ +18,Equipment,Weapon,Sword,6,36000,1,0,18,0
+sword_7,ê²€ 7ë“±ê¸‰,ê³µê²©ë ¥ +21,Equipment,Weapon,Sword,7,48000,1,0,21,0
+helmet_1,í—¬ë©§ 1ë“±ê¸‰,ë°©ì–´ë ¥ +1,Equipment,Helmet,None,1,1500,1,0,0,1
+helmet_2,í—¬ë©§ 2ë“±ê¸‰,ë°©ì–´ë ¥ +2,Equipment,Helmet,None,2,3000,1,0,0,2
+helmet_3,í—¬ë©§ 3ë“±ê¸‰,ë°©ì–´ë ¥ +3,Equipment,Helmet,None,3,4500,1,0,0,3
+helmet_4,í—¬ë©§ 4ë“±ê¸‰,ë°©ì–´ë ¥ +4,Equipment,Helmet,None,4,7500,1,0,0,4
+helmet_5,í—¬ë©§ 5ë“±ê¸‰,ë°©ì–´ë ¥ +5,Equipment,Helmet,None,5,12000,1,0,0,5
+helmet_6,í—¬ë©§ 6ë“±ê¸‰,ë°©ì–´ë ¥ +6,Equipment,Helmet,None,6,18000,1,0,0,6
+helmet_7,í—¬ë©§ 7ë“±ê¸‰,ë°©ì–´ë ¥ +7,Equipment,Helmet,None,7,24000,1,0,0,7
+armor_1,ê°‘ì˜· 1ë“±ê¸‰,ë°©ì–´ë ¥ +2,Equipment,Armor,None,1,3000,1,0,0,2
+armor_2,ê°‘ì˜· 2ë“±ê¸‰,ë°©ì–´ë ¥ +4,Equipment,Armor,None,2,6000,1,0,0,4
+armor_3,ê°‘ì˜· 3ë“±ê¸‰,ë°©ì–´ë ¥ +6,Equipment,Armor,None,3,9000,1,0,0,6
+armor_4,ê°‘ì˜· 4ë“±ê¸‰,ë°©ì–´ë ¥ +8,Equipment,Armor,None,4,15000,1,0,0,8
+armor_5,ê°‘ì˜· 5ë“±ê¸‰,ë°©ì–´ë ¥ +10,Equipment,Armor,None,5,24000,1,0,0,10
+armor_6,ê°‘ì˜· 6ë“±ê¸‰,ë°©ì–´ë ¥ +12,Equipment,Armor,None,6,36000,1,0,0,12
+armor_7,ê°‘ì˜· 7ë“±ê¸‰,ë°©ì–´ë ¥ +14,Equipment,Armor,None,7,48000,1,0,0,14
+pants_1,ë°”ì§€ 1ë“±ê¸‰,ë°©ì–´ë ¥ +1,Equipment,Pants,None,1,1500,1,0,0,1
+pants_2,ë°”ì§€ 2ë“±ê¸‰,ë°©ì–´ë ¥ +2,Equipment,Pants,None,2,3000,1,0,0,2
+pants_3,ë°”ì§€ 3ë“±ê¸‰,ë°©ì–´ë ¥ +3,Equipment,Pants,None,3,4500,1,0,0,3
+pants_4,ë°”ì§€ 4ë“±ê¸‰,ë°©ì–´ë ¥ +4,Equipment,Pants,None,4,7500,1,0,0,4
+pants_5,ë°”ì§€ 5ë“±ê¸‰,ë°©ì–´ë ¥ +5,Equipment,Pants,None,5,12000,1,0,0,5
+pants_6,ë°”ì§€ 6ë“±ê¸‰,ë°©ì–´ë ¥ +6,Equipment,Pants,None,6,18000,1,0,0,6
+pants_7,ë°”ì§€ 7ë“±ê¸‰,ë°©ì–´ë ¥ +7,Equipment,Pants,None,7,24000,1,0,0,7
+boots_1,ë¶€ì¸  1ë“±ê¸‰,ë°©ì–´ë ¥ +1,Equipment,Boots,None,1,1500,1,0,0,1
+boots_2,ë¶€ì¸  2ë“±ê¸‰,ë°©ì–´ë ¥ +2,Equipment,Boots,None,2,3000,1,0,0,2
+boots_3,ë¶€ì¸  3ë“±ê¸‰,ë°©ì–´ë ¥ +3,Equipment,Boots,None,3,4500,1,0,0,3
+boots_4,ë¶€ì¸  4ë“±ê¸‰,ë°©ì–´ë ¥ +4,Equipment,Boots,None,4,7500,1,0,0,4
+boots_5,ë¶€ì¸  5ë“±ê¸‰,ë°©ì–´ë ¥ +5,Equipment,Boots,None,5,12000,1,0,0,5
+boots_6,ë¶€ì¸  6ë“±ê¸‰,ë°©ì–´ë ¥ +6,Equipment,Boots,None,6,18000,1,0,0,6
+boots_7,ë¶€ì¸  7ë“±ê¸‰,ë°©ì–´ë ¥ +7,Equipment,Boots,None,7,24000,1,0,0,7
+ring_1,ë°˜ì§€ 1ë“±ê¸‰,ê³µê²©ë ¥ +2,Equipment,Ring,None,1,2500,1,0,2,0
+ring_2,ë°˜ì§€ 2ë“±ê¸‰,ê³µê²©ë ¥ +4,Equipment,Ring,None,2,4500,1,0,4,0
+ring_3,ë°˜ì§€ 3ë“±ê¸‰,ê³µê²©ë ¥ +6,Equipment,Ring,None,3,7000,1,0,6,0
+ring_4,ë°˜ì§€ 4ë“±ê¸‰,ê³µê²©ë ¥ +8,Equipment,Ring,None,4,11500,1,0,8,0
+ring_5,ë°˜ì§€ 5ë“±ê¸‰,ê³µê²©ë ¥ +10,Equipment,Ring,None,5,18000,1,0,10,0
+ring_6,ë°˜ì§€ 6ë“±ê¸‰,ê³µê²©ë ¥ +12,Equipment,Ring,None,6,27000,1,0,12,0
+ring_7,ë°˜ì§€ 7ë“±ê¸‰,ê³µê²©ë ¥ +14,Equipment,Ring,None,7,36000,1,0,14,0
+necklace_1,ëª©ê±¸ì´ 1ë“±ê¸‰,ë°©ì–´ë ¥ +1,Equipment,Necklace,None,1,2500,1,0,0,1
+necklace_2,ëª©ê±¸ì´ 2ë“±ê¸‰,ë°©ì–´ë ¥ +2,Equipment,Necklace,None,2,4500,1,0,0,2
+necklace_3,ëª©ê±¸ì´ 3ë“±ê¸‰,ë°©ì–´ë ¥ +3,Equipment,Necklace,None,3,7000,1,0,0,3
+necklace_4,ëª©ê±¸ì´ 4ë“±ê¸‰,ë°©ì–´ë ¥ +4,Equipment,Necklace,None,4,11500,1,0,0,4
+necklace_5,ëª©ê±¸ì´ 5ë“±ê¸‰,ë°©ì–´ë ¥ +5,Equipment,Necklace,None,5,18000,1,0,0,5
+necklace_6,ëª©ê±¸ì´ 6ë“±ê¸‰,ë°©ì–´ë ¥ +6,Equipment,Necklace,None,6,27000,1,0,0,6
+necklace_7,ëª©ê±¸ì´ 7ë“±ê¸‰,ë°©ì–´ë ¥ +7,Equipment,Necklace,None,7,36000,1,0,0,7

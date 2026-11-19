@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemId: axe_4
   displayName: "\uB3C4\uB07C 4\uB4F1\uAE09"
-  description: "\uACF5\uACA9\uB825 +4"
+  description: "\uACF5\uACA9\uB825 +12"
   icon: {fileID: -6858756427618378836, guid: b74b77dfbd292634e9dacd89c15c1446, type: 3}
   type: 1
   maxStack: 1
-  price: 12000
+  price: 15000
   healRatio: 0
   equipSlot: 0
   grade: 4
-  attackBonus: 4
+  attackBonus: 12
   defenseBonus: 0
   weaponKind: 2

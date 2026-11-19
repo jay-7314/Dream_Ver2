@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemId: ring_1
   displayName: "\uBC18\uC9C0 1\uB4F1\uAE09"
-  description: "\uACF5\uACA9\uB825 +1"
+  description: "\uACF5\uACA9\uB825 +2"
   icon: {fileID: -3785317444501590246, guid: b74b77dfbd292634e9dacd89c15c1446, type: 3}
   type: 1
   maxStack: 1
@@ -22,6 +22,6 @@ MonoBehaviour:
   healRatio: 0
   equipSlot: 5
   grade: 1
-  attackBonus: 1
+  attackBonus: 2
   defenseBonus: 0
   weaponKind: 0

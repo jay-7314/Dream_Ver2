@@ -7202,7 +7202,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerEquipStats
   database: {fileID: 11400000, guid: bc200052697f09841bc06440d23a3cee, type: 2}
-  defenseScale: 5
+  defenseScale: 3
 --- !u!1 &895688398
 GameObject:
   m_ObjectHideFlags: 0

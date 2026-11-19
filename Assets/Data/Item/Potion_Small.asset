@@ -13,10 +13,15 @@ MonoBehaviour:
   m_Name: Potion_Small
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemId: potion_small
-  displayName: "\uC18C\uD5DD \uCCB4\uB825 \uBB3C\uC57D"
+  displayName: "\uC18C\uD615 \uCCB4\uB825 \uBB3C\uC57D"
   description: "20% \uCCB4\uB825\uC774 \uCC44\uC6CC\uC9D1\uB2C8\uB2E4."
   icon: {fileID: 21300000, guid: 83669ad259d236b43be9d27ce056b9b0, type: 3}
   type: 0
   maxStack: 99
   price: 100
   healRatio: 0.2
+  equipSlot: 0
+  grade: 1
+  attackBonus: 0
+  defenseBonus: 0
+  weaponKind: 0

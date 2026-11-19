@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemId: sword_2
   displayName: "\uAC80 2\uB4F1\uAE09"
-  description: "\uACF5\uACA9\uB825 +2"
+  description: "\uACF5\uACA9\uB825 +6"
   icon: {fileID: 6528870012582098820, guid: b74b77dfbd292634e9dacd89c15c1446, type: 3}
   type: 1
   maxStack: 1
@@ -22,6 +22,6 @@ MonoBehaviour:
   healRatio: 0
   equipSlot: 0
   grade: 2
-  attackBonus: 2
+  attackBonus: 6
   defenseBonus: 0
   weaponKind: 1

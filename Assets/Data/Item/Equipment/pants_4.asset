@@ -18,7 +18,7 @@ MonoBehaviour:
   icon: {fileID: -3978170230371463964, guid: b74b77dfbd292634e9dacd89c15c1446, type: 3}
   type: 1
   maxStack: 1
-  price: 8000
+  price: 7500
   healRatio: 0
   equipSlot: 3
   grade: 4
