@@ -11,8 +11,11 @@ public class CharacterApplier : MonoBehaviour
 
         GetComponent<PlayerController>().ApplyStats(data);
         GetComponent<Health>().SetMaxHealth(data.maxHealth);
+        CapsuleCollider2D col = GetComponent<CapsuleCollider2D>();
+        col.offset = data.colliderOffset;
+        col.size = data.colliderSize;
 
-        if(data.overrideController != null)
+        if (data.overrideController != null)
         {
             GetComponent<Animator>().runtimeAnimatorController = data.overrideController;
         }

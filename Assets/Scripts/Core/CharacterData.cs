@@ -19,4 +19,8 @@ public class CharacterData : ScriptableObject
     public AnimatorOverrideController overrideController;
     public Sprite mapIdle;
     public Sprite[] mapRunFrames;
+
+    [Header("충돌영역")]
+    public Vector2 colliderOffset = new Vector2(0f, 0.5163f);
+    public Vector2 colliderSize = new Vector2(0.328125f, 1.135715f);
 }
