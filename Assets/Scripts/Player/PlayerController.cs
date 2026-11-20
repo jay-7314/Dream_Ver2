@@ -33,6 +33,8 @@ public class PlayerController : MonoBehaviour
     private float jumpLockTimer;
     private float dashTimer;
     private float dashCooldownCounter;
+    float speedBuffRatio = 1f;
+    float speedBuffEnd;
     private bool dashRequested;
     private float facing = 1f;
     private float defaultGravity;
@@ -156,7 +158,7 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        rb.linearVelocity = new Vector2(moveInput * moveSpeed, rb.linearVelocity.y);
+        rb.linearVelocity = new Vector2(moveInput * moveSpeed * SpeedMultiplier, rb.linearVelocity.y);
 
         if (jumpRequested)
         {
@@ -231,5 +233,22 @@ public class PlayerController : MonoBehaviour
         if (attackPoint == null) return;
         Gizmos.color = Color.red;
         Gizmos.DrawWireCube(attackPoint.position, attackSize);
+    }
+    public void AddSpeedBuff(float ratio, float seconds)
+    {
+        speedBuffRatio = ratio;
+        speedBuffEnd = Time.time + seconds;
+    }
+
+    float SpeedMultiplier
+    {
+        get { return Time.time < speedBuffEnd ? speedBuffRatio : 1f; }
+    }
+
+    [ContextMenu("Test Speed")]
+    void TestSpeedBuff()
+    {
+        AddSpeedBuff(1.5f, 10f);
+        Debug.Log("테스트 이동속도 버프 : 1.5배, 10초");
     }
 }
