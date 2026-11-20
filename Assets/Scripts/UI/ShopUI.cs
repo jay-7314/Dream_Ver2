@@ -60,7 +60,7 @@ public class ShopUI : MonoBehaviour
         Refresh();
     }
 
-    void Refresh()
+    public void Refresh()
     {
         goldText.text = "보유 골드 : " + SaveData.Gold;
 

@@ -5,15 +5,21 @@ public static class SaveData
     public const int SlotCount = 5;
     public const int TempSlot = SlotCount;
 
+    public const int StageCount = 5;
+
     const string ExistsKey = "Exists";
     const string ClearKey = "ClearCount";
     const string GoldKey = "Gold";
     const string ScoreKey = "TotalScore";
     const string CharacterKey = "SelectedCharacter";
+    const string RewardDayKey = "RewardDay";
+    const string RewardCountKey = "RewardCount";
 
     static readonly string[] allKeys =
     {
-        ExistsKey, ClearKey, GoldKey, ScoreKey, CharacterKey
+        ExistsKey, ClearKey, GoldKey, ScoreKey, CharacterKey,
+        RewardDayKey,
+        "RewardCount1", "RewardCount2", "RewardCount3", "RewardCount4", "RewardCount5"
     };
 
     public static int CurrentSlot { get; private set; }
@@ -148,6 +154,38 @@ public static class SaveData
     public static void AddGold(int gold)
     {
         PlayerPrefs.SetInt(Key(GoldKey), Gold + gold);
+        PlayerPrefs.Save();
+    }
+
+    // ---------- 하루 단위 반복 보상 횟수 ----------
+    static int TodayNumber()
+    {
+        System.DateTime t = System.DateTime.Now;
+        return t.Year * 10000 + t.Month * 100 + t.Day;
+    }
+
+    static void ResetRewardIfNewDay()
+    {
+        int today = TodayNumber();
+        if (PlayerPrefs.GetInt(Key(RewardDayKey), 0) == today) return;
+
+        PlayerPrefs.SetInt(Key(RewardDayKey), today);
+        for (int s = 1; s <= StageCount; s++)
+        {
+            PlayerPrefs.DeleteKey(Key(RewardCountKey + s));
+        }
+    }
+
+    public static int GetTodayClearCount(int stage)
+    {
+        ResetRewardIfNewDay();
+        return PlayerPrefs.GetInt(Key(RewardCountKey + stage), 0);
+    }
+
+    public static void AddTodayClearCount(int stage)
+    {
+        ResetRewardIfNewDay();
+        PlayerPrefs.SetInt(Key(RewardCountKey + stage), GetTodayClearCount(stage) + 1);
         PlayerPrefs.Save();
     }
 }
