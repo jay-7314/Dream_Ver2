@@ -1,15 +1,17 @@
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
-public enum Side { Left,Right}
+public enum Side { Left, Right }
 
 [System.Serializable]
 public class DialogueLine
 {
     public Side side;
+    public string speaker;
     [TextArea] public string text;
 }
 public class DialogueUI : MonoBehaviour
@@ -23,6 +25,7 @@ public class DialogueUI : MonoBehaviour
     [SerializeField] string leftName = "아렌";
     [SerializeField] string rightName = "해골전사";
     [SerializeField] PlayerController player;
+    [SerializeField] DialogueTable table;
 
     public UnityEvent onFinished;
 
@@ -49,6 +52,32 @@ public class DialogueUI : MonoBehaviour
         ShowLine();
     }
 
+    public bool PlayById(string dialogueId, string npcName = "")
+    {
+        if (table == null || table.entries == null) return false;
+
+        string playerKey = CharacterApplier.Current != null ? CharacterApplier.Current.name : "";
+        string playerName = CharacterApplier.Current != null ? CharacterApplier.Current.displayName : leftName;
+
+        List<DialogueLine> list = new List<DialogueLine>();
+        foreach (DialogueEntry e in table.entries)
+        {
+            if (e.dialogueId != dialogueId) continue;
+            if (e.character != "" && e.character != "all" && e.character != playerKey) continue;
+
+            DialogueLine line = new DialogueLine();
+            line.side = e.side;
+            line.speaker = e.speaker.Replace("{player}", playerName).Replace("{npc}", npcName);
+            line.text = e.text.Replace("{player}", playerName);
+            list.Add(line);
+        }
+
+        if (list.Count == 0) return false;
+        lines = list.ToArray();
+        Play();
+        return true;
+    }
+
     private void Update()
     {
         if (!playing) return;
@@ -57,7 +86,7 @@ public class DialogueUI : MonoBehaviour
         if (!next) return;
 
         index++;
-        if(index >= lines.Length)
+        if (index >= lines.Length)
         {
             playing = false;
             panel.SetActive(false);
@@ -80,6 +109,8 @@ public class DialogueUI : MonoBehaviour
         text.text = line.text;
         portraitLeft.color = line.side == Side.Left ? Color.white : dim;
         portraitRight.color = line.side == Side.Right ? Color.white : dim;
-        nameText.text = line.side == Side.Left ? leftName : rightName;
+
+        string defaultName = line.side == Side.Left ? leftName : rightName;
+        nameText.text = string.IsNullOrEmpty(line.speaker) ? defaultName : line.speaker;
     }
 }

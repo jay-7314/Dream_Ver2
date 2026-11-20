@@ -5,7 +5,6 @@ using UnityEngine.UI;
 public class EquipShopUI : MonoBehaviour
 {
     [SerializeField] GameObject panel;
-    [SerializeField] GameObject shopPanel;
     [SerializeField] ItemDatabase database;
     [SerializeField] Transform tabRoot;
     [SerializeField] Transform gridRoot;
@@ -14,7 +13,7 @@ public class EquipShopUI : MonoBehaviour
     [SerializeField] TextMeshProUGUI descText;
     [SerializeField] TextMeshProUGUI priceText;
     [SerializeField] TextMeshProUGUI messageText;
-    [SerializeField] ShopUI shopUI;
+    [SerializeField] PlayerController player;
 
     const int GradeCount = 7;
     static readonly string[] prefixes = { "", "helmet_", "armor_", "pants_", "boots_", "ring_", "necklace_" };
@@ -27,17 +26,17 @@ public class EquipShopUI : MonoBehaviour
     {
         panel.SetActive(false);
         Button[] tabs = tabRoot.GetComponentsInChildren<Button>(true);
-        for(int i = 0; i<tabs.Length; i++)
+        for (int i = 0; i < tabs.Length; i++)
         {
             int index = i;
             tabs[i].onClick.AddListener(() => ShowTab(index));
         }
 
         slotUIs = gridRoot.GetComponentsInChildren<BagSlotUI>(true);
-        for(int i =0; i<slotUIs.Length; i++)
+        for (int i = 0; i < slotUIs.Length; i++)
         {
             Button b = slotUIs[i].GetComponent<Button>();
-            if (b==null) 
+            if (b == null)
             {
                 b = slotUIs[i].gameObject.AddComponent<Button>();
             }
@@ -49,8 +48,9 @@ public class EquipShopUI : MonoBehaviour
 
     public void Open()
     {
-        shopPanel.SetActive(false);
         panel.SetActive(true);
+        Time.timeScale = 0f;
+        if (player != null) player.SetInputLocked(true);
         messageText.text = "";
         goldText.text = $"보유 골드 : {SaveData.Gold}";
         ShowTab(0);
@@ -59,8 +59,8 @@ public class EquipShopUI : MonoBehaviour
     public void Close()
     {
         panel.SetActive(false);
-        shopPanel.SetActive(true);
-        shopUI.Refresh();
+        Time.timeScale = 1f;
+        if (player != null) player.SetInputLocked(false);
     }
 
     string GetPrefix(int tab)
@@ -99,7 +99,7 @@ public class EquipShopUI : MonoBehaviour
 
     void ShowDetail(ItemData item)
     {
-        if(item == null)
+        if (item == null)
         {
             nameText.text = "아이템을 선택하세요.";
             descText.text = "";
@@ -113,7 +113,7 @@ public class EquipShopUI : MonoBehaviour
 
     public void OnBuyPressed()
     {
-        if (selected <0 || current[selected]== null)
+        if (selected < 0 || current[selected] == null)
         {
             messageText.text = "구매할 아이템을 선택하세요.";
             return;

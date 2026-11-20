@@ -1,10 +1,10 @@
+using System;
 using UnityEngine;
 
 public static class SaveData
 {
     public const int SlotCount = 5;
     public const int TempSlot = SlotCount;
-
     public const int StageCount = 5;
 
     const string ExistsKey = "Exists";
@@ -14,12 +14,17 @@ public static class SaveData
     const string CharacterKey = "SelectedCharacter";
     const string RewardDayKey = "RewardDay";
     const string RewardCountKey = "RewardCount";
+    const string IntroKey = "IntroSeen";
+    const string Npc1Key = "Npc1Talked";
+    const string Npc2Key = "Npc2Talked";
 
     static readonly string[] allKeys =
     {
         ExistsKey, ClearKey, GoldKey, ScoreKey, CharacterKey,
         RewardDayKey,
-        "RewardCount1", "RewardCount2", "RewardCount3", "RewardCount4", "RewardCount5"
+        RewardCountKey + "1", RewardCountKey + "2", RewardCountKey + "3",
+        RewardCountKey + "4", RewardCountKey + "5",
+        IntroKey, Npc1Key, Npc2Key
     };
 
     public static int CurrentSlot { get; private set; }
@@ -157,11 +162,11 @@ public static class SaveData
         PlayerPrefs.Save();
     }
 
-    // ---------- 하루 단위 반복 보상 횟수 ----------
+    // ---------- 오늘 클리어 횟수 (0시에 초기화) ----------
     static int TodayNumber()
     {
-        System.DateTime t = System.DateTime.Now;
-        return t.Year * 10000 + t.Month * 100 + t.Day;
+        DateTime now = DateTime.Now;
+        return now.Year * 10000 + now.Month * 100 + now.Day;
     }
 
     static void ResetRewardIfNewDay()
@@ -169,23 +174,49 @@ public static class SaveData
         int today = TodayNumber();
         if (PlayerPrefs.GetInt(Key(RewardDayKey), 0) == today) return;
 
-        PlayerPrefs.SetInt(Key(RewardDayKey), today);
-        for (int s = 1; s <= StageCount; s++)
+        for (int stage = 1; stage <= StageCount; stage++)
         {
-            PlayerPrefs.DeleteKey(Key(RewardCountKey + s));
+            PlayerPrefs.DeleteKey(Key(RewardCountKey + stage));
         }
+        PlayerPrefs.SetInt(Key(RewardDayKey), today);
+        PlayerPrefs.Save();
     }
 
     public static int GetTodayClearCount(int stage)
     {
+        stage = Mathf.Clamp(stage, 1, StageCount);
         ResetRewardIfNewDay();
         return PlayerPrefs.GetInt(Key(RewardCountKey + stage), 0);
     }
 
     public static void AddTodayClearCount(int stage)
     {
+        stage = Mathf.Clamp(stage, 1, StageCount);
         ResetRewardIfNewDay();
         PlayerPrefs.SetInt(Key(RewardCountKey + stage), GetTodayClearCount(stage) + 1);
+        PlayerPrefs.Save();
+    }
+
+    // ---------- 한 번만 보여 주기 표시(플래그) ----------
+    public static bool IntroSeen
+    {
+        get { return PlayerPrefs.GetInt(Key(IntroKey), 0) == 1; }
+    }
+
+    public static void SetIntroSeen()
+    {
+        PlayerPrefs.SetInt(Key(IntroKey), 1);
+        PlayerPrefs.Save();
+    }
+
+    public static int GetNpcStage(int npc)
+    {
+        return PlayerPrefs.GetInt(Key(npc == 1 ? Npc1Key : Npc2Key), 0);
+    }
+
+    public static void SetNpcStage(int npc, int stage)
+    {
+        PlayerPrefs.SetInt(Key(npc == 1 ? Npc1Key : Npc2Key), stage);
         PlayerPrefs.Save();
     }
 }

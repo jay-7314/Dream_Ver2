@@ -1,0 +1,161 @@
+dialogueId,side,speaker,character,text
+village_intro,Left,{player},Aren,어후.. 어제 저녁에 게임하고 또 잠이 들었네..
+village_intro,Left,{player},Aren,"잠시만.. 왜이리 쌀쌀하고 분위기가 음침하냐?
+어? 여기는 또 어디야? 분명히 나는 잠에 들었는데??"
+village_intro,Left,{player},Aren,이게뭐야!!!!!!!
+village_intro,Left,{player},Aren,여기는 또 뭐고 등뒤에 칼은 또 뭐야!!!!
+village_intro,Left,{player},Aren,젠장.. 게임좀 적당히 해야하나.. 도대체 이해가 안되는데??
+village_intro,Left,{player},Aren,망할.. 꿈은 꿈인거 같은데.. 어떻게 해야하지?
+village_intro,Left,{player},Aren,게임 많이 해봤으니까 한번 체험해보자..
+village_intro,Left,{player},Aren,아.. 꿈에서 깨면 엄마한테 죽었다.
+village_intro,Left,{player},Kyle,"진짜.. 게임만 하는곳에 있고싶다..
+엥? 머야 갑자기 여기는..?"
+village_intro,Left,{player},Kyle,"내가 했던 게임이랑 비슷하진 않지만, 뭔가 신기한 동네인데?
+우리집 주변에 이런 동네가 있던가?"
+village_intro,Left,{player},Kyle,"어? 손에 들고 있는 도끼와 방패는 또 뭐지?
+아무것도 없는줄 알고 눈비볐으면 큰일날뻔 했네"
+village_intro,Left,{player},Kyle,"잠시만.. 여기.. 요즘 사람들이 말했던 게임속인가?
+진짜 실감나네?"
+village_intro,Left,{player},Kyle,어.. 잠시만.. 그러면.. 게임을 마음껏 할 수 있다는 이야기?
+village_intro,Left,{player},Kyle,게임을 마음껏 할수 있는 장점은 있는데.. 뭔가 어떻게 돌아가는지 알아야지
+village_intro,Left,{player},Kyle,일단 조금 돌아다녀보자
+village_intro,Left,{player},Zero,왜이리 사람들이 다 떠나갈까?
+village_intro,Left,{player},Zero,"자다 일어났더니 교복입은 학생들이 하나 둘씩 생기고,
+이상한 아저씨는 히죽히죽 웃기만 하고.."
+village_intro,Left,{player},Zero,왜 저사람들은 나를 이상하게 보지?
+village_intro,Left,{player},Zero,젠장.. 저사람들이 뭘 원하는지 알아보자.. 나는 우리마을이 너무 좋은데..
+npc1_first,Right,{npc},all,살도 안빠지는데 개발자 놈은 왜이리 왔다갔다 시킨거야..
+npc1_first,Left,{player},Aren,아저씨! 여기는 어디인가요? 갑자기 우중충한 곳으로 들어와버렸어요
+npc1_first,Left,{player},Kyle,형님! 말씀좀 여쭙겠습니다. 여기는 도대체 어디죠?
+npc1_first,Left,{player},Zero,"아저씨? 그게 무슨말이죠? 아저씨는 저사람들이 뭐하시는 사람들인지 아시는건가요?
+말씀좀 해주세요"
+npc1_first,Right,{npc},Aren,여기는 꿈속이라네. 얼마나 게임을 많이했으면 여기까지 들어왔는가?
+npc1_first,Right,{npc},Kyle,여기는 꿈속이라네. 얼마나 게임을 많이했으면 여기까지 들어왔는가?
+npc1_first,Left,{player},Aren,에? 게임좀 했다고 여기에 들어와진다고요?
+npc1_first,Left,{player},Kyle,형님.. 그게 무슨 말씀이세요? 저는 퇴근후 짬짬히 할뿐이에요
+npc1_first,Right,{npc},Aren,하라는 공부는 안하니까 이런곳에 들어오지
+npc1_first,Right,{npc},Kyle,"아내를 도와주지도 않고, 자식새끼는 맨날 내팽겨치니까 여기에 들어오지
+아내가 많이 힘들어 했겠구만"
+npc1_first,Left,{player},Aren,"공부는 너무 하기 싫어요. 게임이 좋다구요
+그나저나 여기가 꿈속이라고요? 그런데 왜 깨지를 않죠?"
+npc1_first,Left,{player},Kyle,"형님.. 너무 정곡을 찌르는거 아니요?
+그나저나 여기가 게임이라면 깰수 있겠죠?
+그럼 시험삼아 이 도끼로 손이라도 잘라볼까?"
+npc1_first,Right,{npc},Aren,여기는 특별한 방법으로만 깨는 곳이니까 깨지를 않지
+npc1_first,Right,{npc},Kyle,평생 여기에서 한손 없이 살고 싶으면 그렇게 하세
+npc1_first,Left,{player},Aren,에? 특별한 방법이라뇨? 여기 들어온 사람은 쉽게 나갈수 없는건가요?
+npc1_first,Left,{player},Kyle,"형님.. 그게 무슨소리에요? 꿈이면 강력한 통증이면 깨는거잖아요?
+그럼 나갈수 있는 방법이 없는건가요?"
+npc1_first,Right,{npc},Aren,아.. 이걸 또 말해줘야하나..? 귀찮은데..
+npc1_first,Right,{npc},Kyle,방법이 아에 없지는 않네만.. 자네가 할수 있을라나?
+npc1_first,Left,{player},Aren,아저씨.. 그러지 말고 좀 알려주세요
+npc1_first,Left,{player},Kyle,처자식한테 잘못한 벌을 이렇게 받는거라면.. 빨리 돌아가서 더 잘해야죠
+npc1_first,Right,{npc},Aren,"나도 잘은 모르는데 점수를 쌓으라고 하더라고?
+그러면 여기에서 나갈수 있다고 하더라고?"
+npc1_first,Right,{npc},Kyle,"나도 잘은 모르는데 점수를 쌓으라고 하더라고?
+그러면 여기에서 나갈수 있다고 하더라고?"
+npc1_first,Left,{player},Aren,누가요?
+npc1_first,Left,{player},Kyle,누가요?
+npc1_first,Right,{npc},Aren,"일단 마을 가장 오른쪽에서 신기한 빛이 나는곳으로 들어가보게.
+거기에서 새로운 누군가가 알려준다고 하더라고.."
+npc1_first,Right,{npc},Kyle,"일단 마을 가장 오른쪽에서 신기한 빛이 나는곳으로 들어가보게.
+거기에서 새로운 누군가가 알려준다고 하더라고.."
+npc1_first,Right,{npc},Zero,"에고고.. 제로야 너가 여기에 관심을 가질지 몰랐다.
+관심을 끄는게 어떠니?"
+npc1_first,Left,{player},Zero,"나는 여기가 너무 좋아요
+그런데 저 사람들을 보면 다른 세상이 있는거 같아요"
+npc1_first,Right,{npc},Zero,다른 세상이 있긴 하단다. 그런데 그건 너무 위험한 일이야
+npc1_first,Left,{player},Zero,괜찮아요. 저는 한번쯔음 가보고 싶어요
+npc1_first,Right,{npc},Zero,"에고고.. 이걸 어떻게 말려
+나도 잘 모르지만 마을 가장 오른쪽에 이제 너도 볼수 있는 길이있어
+그곳으로 들어가보렴. 이제 너도 보일수 있을꺼야"
+npc1_after1,Right,{npc},Aren,"어때? 여기 조금 신기한 곳이지?
+너가 여기서 나갈수 있을까?"
+npc1_after1,Left,{player},Aren,죽는줄 알았네.. 그래서 여기는 도움이 되는거 없어요?
+npc1_after1,Right,{npc},Aren,나는 너가 다칠때 사용할수 있는 물약을 팔고 있어
+npc1_after1,Right,{npc},Kyle,할만하던가?
+npc1_after1,Left,{player},Kyle,엄청나던데요? 해골도 나오고 박쥐도 나오고..
+npc1_after1,Right,{npc},Kyle,자네는 뭔가 활발해서 좋구만.. 저기 뒷골목에서는 포기한 사람들이 많던데..
+npc1_after1,Left,{player},Kyle,에이.. 제가 게임만 몇년차인데요 gg
+npc1_after1,Right,{npc},Kyle,자랑은 아닐세
+npc1_after1,Left,{player},Kyle,그나저나 형님은 여기서 저좀 도와줄수 있으신가요?
+npc1_after1,Right,{npc},Kyle,나는 자네가 다칠때 사용할수 있는 물약을 팔고 있어
+npc1_after1,Right,{npc},Zero,제로야.. 이제 포기하는게 어떠니?
+npc1_after1,Left,{player},Zero,저런게 우리마을 근처에 있었다고요? 도대체 여기는..
+npc1_after1,Right,{npc},Zero,그러게 내가 말했지 않니? 힘들꺼라고.. 지금이라도 포기하는게 어떠니?
+npc1_after1,Left,{player},Zero,아니에요.. 한번 끝까지 해볼게요
+npc1_after1,Right,{npc},Zero,"알겠다. 이제 나도 너를 그냥 다른 외부인으로 생각하고 물건을 판매하마
+마을사람들한테는 팔지 않지만 너에게는 판매해도 되겠구나"
+npc1_after1,Left,{player},Zero,그러면 감사하죠. 아저씨는 무었을 판매하세요?
+npc1_after1,Right,{npc},Zero,나는 너가가 다칠때 사용할수 있는 물약을 팔고 있어
+npc1_repeat,Right,{npc},all,물약이 필요하니?
+npc2_first,Right,{npc},all,저 사람들도 다 나가고.. 이거부터 빨리 처리를 해야 딸내미 결혼자금을 마련하는데
+npc2_first,Left,{player},Aren,아저씨! 여기는 어디인가요? 갑자기 우중충한 곳으로 들어와버렸어요
+npc2_first,Left,{player},Kyle,형님! 말씀좀 여쭙겠습니다. 여기는 도대체 어디죠?
+npc2_first,Left,{player},Zero,"아저씨? 그게 무슨말이죠? 아저씨는 저사람들이 뭐하시는 사람들인지 아시는건가요?
+말씀좀 해주세요"
+npc2_first,Right,{npc},Aren,여기는 꿈속이라네. 얼마나 게임을 많이했으면 여기까지 들어왔는가?
+npc2_first,Right,{npc},Kyle,여기는 꿈속이라네. 얼마나 게임을 많이했으면 여기까지 들어왔는가?
+npc2_first,Left,{player},Aren,에? 게임좀 했다고 여기에 들어와진다고요?
+npc2_first,Left,{player},Kyle,형님.. 그게 무슨 말씀이세요? 저는 퇴근후 짬짬히 할뿐이에요
+npc2_first,Right,{npc},Aren,하라는 공부는 안하니까 이런곳에 들어오지
+npc2_first,Right,{npc},Kyle,"아내를 도와주지도 않고, 자식새끼는 맨날 내팽겨치니까 여기에 들어오지
+아내가 많이 힘들어 했겠구만"
+npc2_first,Left,{player},Aren,"공부는 너무 하기 싫어요. 게임이 좋다구요
+그나저나 여기가 꿈속이라고요? 그런데 왜 깨지를 않죠?"
+npc2_first,Left,{player},Kyle,"형님.. 너무 정곡을 찌르는거 아니요?
+그나저나 여기가 게임이라면 깰수 있겠죠?
+그럼 시험삼아 이 도끼로 손이라도 잘라볼까?"
+npc2_first,Right,{npc},Aren,여기는 특별한 방법으로만 깨는 곳이니까 깨지를 않지
+npc2_first,Right,{npc},Kyle,평생 여기에서 한손 없이 살고 싶으면 그렇게 하세
+npc2_first,Left,{player},Aren,에? 특별한 방법이라뇨? 여기 들어온 사람은 쉽게 나갈수 없는건가요?
+npc2_first,Left,{player},Kyle,"형님.. 그게 무슨소리에요? 꿈이면 강력한 통증이면 깨는거잖아요?
+그럼 나갈수 있는 방법이 없는건가요?"
+npc2_first,Right,{npc},Aren,아.. 이걸 또 말해줘야하나..? 귀찮은데..
+npc2_first,Right,{npc},Kyle,방법이 아에 없지는 않네만.. 자네가 할수 있을라나?
+npc2_first,Left,{player},Aren,아저씨.. 그러지 말고 좀 알려주세요
+npc2_first,Left,{player},Kyle,처자식한테 잘못한 벌을 이렇게 받는거라면.. 빨리 돌아가서 더 잘해야죠
+npc2_first,Right,{npc},Aren,"나도 잘은 모르는데 점수를 쌓으라고 하더라고?
+그러면 여기에서 나갈수 있다고 하더라고?"
+npc2_first,Right,{npc},Kyle,"나도 잘은 모르는데 점수를 쌓으라고 하더라고?
+그러면 여기에서 나갈수 있다고 하더라고?"
+npc2_first,Left,{player},Aren,누가요?
+npc2_first,Left,{player},Kyle,누가요?
+npc2_first,Right,{npc},Aren,"일단 마을 가장 오른쪽에서 신기한 빛이 나는곳으로 들어가보게.
+거기에서 새로운 누군가가 알려준다고 하더라고.."
+npc2_first,Right,{npc},Kyle,"일단 마을 가장 오른쪽에서 신기한 빛이 나는곳으로 들어가보게.
+거기에서 새로운 누군가가 알려준다고 하더라고.."
+npc2_first,Right,{npc},Zero,"에고고.. 제로야 너가 여기에 관심을 가질지 몰랐다.
+관심을 끄는게 어떠니?"
+npc2_first,Left,{player},Zero,"나는 여기가 너무 좋아요
+그런데 저 사람들을 보면 다른 세상이 있는거 같아요"
+npc2_first,Right,{npc},Zero,다른 세상이 있긴 하단다. 그런데 그건 너무 위험한 일이야
+npc2_first,Left,{player},Zero,괜찮아요. 저는 한번쯔음 가보고 싶어요
+npc2_first,Right,{npc},Zero,"에고고.. 이걸 어떻게 말려
+나도 잘 모르지만 마을 가장 오른쪽에 이제 너도 볼수 있는 길이있어
+그곳으로 들어가보렴. 이제 너도 보일수 있을꺼야"
+npc2_after1,Right,{npc},Aren,"어때? 여기 조금 신기한 곳이지?
+너가 여기서 나갈수 있을까?"
+npc2_after1,Left,{player},Aren,죽는줄 알았네.. 그래서 여기는 도움이 되는거 없어요?
+npc2_after1,Right,{npc},Aren,"나는 너가 강해질수 있는 물건을 팔고 있어
+돈이 충분하다면 말이지
+(이렇게 결혼자금 구할수 있겠구만)"
+npc2_after1,Right,{npc},Kyle,할만하던가?
+npc2_after1,Left,{player},Kyle,엄청나던데요? 해골도 나오고 박쥐도 나오고..
+npc2_after1,Right,{npc},Kyle,자네는 뭔가 활발해서 좋구만.. 저기 뒷골목에서는 포기한 사람들이 많던데..
+npc2_after1,Left,{player},Kyle,에이.. 제가 게임만 몇년차인데요 gg
+npc2_after1,Right,{npc},Kyle,자랑은 아닐세
+npc2_after1,Left,{player},Kyle,그나저나 형님은 여기서 저좀 도와줄수 있으신가요?
+npc2_after1,Right,{npc},Kyle,"나는 자네가 강해질수 있는 물건을 팔고 있어
+돈이 충분하다면 말이지
+(이렇게 결혼자금 구할수 있겠구만)"
+npc2_after1,Right,{npc},Zero,제로야.. 이제 포기하는게 어떠니?
+npc2_after1,Left,{player},Zero,저런게 우리마을 근처에 있었다고요? 도대체 여기는..
+npc2_after1,Right,{npc},Zero,그러게 내가 말했지 않니? 힘들꺼라고.. 지금이라도 포기하는게 어떠니?
+npc2_after1,Left,{player},Zero,아니에요.. 한번 끝까지 해볼게요
+npc2_after1,Right,{npc},Zero,"알겠다. 이제 나도 너를 그냥 다른 외부인으로 생각하고 물건을 판매하마
+마을사람들한테는 팔지 않지만 너에게는 판매해도 되겠구나"
+npc2_after1,Left,{player},Zero,그러면 감사하죠. 아저씨는 무었을 판매하세요?
+npc2_after1,Right,{npc},Zero,"나는 너가가 강해질수 있는 물건을 팔고 있어
+안타깝지만 너에게도 돈을 받아야해"
+npc2_repeat,Right,{npc},all,강해질 물건을 보러 왔니?

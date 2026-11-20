@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.InputSystem;
 
 public class NpcInteractZone : MonoBehaviour
@@ -6,7 +7,11 @@ public class NpcInteractZone : MonoBehaviour
     [SerializeField] NPCWander npc;
     [SerializeField] GameObject interactButton;
     [SerializeField] DialogueUI dialogue;
+    [SerializeField] int npcNumber = 1;
+    [SerializeField] string npcName = "상인";
+    [SerializeField] UnityEvent onShopOpen;
     bool inRange;
+    bool openShopAfter;
 
     void Update()
     {
@@ -14,7 +19,45 @@ public class NpcInteractZone : MonoBehaviour
 
         var kb = Keyboard.current;
         bool pressed = TouchInput.ConsumeInteract() || (kb != null && kb.eKey.wasPressedThisFrame);
-        if(pressed && !dialogue.IsPlaying) dialogue.Play();
+        if (pressed && !dialogue.IsPlaying) Talk();
+    }
+
+    void Talk()
+    {
+        bool cleared = SaveData.ClearCount > 0;
+        int stage = SaveData.GetNpcStage(npcNumber);
+        string suffix;
+        int newStage = stage;
+
+        if (!cleared)
+        {
+            if (stage == 0) { suffix = "_first"; newStage = 1; }
+            else suffix = "_repeat";
+            openShopAfter = false;
+        }
+        else
+        {
+            if (stage < 2) { suffix = "_after1"; newStage = 2; }
+            else suffix = "_repeat";
+            openShopAfter = true;
+        }
+
+        dialogue.onFinished.AddListener(OnDialogueFinished);
+
+        if (dialogue.PlayById("npc" + npcNumber + suffix, npcName))
+        {
+            SaveData.SetNpcStage(npcNumber, newStage);
+        }
+        else
+        {
+            dialogue.Play();
+        }
+    }
+
+    void OnDialogueFinished()
+    {
+        dialogue.onFinished.RemoveListener(OnDialogueFinished);
+        if (openShopAfter) onShopOpen.Invoke();
     }
 
     void OnTriggerEnter2D(Collider2D other)
