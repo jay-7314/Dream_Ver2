@@ -5,7 +5,7 @@ using UnityEngine.Events;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
-public enum Side { Left, Right }
+public enum Side { Left, Right, None }
 
 [System.Serializable]
 public class DialogueLine
