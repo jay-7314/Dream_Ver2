@@ -1,11 +1,13 @@
+using System.Collections;
 using UnityEngine;
 
 public class AppearTrigger : MonoBehaviour
 {
     [SerializeField] private GameObject[] targets;
-    [SerializeField] private GameObject[] hideTargets;
-    [SerializeField] private Transform respawnPoints;
     [SerializeField] DialogueUI dialogue;
+    [SerializeField] string dialogueId;
+    [SerializeField] ZoneTitleUI titleUI;
+    [SerializeField] string title;
 
     private bool used;
 
@@ -14,21 +16,29 @@ public class AppearTrigger : MonoBehaviour
         if (used || !other.CompareTag("Player")) return;
         used = true;
 
-        if(respawnPoints != null)
-        {
-            GameSession.respawnPosition = respawnPoints.position;
-            GameSession.hasRespawn = true;
-        }
-
-        Debug.Log("구역에 들어옴");
-        foreach(GameObject t in targets)
+        foreach (GameObject t in targets)
         {
             t.SetActive(true);
         }
-        foreach(GameObject h in hideTargets)
+        StartCoroutine(Run());
+    }
+
+    IEnumerator Run()
+    {
+        if (titleUI != null && !string.IsNullOrEmpty(title))
         {
-            h.SetActive(false);
+            yield return titleUI.Show(title);
         }
-        if (dialogue != null) dialogue.Play();
+
+        if (dialogue == null) yield break;
+
+        if (!string.IsNullOrEmpty(dialogueId))
+        {
+            if (!dialogue.PlayById(dialogueId)) dialogue.Play();
+        }
+        else
+        {
+            dialogue.Play();
+        }
     }
 }

@@ -26,6 +26,7 @@ public class DialogueUI : MonoBehaviour
     [SerializeField] string rightName = "해골전사";
     [SerializeField] PlayerController player;
     [SerializeField] DialogueTable table;
+    [SerializeField] bool skippable;
 
     public UnityEvent onFinished;
 
@@ -43,6 +44,11 @@ public class DialogueUI : MonoBehaviour
 
     public void Play()
     {
+        if(skippable && GameSettings.SkipStage1Talk)
+        {
+            onFinished.Invoke();
+            return;
+        }
         index = 0;
         playing = true;
         startFrame = Time.frameCount;

@@ -34,7 +34,10 @@ public class StageClear : MonoBehaviour
     IEnumerator ClearRoutine()
     {
         yield return CoroutineData.GetWaitForSeconds(delay);
-        if (clearDialogue != null) clearDialogue.Play();
+        if (clearDialogue != null)
+        {
+            if (!clearDialogue.PlayById("stage" + stageNumber + "_clear")) clearDialogue.Play();
+        }
         else ShowResult();
     }
 

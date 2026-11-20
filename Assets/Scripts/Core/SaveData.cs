@@ -17,6 +17,7 @@ public static class SaveData
     const string IntroKey = "IntroSeen";
     const string Npc1Key = "Npc1Talked";
     const string Npc2Key = "Npc2Talked";
+    const string StageSelectKey = "StageSelectSeen";
 
     static readonly string[] allKeys =
     {
@@ -24,7 +25,7 @@ public static class SaveData
         RewardDayKey,
         RewardCountKey + "1", RewardCountKey + "2", RewardCountKey + "3",
         RewardCountKey + "4", RewardCountKey + "5",
-        IntroKey, Npc1Key, Npc2Key
+        IntroKey, Npc1Key, Npc2Key, StageSelectKey,
     };
 
     public static int CurrentSlot { get; private set; }
@@ -217,6 +218,20 @@ public static class SaveData
     public static void SetNpcStage(int npc, int stage)
     {
         PlayerPrefs.SetInt(Key(npc == 1 ? Npc1Key : Npc2Key), stage);
+        PlayerPrefs.Save();
+    }
+
+    public static bool StageSelectSeen
+    {
+        get
+        {
+            return PlayerPrefs.GetInt(Key(StageSelectKey), 0) == 1;
+        }
+    }
+
+    public static void SetStageSelectSeen()
+    {
+        PlayerPrefs.SetInt(Key(StageSelectKey), 1);
         PlayerPrefs.Save();
     }
 }
