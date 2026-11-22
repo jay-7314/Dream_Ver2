@@ -22,6 +22,9 @@ MonoBehaviour:
   dashCooldown: 0.5
   attackDamage: 14
   defense: 0
+  maxMp: 50
+  mpRegen: 1
+  portrait: {fileID: 4344418134886296556, guid: 390858536df02a0409912246f3324524, type: 3}
   overrideController: {fileID: 0}
   mapIdle: {fileID: 4723107735738678597, guid: 9645111ec024edb4a8af3fe812f274a6, type: 3}
   mapRunFrames:

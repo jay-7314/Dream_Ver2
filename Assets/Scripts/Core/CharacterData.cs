@@ -19,6 +19,7 @@ public class CharacterData : ScriptableObject
     public float mpRegen = 1f;
 
     [Header("외형")]
+    public Sprite portrait;
     public AnimatorOverrideController overrideController;
     public Sprite mapIdle;
     public Sprite[] mapRunFrames;

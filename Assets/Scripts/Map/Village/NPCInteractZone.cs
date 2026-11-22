@@ -9,6 +9,7 @@ public class NpcInteractZone : MonoBehaviour
     [SerializeField] DialogueUI dialogue;
     [SerializeField] int npcNumber = 1;
     [SerializeField] string npcName = "상인";
+    [SerializeField] Sprite portrait;
     [SerializeField] UnityEvent onShopOpen;
     bool inRange;
     bool openShopAfter;
@@ -43,6 +44,7 @@ public class NpcInteractZone : MonoBehaviour
         }
 
         dialogue.onFinished.AddListener(OnDialogueFinished);
+        dialogue.SetRightPortrait(portrait);
 
         if (dialogue.PlayById("npc" + npcNumber + suffix, npcName))
         {

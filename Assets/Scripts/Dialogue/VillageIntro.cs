@@ -1,15 +1,20 @@
+using System.Collections;
 using UnityEngine;
 
 public class VillageIntro : MonoBehaviour
 {
     [SerializeField] DialogueUI dialogue;
+    [SerializeField] float delay = 1f;
 
-    private void Start()
+    IEnumerator Start()
     {
-        if (SaveData.IntroSeen) return;
-        if (dialogue == null) return;
+        // 플레이어가 떨어지는 걸 잠깐 보여 준 뒤에 시작한다.
+        yield return new WaitForSeconds(delay);
 
-        if (dialogue.PlayById("Village_intro"))
+        if (SaveData.IntroSeen) yield break;
+        if (dialogue == null) yield break;
+
+        if (dialogue.PlayById("village_intro"))
         {
             SaveData.SetIntroSeen();
         }

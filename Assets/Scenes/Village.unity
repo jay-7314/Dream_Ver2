@@ -3757,6 +3757,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VillageIntro
   dialogue: {fileID: 276894492}
+  delay: 1
 --- !u!4 &200208481
 Transform:
   m_ObjectHideFlags: 0
@@ -3797,7 +3798,7 @@ Transform:
   m_GameObject: {fileID: 209409439}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -16.47, y: -1.68, z: 0}
+  m_LocalPosition: {x: -15.89, y: -1.51, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3946,6 +3947,7 @@ MonoBehaviour:
   rightName: "\uC0C1\uC778"
   player: {fileID: 874129760}
   table: {fileID: 11400000, guid: 3b100dd3fa78e034382cb258815993f2, type: 2}
+  skippable: 0
   onFinished:
     m_PersistentCalls:
       m_Calls: []
@@ -7310,6 +7312,7 @@ MonoBehaviour:
   dialogue: {fileID: 276894492}
   npcNumber: 2
   npcName: "\uC0C1\uC778"
+  portrait: {fileID: -5515134220035640716, guid: f8eef33d04a6ea04980f00d22c62b163, type: 3}
   onShopOpen:
     m_PersistentCalls:
       m_Calls:
@@ -10984,7 +10987,7 @@ Animator:
   m_GameObject: {fileID: 1368976723}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 2ee85d5028fc31849be19ac743f0772f, type: 2}
+  m_Controller: {fileID: 22100000, guid: 2b555aa19cfafdf42a9c2562bf68d62f, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -11064,7 +11067,7 @@ Transform:
   m_GameObject: {fileID: 1368976723}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -14.49, y: -1.41, z: 0}
+  m_LocalPosition: {x: 2.63, y: -1.41, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -11096,7 +11099,7 @@ Transform:
   m_GameObject: {fileID: 1371422076}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -13.37, y: -1.67, z: 0}
+  m_LocalPosition: {x: -12.8, y: -1.71, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11127,7 +11130,7 @@ Transform:
   m_GameObject: {fileID: 1380068687}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -16.47, y: -1.68, z: 0}
+  m_LocalPosition: {x: 0.84, y: -1.58, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11565,7 +11568,7 @@ Transform:
   m_GameObject: {fileID: 1489311994}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -13.37, y: -1.67, z: 0}
+  m_LocalPosition: {x: 4.15, y: -1.53, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -15934,6 +15937,7 @@ MonoBehaviour:
   dialogue: {fileID: 276894492}
   npcNumber: 1
   npcName: "\uC0C1\uC778"
+  portrait: {fileID: -2256948484998397059, guid: df676075557753b408c643dae0f650c0, type: 3}
   onShopOpen:
     m_PersistentCalls:
       m_Calls:
@@ -17103,6 +17107,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 6490725862492169071, guid: 77e861b6fc2fc4f46b9ace95df346edc, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8334230532512714143, guid: 77e861b6fc2fc4f46b9ace95df346edc, type: 3}
       propertyPath: m_Name
       value: SystemCanvas
