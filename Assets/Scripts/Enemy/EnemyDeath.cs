@@ -11,13 +11,16 @@ public class EnemyDeath : MonoBehaviour
     [SerializeField] LayerMask groundLayer;
     [SerializeField] float maxFallTime = 5f;
     [SerializeField] float disappearDelay = 1.5f;
+    [SerializeField] int expReward = 5;
 
     Animator anim;
 
 
     public void OnDied()
     {
-        foreach(MonoBehaviour b in disasbleOnDeath) b.enabled = false;
+        if (expReward > 0) SaveData.AddExp(expReward);
+
+        foreach (MonoBehaviour b in disasbleOnDeath) b.enabled = false;
         Rigidbody2D rb = GetComponent<Rigidbody2D>();
         rb.linearVelocity = Vector2.zero;
         if (fallOnDeath) rb.gravityScale = fallGravity;
@@ -33,7 +36,7 @@ public class EnemyDeath : MonoBehaviour
         {
             Collider2D col = GetComponent<Collider2D>();
             float t = 0f;
-            while(!col.IsTouchingLayers(groundLayer) && t < maxFallTime)
+            while (!col.IsTouchingLayers(groundLayer) && t < maxFallTime)
             {
                 t += Time.deltaTime;
                 yield return null;

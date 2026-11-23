@@ -40,6 +40,7 @@ public class BossAI : MonoBehaviour, IAttacker
 
     void Awake()
     {
+        if (player == null) player = GameObject.FindWithTag("Player").transform;
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponentInChildren<Animator>();
     }

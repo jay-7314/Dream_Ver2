@@ -27,7 +27,7 @@ public class PlayerEquipStats : MonoBehaviour
                 if (item != null) total += item.attackBonus;
             }
 
-            return total + BuffAttack;
+            return total + BuffAttack + SaveData.BonusAttack;
         }
     }
 
@@ -52,7 +52,7 @@ public class PlayerEquipStats : MonoBehaviour
         get
         {
             int baseDefense = CharacterApplier.Current != null ? CharacterApplier.Current.defense : 0;
-            return baseDefense + Defense + BuffDefense;
+            return baseDefense + Defense + BuffDefense + SaveData.BonusDefense;
         }
     }
 

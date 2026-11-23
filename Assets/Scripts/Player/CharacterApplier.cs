@@ -18,7 +18,7 @@ public class CharacterApplier : MonoBehaviour
         Current = data;
 
         GetComponent<PlayerController>().ApplyStats(data);
-        GetComponent<Health>().SetMaxHealth(data.maxHealth);
+        GetComponent<Health>().SetMaxHealth(data.maxHealth + SaveData.BonusHealth);
         CapsuleCollider2D col = GetComponent<CapsuleCollider2D>();
         col.offset = data.colliderOffset;
         col.size = data.colliderSize;

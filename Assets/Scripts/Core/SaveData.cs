@@ -1,6 +1,8 @@
 using System;
 using UnityEngine;
 
+public enum StatType { Health, Attack, Defense }
+
 public static class SaveData
 {
     public const int SlotCount = 5;
@@ -18,6 +20,20 @@ public static class SaveData
     const string Npc1Key = "Npc1Talked";
     const string Npc2Key = "Npc2Talked";
     const string StageSelectKey = "StageSelectSeen";
+    const string LevelKey = "Level";
+    const string ExpKey = "Exp";
+    const string StatPointKey = "StatPoints";
+    const string StatHealthKey = "StatHealth";
+    const string StatAttackKey = "StatAttack";
+    const string StatDefenseKey = "StatDefense";
+
+    public const int MaxLevel = 30;
+    public const int PointsPerLevel = 2;
+
+    // 스탯 포인트 1개가 올려 주는 양
+    public const int HealthPerPoint = 1;
+    public const int AttackPerPoint = 1;
+    public const int DefensePerPoint = 1;
 
     static readonly string[] allKeys =
     {
@@ -26,6 +42,8 @@ public static class SaveData
         RewardCountKey + "1", RewardCountKey + "2", RewardCountKey + "3",
         RewardCountKey + "4", RewardCountKey + "5",
         IntroKey, Npc1Key, Npc2Key, StageSelectKey,
+        LevelKey, ExpKey, StatPointKey,
+        StatHealthKey, StatAttackKey, StatDefenseKey
     };
 
     public static int CurrentSlot { get; private set; }
@@ -223,10 +241,7 @@ public static class SaveData
 
     public static bool StageSelectSeen
     {
-        get
-        {
-            return PlayerPrefs.GetInt(Key(StageSelectKey), 0) == 1;
-        }
+        get { return PlayerPrefs.GetInt(Key(StageSelectKey), 0) == 1; }
     }
 
     public static void SetStageSelectSeen()
@@ -234,4 +249,83 @@ public static class SaveData
         PlayerPrefs.SetInt(Key(StageSelectKey), 1);
         PlayerPrefs.Save();
     }
+
+    // ---------- 레벨, 경험치 ----------
+    public static int Level
+    {
+        get { return PlayerPrefs.GetInt(Key(LevelKey), 1); }
+    }
+
+    public static int Exp
+    {
+        get { return PlayerPrefs.GetInt(Key(ExpKey), 0); }
+    }
+
+    public static int StatPoints
+    {
+        get { return PlayerPrefs.GetInt(Key(StatPointKey), 0); }
+    }
+
+    // 다음 레벨로 가는 데 필요한 경험치 (50, 75, 100 ...)
+    public static int ExpToNext(int level)
+    {
+        return 50 + 25 * (level - 1);
+    }
+
+    // 경험치를 더하고, 오른 레벨 수를 돌려준다.
+    public static int AddExp(int amount)
+    {
+        if (Level >= MaxLevel) return 0;
+
+        int level = Level;
+        int exp = Exp + amount;
+        int gained = 0;
+
+        while (level < MaxLevel && exp >= ExpToNext(level))
+        {
+            exp -= ExpToNext(level);
+            level++;
+            gained++;
+        }
+        if (level >= MaxLevel) exp = 0;
+
+        PlayerPrefs.SetInt(Key(LevelKey), level);
+        PlayerPrefs.SetInt(Key(ExpKey), exp);
+        PlayerPrefs.SetInt(Key(StatPointKey), StatPoints + gained * PointsPerLevel);
+        PlayerPrefs.Save();
+        return gained;
+    }
+
+    // ---------- 스탯 포인트 사용 ----------
+    static string StatKey(StatType type)
+    {
+        switch (type)
+        {
+            case StatType.Health: return StatHealthKey;
+            case StatType.Attack: return StatAttackKey;
+            default: return StatDefenseKey;
+        }
+    }
+
+    // 이 스탯에 포인트를 몇 개 썼는지
+    public static int GetStat(StatType type)
+    {
+        return PlayerPrefs.GetInt(Key(StatKey(type)), 0);
+    }
+
+    // 포인트 1개를 써서 스탯을 올린다. 포인트가 없으면 false.
+    public static bool SpendStatPoint(StatType type)
+    {
+        if (StatPoints <= 0) return false;
+
+        PlayerPrefs.SetInt(Key(StatKey(type)), GetStat(type) + 1);
+        PlayerPrefs.SetInt(Key(StatPointKey), StatPoints - 1);
+        PlayerPrefs.Save();
+        return true;
+    }
+
+    // 포인트로 올라간 실제 수치
+    public static int BonusHealth => GetStat(StatType.Health) * HealthPerPoint;
+    public static int BonusAttack => GetStat(StatType.Attack) * AttackPerPoint;
+    public static int BonusDefense => GetStat(StatType.Defense) * DefensePerPoint;
 }
