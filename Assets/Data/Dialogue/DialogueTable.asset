@@ -877,7 +877,7 @@ MonoBehaviour:
       \uBB50\uC57C"
   - dialogueId: stage_select_intro
     order: 118
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uB9C8\uC744\uC5D0\uC11C\uB294 \uC544\uBB34\uAC83\uB3C4 \uB4E3\uC9C0 \uBABB\uD588\uB098\uBD10?"
@@ -890,7 +890,7 @@ MonoBehaviour:
       \uC54A\uB294\uB370?"
   - dialogueId: stage_select_intro
     order: 120
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uB9C8\uC744\uC5D0\uC11C\uB3C4 \uC870\uAE08 \uAD50\uC721\uC740 \uBC1B\uACE0
@@ -905,7 +905,7 @@ MonoBehaviour:
       \uC54C\uC544\uC11C \uD560\uAC8C"
   - dialogueId: stage_select_intro
     order: 122
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uC800 \uC704\uC5D0 \uC788\uB294 \uD574\uACE8\uC740 \uB108\uAC00 \uD074\uB9AC\uC5B4\uD574\uC57C
@@ -920,7 +920,7 @@ MonoBehaviour:
       \uC5B4\uB54C?"
   - dialogueId: stage_select_intro
     order: 124
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uC544\uBB34\uAC83\uB3C4 \uBABB\uD558\uACE0 \uADF8\uB0E5 \uB0A0\uB9AC\uB824\uBA74
@@ -933,13 +933,13 @@ MonoBehaviour:
     text: "\uADF8\uB7FC \uC5B4\uCA4C\uB77C\uACE0.."
   - dialogueId: stage_select_intro
     order: 126
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uC77C\uB2E8 1\uB2E8\uACC4\uBD80\uD130 \uAE68\uBD10"
   - dialogueId: stage_select_repeat
     order: 127
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uC774\uBC88\uC5D4 \uC5B4\uB514\uB97C \uAE70\uAEBC\uC57C? \uADF8\uB9AC\uACE0
@@ -955,7 +955,7 @@ MonoBehaviour:
       \uB354 \uC74C\uCE68\uD558\uB124"
   - dialogueId: stage1_zone1
     order: 129
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uC5EC\uAE30\uC5D0\uC11C \uC774\uC81C \uC804\uD22C\uAC00 \uC2DC\uC791\uB420\uAEBC\uC57C"
@@ -967,7 +967,7 @@ MonoBehaviour:
     text: "\uCF08\uCF08\uCF08"
   - dialogueId: stage1_zone1
     order: 131
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uC774\uC81C \uB098\uD0C0\uB0AC\uB124. \uC5B4\uB77C? \uBC15\uC950\uB294
@@ -981,7 +981,7 @@ MonoBehaviour:
       \uB610 \uBB50\uACE0. \uBC15\uC950? \uC7A5\uB09C\uD558\uB0D0?"
   - dialogueId: stage1_zone1
     order: 133
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uC77C\uB2E8 \uC7A1\uAE30\uB098 \uD574. \uADF8\uB798\uC57C\uC9C0 \uB2E4\uC74C\uC73C\uB85C
@@ -996,7 +996,7 @@ MonoBehaviour:
     text: "\uADF8\uAC8C \uC124\uBA85 \uB05D\uC774\uC57C? \uC5B4\uB5BB\uAC8C \uC2F8\uC6B0\uB77C\uACE0!!"
   - dialogueId: stage1_zone1
     order: 135
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uB9C8\uC744\uC5D0\uC11C \uD63C\uC790 \uC798\uD558\uB354\uB2C8\uB9CC?
@@ -1012,7 +1012,7 @@ MonoBehaviour:
       \uD558\uB294\uAC70\uC57C?"
   - dialogueId: stage1_zone2
     order: 137
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uC57C.. \uC774\uAC78 \uD798\uB4E4\uB2E4\uACE0 \uD558\uBA74 \uC548\uB420\uD150\uB370?
@@ -1032,7 +1032,7 @@ MonoBehaviour:
       \uC544\uD504\uC9C0\uB3C4 \uC54A\uB2E4\uB2C8.. \uAFC8\uC740 \uAFC8\uC778\uAC11\uB2E4?"
   - dialogueId: stage1_zone3
     order: 140
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uC624! \uC544\uC9C1 \uC329\uC329\uD558\uB124? \uB354 \uD574\uB3C4 \uB420\uAEBC
@@ -1045,7 +1045,7 @@ MonoBehaviour:
     text: "\uD798\uB4E4\uC5B4 \uC8FD\uACA0\uAD6C\uB9CC \uBB34\uC2A8\uC18C\uB9AC\uC57C.."
   - dialogueId: stage1_zone3
     order: 142
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uB610 \uC57D\uD55C\uC18C\uB9AC.. \uC774\uBC88\uC5D4 \uB2E4 \uB098\uC628\uB2E4!"
@@ -1064,7 +1064,7 @@ MonoBehaviour:
       \uC9C4\uC9DC \uB05D\uC774\uC9C0?"
   - dialogueId: stage1_zone4
     order: 145
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uC62C~ \uC798\uD588\uB294\uAC78?"
@@ -1083,7 +1083,7 @@ MonoBehaviour:
     text: "\uB05D\uB0AC\uB2E4\uBA70?"
   - dialogueId: stage1_zone4
     order: 148
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uC5E5? \uC65C \uB098\uC654\uC9C0? \uC800\uAC74 \uC544\uC9C1 \uB098\uC62C
@@ -1097,7 +1097,7 @@ MonoBehaviour:
       \uC2F8\uC6B0\uB77C\uB294\uAC70\uC57C?"
   - dialogueId: stage1_zone4
     order: 150
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uBAB0\uB77C.. \uB098\uB3C4 \uB370\uC774\uD130\uAC00 \uC5C6\uC5B4.. \uAC11\uC790\uAE30
@@ -1110,7 +1110,7 @@ MonoBehaviour:
     text: "\uB108\uB3C4 \uBAA8\uB974\uBA74 \uC5B4\uB5BB\uAC8C\uD574!!!!!!"
   - dialogueId: stage1_zone4
     order: 152
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uC9C0\uAE08\uAE4C\uC9C0 \uC5F0\uC2B5\uD588\uB358\uAC78\uB85C \uD574\uBCF4\uB358\uAC00"
@@ -1124,7 +1124,7 @@ MonoBehaviour:
       \uC3F4\uC7AC\uB07C\uACE0.."
   - dialogueId: stage1_clear
     order: 154
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uC624.. \uC9C4\uC9DC \uC9C4\uC9DC \uC7A1\uC744\uC218 \uC788\uC744\uC9C0
@@ -1138,9 +1138,66 @@ MonoBehaviour:
       \uC7A1\uC558\uC9C0"
   - dialogueId: stage1_clear
     order: 156
-    side: 0
+    side: 2
     speaker: Nobody
     character: all
     text: "\uADF8\uB798 \uC774\uC81C \uB9C8\uC744\uB85C \uBCF4\uB0B4\uC904\uD14C\uB2C8\uAE4C
       \uC544\uC800\uC528\uB4E4\uC774\uB791 \uC774\uC57C\uAE30 \uC798\uD574\uBD10\n\uADF8\uB9AC\uACE0
       \uC5BC\uB9C8\uB098 \uC798\uD588\uB294\uC9C0\uB294 \uC774\uC81C \uB098\uC62C\uAEBC\uC57C"
+  - dialogueId: npc1_first_met
+    order: 157
+    side: 1
+    speaker: '{npc}'
+    character: all
+    text: "\uC800\uCABD \uC0AC\uB78C\uD55C\uD14C \uC774\uC57C\uAE30\uB294 \uB4E4\uC5C8\uACA0\uC9C0?
+      \uB098\uD55C\uD14C\uC11C \uB354 \uB4E4\uC744 \uAC74 \uC5C6\uB124."
+  - dialogueId: npc1_first_met
+    order: 158
+    side: 0
+    speaker: '{player}'
+    character: all
+    text: "\uADF8\uB798\uB3C4 \uBB54\uAC00 \uB3C4\uC640\uC8FC\uC2E4 \uC218 \uC788\uB294
+      \uAC74 \uC5C6\uB098\uC694?"
+  - dialogueId: npc1_first_met
+    order: 159
+    side: 1
+    speaker: '{npc}'
+    character: all
+    text: "\uB098\uB294 \uBB3C\uC57D\uC744 \uD30C\uB294\uB370 \uB3C8\uC774 \uC788\uC5B4\uC57C
+      \uD314\uC9C0. \uB9C8\uC744 \uC624\uB978\uCABD \uBE5B\uC73C\uB85C \uAC00\uC11C
+      \uC2F8\uC6B0\uACE0 \uC624\uAC8C."
+  - dialogueId: npc1_wait
+    order: 160
+    side: 1
+    speaker: '{npc}'
+    character: all
+    text: "\uC804\uD22C\uB97C \uD558\uACE0 \uC624\uBA74 \uB354 \uC54C\uB824\uC904\uAC8C.
+      \uB9C8\uC744 \uC624\uB978\uCABD \uBE5B\uC73C\uB85C \uAC00 \uBCF4\uAC8C."
+  - dialogueId: npc2_first_met
+    order: 161
+    side: 1
+    speaker: '{npc}'
+    character: all
+    text: "\uC800\uCABD \uC0AC\uB78C\uC774\uB791 \uC598\uAE30\uD588\uAD6C\uB9CC?
+      \uADF8\uB7FC \uC124\uBA85\uC740 \uB4E4\uC5C8\uACA0\uB124."
+  - dialogueId: npc2_first_met
+    order: 162
+    side: 0
+    speaker: '{player}'
+    character: all
+    text: "\uB124, \uC624\uB978\uCABD \uBE5B\uC73C\uB85C \uAC00\uB77C\uACE0 \uD558\uB358\uB370\uC694.
+      \uC544\uC800\uC528\uB294 \uBB58 \uD30C\uC138\uC694?"
+  - dialogueId: npc2_first_met
+    order: 163
+    side: 1
+    speaker: '{npc}'
+    character: all
+    text: "\uAC15\uD574\uC9C8 \uBB3C\uAC74\uC744 \uD314\uC9C0. \uB3C8\uC744 \uBC8C\uC5B4\uC11C
+      \uC624\uBA74 \uADF8\uB54C \uBCF4\uC5EC\uC8FC\uACA0\uB124."
+  - dialogueId: npc2_wait
+    order: 164
+    side: 1
+    speaker: '{npc}'
+    character: all
+    text: "\uC804\uD22C\uB97C \uD558\uACE0 \uC624\uBA74 \uB354 \uC54C\uB824\uC904\uAC8C.
+      \uBA3C\uC800 \uC2F8\uC6B0\uACE0 \uB3C8\uBD80\uD130 \uBC8C\uC5B4 \uC624\uAC8C."

@@ -27,13 +27,21 @@ public class NpcInteractZone : MonoBehaviour
     {
         bool cleared = SaveData.ClearCount > 0;
         int stage = SaveData.GetNpcStage(npcNumber);
+        int otherStage = SaveData.GetNpcStage(npcNumber == 1 ? 2 : 1);
         string suffix;
         int newStage = stage;
 
         if (!cleared)
         {
-            if (stage == 0) { suffix = "_first"; newStage = 1; }
-            else suffix = "_repeat";
+            if (stage == 0)
+            {
+                suffix = otherStage >= 1 ? "_first_met" : "_first";
+                newStage = 1;
+            }
+            else
+            {
+                suffix = "_wait";
+            }
             openShopAfter = false;
         }
         else

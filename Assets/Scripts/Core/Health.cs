@@ -81,4 +81,10 @@ public class Health : MonoBehaviour
         current = maxHealth;
     }
 
+    public void AddMaxHealth(int amount)
+    {
+        maxHealth += amount;
+        current += amount;
+    }
+
 }

@@ -26,9 +26,14 @@ public static class SaveData
     const string StatHealthKey = "StatHealth";
     const string StatAttackKey = "StatAttack";
     const string StatDefenseKey = "StatDefense";
+    const string SpentScoreKey = "SpentScore";
+    const string SkillOwnKey = "SkillOwn_";
+    const string EquipKey = "EquipSkill_";
 
+    public const int SkillSlotCount = 3;
     public const int MaxLevel = 30;
     public const int PointsPerLevel = 2;
+    public static event Action LeveledUp;
 
     // 스탯 포인트 1개가 올려 주는 양
     public const int HealthPerPoint = 1;
@@ -43,11 +48,17 @@ public static class SaveData
         RewardCountKey + "4", RewardCountKey + "5",
         IntroKey, Npc1Key, Npc2Key, StageSelectKey,
         LevelKey, ExpKey, StatPointKey,
-        StatHealthKey, StatAttackKey, StatDefenseKey
+        StatHealthKey, StatAttackKey, StatDefenseKey,
+        SpentScoreKey,
+        SkillOwnKey + "rage", SkillOwnKey + "fury", SkillOwnKey + "guard",
+        SkillOwnKey + "bulwark", SkillOwnKey + "swift", SkillOwnKey + "gale",
+        SkillOwnKey + "heal", EquipKey + "0", EquipKey + "1", EquipKey + "2"
     };
 
     public static int CurrentSlot { get; private set; }
     public static bool IsTemporary => CurrentSlot == TempSlot;
+
+    static readonly string[] SkillIds = { "rage", "fury", "guard", "bulwark", "swift", "gale", "heal" };
 
     static string Key(int slot, string name)
     {
@@ -293,6 +304,7 @@ public static class SaveData
         PlayerPrefs.SetInt(Key(ExpKey), exp);
         PlayerPrefs.SetInt(Key(StatPointKey), StatPoints + gained * PointsPerLevel);
         PlayerPrefs.Save();
+        if (gained > 0) LeveledUp?.Invoke();
         return gained;
     }
 
@@ -328,4 +340,67 @@ public static class SaveData
     public static int BonusHealth => GetStat(StatType.Health) * HealthPerPoint;
     public static int BonusAttack => GetStat(StatType.Attack) * AttackPerPoint;
     public static int BonusDefense => GetStat(StatType.Defense) * DefensePerPoint;
+
+    // ---------- 스킬 구매 ----------
+    public static int SpentScore
+    {
+        get { return PlayerPrefs.GetInt(Key(SpentScoreKey), 0); }
+    }
+
+    public static int AvailableScore
+    {
+        get { return TotalScore - SpentScore; }
+    }
+
+    public static bool HasSkill(string skillId)
+    {
+        return PlayerPrefs.GetInt(Key(SkillOwnKey + skillId), 0) == 1;
+    }
+
+    // 점수가 충분하고 아직 안 샀을 때만 구매한다.
+    public static bool BuySkill(string skillId, int price)
+    {
+        if (HasSkill(skillId)) return false;
+        if (AvailableScore < price) return false;
+
+        PlayerPrefs.SetInt(Key(SpentScoreKey), SpentScore + price);
+        PlayerPrefs.SetInt(Key(SkillOwnKey + skillId), 1);
+        PlayerPrefs.Save();
+        return true;
+    }
+
+    // ---------- 스킬 장착 ----------
+    // 이 칸에 장착된 스킬 id. 비어 있으면 "" 를 돌려준다.
+    public static string GetEquippedSkill(int slot)
+    {
+        int code = PlayerPrefs.GetInt(Key(EquipKey + slot), 0);
+        if (code <= 0 || code > SkillIds.Length) return "";
+        return SkillIds[code - 1];
+    }
+
+    // 산 스킬만 장착할 수 있다. 같은 스킬이 다른 칸에 있으면 그 칸은 비운다.
+    public static bool EquipSkill(int slot, string skillId)
+    {
+        if (slot < 0 || slot >= SkillSlotCount) return false;
+        int index = Array.IndexOf(SkillIds, skillId);
+        if (index < 0 || !HasSkill(skillId)) return false;
+
+        for (int i = 0; i < SkillSlotCount; i++)
+        {
+            if (GetEquippedSkill(i) == skillId)
+            {
+                PlayerPrefs.SetInt(Key(EquipKey + i), 0);
+            }
+        }
+        PlayerPrefs.SetInt(Key(EquipKey + slot), index + 1);
+        PlayerPrefs.Save();
+        return true;
+    }
+
+    public static void UnequipSkill(int slot)
+    {
+        if (slot < 0 || slot >= SkillSlotCount) return;
+        PlayerPrefs.SetInt(Key(EquipKey + slot), 0);
+        PlayerPrefs.Save();
+    }
 }

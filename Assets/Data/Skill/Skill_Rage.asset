@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f2387aa9cf3bf84385b2dde4d947f6f, type: 3}
+  m_Name: Skill_Rage
+  m_EditorClassIdentifier: Assembly-CSharp::SkillData
+  skillId: rage
+  displayName: "\uBD84\uB178"
+  description: "\uACF5\uACA9\uB825\uC774 \uC77C\uC815 \uC2DC\uAC04 \uC99D\uAC00\uD55C\uB2E4."
+  type: 0
+  mpCost: 10
+  cooldown: 10
+  scorePrice: 10
+  duration: 10
+  attackBonus: 2
+  defenseBonus: 0
+  speedRatio: 1
+  healAmount: 0

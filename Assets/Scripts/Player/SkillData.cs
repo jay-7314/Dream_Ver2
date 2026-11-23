@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public enum SkillType { Attack, Move, Defense}
+public enum SkillType { Attack, Move, Defense, Heal}
 
 [CreateAssetMenu(menuName ="Dream/Skill")]
 public class SkillData : ScriptableObject

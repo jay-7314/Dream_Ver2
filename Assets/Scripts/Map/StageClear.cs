@@ -16,10 +16,12 @@ public class StageClear : MonoBehaviour
     [SerializeField] TextMeshProUGUI scoreText;
     [SerializeField] TextMeshProUGUI goldText;
     [SerializeField] TextMeshProUGUI deathText;
-    [SerializeField] int clearScore = 1000;
 
+    [Header("점수")]
     [SerializeField] int stageNumber = 1;
-
+    [SerializeField] int clearScore = 1;
+    [SerializeField] int maxScoreClearsPerDay = 3;
+    [SerializeField] bool ignoreDailyLimit;
 
     bool done;
     int lastGold;
@@ -34,10 +36,7 @@ public class StageClear : MonoBehaviour
     IEnumerator ClearRoutine()
     {
         yield return CoroutineData.GetWaitForSeconds(delay);
-        if (clearDialogue != null)
-        {
-            if (!clearDialogue.PlayById("stage" + stageNumber + "_clear")) clearDialogue.Play();
-        }
+        if (clearDialogue != null) clearDialogue.Play();
         else ShowResult();
     }
 
@@ -45,13 +44,20 @@ public class StageClear : MonoBehaviour
     {
         if (done) return;
         done = true;
+
+        int todayCount = SaveData.GetTodayClearCount(stageNumber);
+        bool scoreGiven = ignoreDailyLimit || todayCount < maxScoreClearsPerDay;
+        int score = scoreGiven ? clearScore : 0;
+
         int gold = GameSession.CalcClearGold(stageNumber);
-        SaveData.AddClearResult(gold, clearScore);
+        SaveData.AddClearResult(gold, score);
         SaveData.AddTodayClearCount(stageNumber);
         lastGold = gold;
-        Debug.Log($"저장됨 : 클리어 {SaveData.ClearCount}회, 골드 {SaveData.Gold}, 누적 점수 {SaveData.TotalScore}");
+        Debug.Log($"저장됨 : 클리어 {SaveData.ClearCount}회, 골드 {SaveData.Gold}, 누적 점수 {SaveData.TotalScore}, 오늘 {todayCount + 1}번째");
 
-        scoreText.text = "클리어 점수 : " + clearScore;
+        scoreText.text = scoreGiven
+            ? "클리어 점수 : " + score
+            : "클리어 점수 : 0 (오늘 점수 한도 도달)";
         goldText.text = "획득 골드 : " + gold;
         deathText.text = "죽은 횟수 : " + GameSession.deathCount;
         SoundManager.Play(clearSound);
