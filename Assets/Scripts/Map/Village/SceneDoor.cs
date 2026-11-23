@@ -7,8 +7,7 @@ public class SceneDoor : MonoBehaviour
 {
     [SerializeField] string SceneName = "Stage1";
     [SerializeField] GameObject enterButton;
-    [SerializeField] GameObject summonPrefab;
-    [SerializeField] float summonDelay = 1.2f;
+    [SerializeField] float summonDelay = 0.3f;
     bool inRange;
     bool entering;
     Collider2D playerCol;
@@ -33,12 +32,6 @@ public class SceneDoor : MonoBehaviour
             if (rb != null) rb.linearVelocity = Vector2.zero;
             var anim = playerCol.GetComponent<Animator>();
             if (anim != null) anim.SetBool("isMoving", false);
-        }
-
-        if (summonPrefab != null && playerCol != null)
-        {
-            Vector3 pos = new Vector3(playerCol.bounds.center.x, playerCol.bounds.min.y, 0f);
-            Instantiate(summonPrefab, pos, Quaternion.identity);
         }
 
         yield return new WaitForSeconds(summonDelay);

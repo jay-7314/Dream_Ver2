@@ -19,11 +19,6 @@ public class BagUI : MonoBehaviour
 
     public bool IsOpen => gameObject.activeSelf;
 
-    void Awake()
-    {
-        gameObject.SetActive(false);
-    }
-
     public void Open()
     {
         Build();
