@@ -1416,7 +1416,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &168513173
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8293,7 +8293,7 @@ MonoBehaviour:
   goldText: {fileID: 43251568}
   deathText: {fileID: 1915207758}
   stageNumber: 1
-  clearScore: 1000
+  clearScore: 1
   maxScoreClearsPerDay: 3
   ignoreDailyLimit: 0
 --- !u!4 &702600923
@@ -18476,11 +18476,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1975382421729632031, guid: e27271154fda66441831f2c4889d1df9, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 222.69
       objectReference: {fileID: 0}
     - target: {fileID: 1975382421729632031, guid: e27271154fda66441831f2c4889d1df9, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -150.38
       objectReference: {fileID: 0}
     - target: {fileID: 1975382421729632031, guid: e27271154fda66441831f2c4889d1df9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
