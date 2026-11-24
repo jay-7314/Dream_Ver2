@@ -7,6 +7,7 @@ public class SlotPanelUI : MonoBehaviour
 {
     [SerializeField] Button[] slotButtons;
     [SerializeField] CharacterData[] characters;
+    [SerializeField] TextMeshProUGUI titleText;
 
     bool loadMode;
     Action<int> onChosen;
@@ -24,6 +25,7 @@ public class SlotPanelUI : MonoBehaviour
     {
         loadMode = load;
         onChosen = chosen;
+        if (titleText != null) titleText.text = load ? "불러올 슬롯 선택" : "저장할 슬롯 선택";
         gameObject.SetActive(true);
         ReFresh();
     }

@@ -12,12 +12,15 @@ public class SkillButtonUI : MonoBehaviour
     [SerializeField] TextMeshProUGUI nameText;
 
     Button button;
+    CanvasGroup group;
     string equippedId = null;
     SkillData skill;
 
     void Awake()
     {
         button = GetComponent<Button>();
+        group = GetComponent<CanvasGroup>();
+        if (group == null) group = gameObject.AddComponent<CanvasGroup>();
     }
 
     void Update()
@@ -56,6 +59,10 @@ public class SkillButtonUI : MonoBehaviour
     {
         if (nameText != null) nameText.text = skill != null ? skill.displayName : "-";
         if (button != null) button.interactable = skill != null;
+
+        bool has = skill != null;
+        group.alpha = has ? 1f : 0f;
+        group.blocksRaycasts = has;
     }
 
     SkillData FindSkill(string skillId)

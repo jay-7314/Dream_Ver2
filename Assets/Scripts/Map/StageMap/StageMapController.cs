@@ -39,7 +39,10 @@ public class StageMapController : MonoBehaviour
 
         currentIndex = 0;
         markerRect.anchoredPosition = NodePosition(0);
-        titleText.text = "스테이지를 선택하세요";
+
+        selected = nodes[0];
+        selected.SetSelected(true);
+        ShowResult(selected);
     }
 
     void OnDestroy()
@@ -107,12 +110,12 @@ public class StageMapController : MonoBehaviour
     {
         if (node.IsReady)
         {
-            titleText.text = "해당 스테이지로 이동합니다.";
+            titleText.text = node.StageTitle + "\n해당 스테이지로 이동합니다.";
             enterButton.gameObject.SetActive(true);
         }
         else
         {
-            titleText.text = node.StageTitle + " (준비 중)";
+            titleText.text = node.StageTitle + "\n준비 중입니다.";
             enterButton.gameObject.SetActive(false);
         }
     }

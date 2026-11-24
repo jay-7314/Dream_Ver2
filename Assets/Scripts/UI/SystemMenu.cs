@@ -12,6 +12,7 @@ public class SystemMenu : MonoBehaviour
     [SerializeField] BagUI bagUI;
     [SerializeField] GameObject confirmPanel;
     [SerializeField] TextMeshProUGUI confirmText;
+    [SerializeField] TextMeshProUGUI confirmYesText;
 
     float prevTimeScale = 1f;
     Action pendingConfirm;
@@ -27,6 +28,7 @@ public class SystemMenu : MonoBehaviour
 
     public void Open()
     {
+        if (menuPanel.activeSelf) return;
         if (bagUI != null && bagUI.IsOpen) return;
 
         prevTimeScale = Time.timeScale;
@@ -61,7 +63,7 @@ public class SystemMenu : MonoBehaviour
     }
 
     // ---------- 확인창 ----------
-    void ShowConfirm(string message, Action onYes)
+    void ShowConfirm(string message, string yesLabel, Action onYes)
     {
         if (confirmPanel == null)
         {
@@ -70,6 +72,7 @@ public class SystemMenu : MonoBehaviour
         }
         pendingConfirm = onYes;
         if (confirmText != null) confirmText.text = message;
+        if (confirmYesText != null) confirmYesText.text = yesLabel;
         confirmPanel.SetActive(true);
     }
 
@@ -90,15 +93,21 @@ public class SystemMenu : MonoBehaviour
     // ---------- 저장 ----------
     public void OnSavePressed()
     {
-        if (!SaveData.IsTemporary) return;
         slotPanel.Open(false, OnSaveSlot);
     }
 
     void OnSaveSlot(int slot)
     {
+        if (!SaveData.IsTemporary && slot == SaveData.CurrentSlot)
+        {
+            ShowConfirm("현재 슬롯은 진행할 때마다\n자동으로 저장되고 있습니다.", "확인", null);
+            return;
+        }
+
         if (SaveData.HasSlot(slot))
         {
             ShowConfirm("슬롯 " + (slot + 1) + "에 이미 저장된 데이터가 있습니다.\n덮어쓰시겠습니까?",
+                "덮어쓰기",
                 () => DoSave(slot));
             return;
         }
@@ -107,7 +116,14 @@ public class SystemMenu : MonoBehaviour
 
     void DoSave(int slot)
     {
-        SaveData.SaveTemporaryToSlot(slot);
+        if (SaveData.IsTemporary)
+        {
+            SaveData.SaveTemporaryToSlot(slot);
+        }
+        else
+        {
+            SaveData.SaveCurrentToSlot(slot);
+        }
         slotPanel.Close();
         RefreshUnSaved();
     }
@@ -131,7 +147,7 @@ public class SystemMenu : MonoBehaviour
     {
         if (SaveData.IsTemporary)
         {
-            ShowConfirm("저장하지 않은 진행은 사라집니다.\n타이틀로 돌아갈까요?", GoTitle);
+            ShowConfirm("저장하지 않은 진행은 사라집니다.\n타이틀로 돌아갈까요?", "나가기", GoTitle);
             return;
         }
         GoTitle();

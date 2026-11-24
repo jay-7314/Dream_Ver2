@@ -120,6 +120,27 @@ public static class SaveData
         PlayerPrefs.Save();
     }
 
+    // 저장된 진행을 다른 슬롯에 복사한다. 현재 슬롯은 그대로 둔다.
+    public static void SaveCurrentToSlot(int slot)
+    {
+        if (IsTemporary) return;
+        slot = Mathf.Clamp(slot, 0, SlotCount - 1);
+        if (slot == CurrentSlot) return;
+
+        DeleteSlot(slot);
+        foreach (string name in allKeys)
+        {
+            if (PlayerPrefs.HasKey(Key(CurrentSlot, name)))
+            {
+                PlayerPrefs.SetInt(Key(slot, name), PlayerPrefs.GetInt(Key(CurrentSlot, name)));
+            }
+        }
+        PlayerPrefs.SetInt(Key(slot, ExistsKey), 1);
+        InventorySave.Copy(CurrentSlot, slot);
+        PlayerPrefs.Save();
+    }
+
+
     public static void DeleteSlot(int slot)
     {
         foreach (string name in allKeys)
