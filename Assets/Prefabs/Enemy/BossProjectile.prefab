@@ -169,7 +169,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 017fe608660b00746b414dfe7ed4d76e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossProjectile
-  speed: 6
+  speed: 9
   damage: 10
   lifeTime: 4
   groundLayer:

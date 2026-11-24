@@ -11,6 +11,12 @@ public class EnemyRegistry : MonoBehaviour
     private void Awake()
     {
         Health = GetComponent<Health>();
+
+        if (Health != null)
+        {
+            int scaled = Mathf.RoundToInt(Health.Max * StageDifficulty.HealthMultiplier);
+            Health.SetMaxHealth(scaled);
+        }
     }
 
     private void OnEnable()

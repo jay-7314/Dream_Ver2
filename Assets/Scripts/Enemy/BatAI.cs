@@ -52,6 +52,8 @@ public class BatAI : MonoBehaviour, IAttacker, IKnockbackable
         if (player == null) player = GameObject.FindWithTag("Player").transform;
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponentInChildren<Animator>();
+        attackIntervalMin /= StageDifficulty.AttackSpeedMultiplier;
+        attackIntervalMax /= StageDifficulty.AttackSpeedMultiplier;
     }
 
     void Start()

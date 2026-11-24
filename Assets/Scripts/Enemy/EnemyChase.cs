@@ -52,6 +52,7 @@ public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
         startX = col.bounds.center.x;
         anim = GetComponentInChildren<Animator>();
         patrolTimer = Random.Range(walkTimeMin, walkTimeMax);
+        attackCooldown /= StageDifficulty.AttackSpeedMultiplier;
     }
 
     private void FixedUpdate()
@@ -145,7 +146,6 @@ public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
 
             Health hp = h.GetComponent<Health>();
             if(hp == null || !hp.TakeDamage(attackDamage)) continue;
-            //if (hp != null) hp.TakeDamage(attackDamage);
 
             PlayerController pc = h.GetComponent<PlayerController>();
             if (pc != null)

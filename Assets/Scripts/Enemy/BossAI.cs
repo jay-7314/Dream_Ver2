@@ -37,12 +37,15 @@ public class BossAI : MonoBehaviour, IAttacker
     Animator anim;
     float attackTimer;
     float cooldownTimer;
+    Collider2D playerCol;
 
     void Awake()
     {
         if (player == null) player = GameObject.FindWithTag("Player").transform;
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponentInChildren<Animator>();
+        playerCol = player.GetComponent<Collider2D>();
+        attackCooldown /= StageDifficulty.AttackSpeedMultiplier;
     }
 
     void FixedUpdate()
@@ -109,7 +112,11 @@ public class BossAI : MonoBehaviour, IAttacker
     {
         SoundManager.Play(magicSound);
         BossProjectile p = Instantiate(projectilePrefab, firePoint.position, Quaternion.identity);
-        p.Launch(facing);
+
+        Vector2 target = playerCol != null ? (Vector2)playerCol.bounds.center : (Vector2)player.position;
+        Vector2 dir = target - (Vector2)firePoint.position;
+        if (dir.x * facing <= 0f) dir = new Vector2(facing, 0f);
+        p.Launch(dir);
     }
 
     void OnDrawGizmosSelected()

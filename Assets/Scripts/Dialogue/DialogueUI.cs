@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using System.Linq;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
@@ -95,11 +94,9 @@ public class DialogueUI : MonoBehaviour
         string playerName = CharacterApplier.Current != null ? CharacterApplier.Current.displayName : leftName;
 
         List<DialogueLine> list = new List<DialogueLine>();
-        int idMatch = 0;
         foreach (DialogueEntry e in table.entries)
         {
             if (e.dialogueId != dialogueId) continue;
-            idMatch++;
             if (e.character != "" && e.character != "all" && e.character != playerKey) continue;
 
             DialogueLine line = new DialogueLine();
@@ -108,10 +105,6 @@ public class DialogueUI : MonoBehaviour
             line.text = e.text.Replace("{player}", playerName).Replace("{npc}", npcName);
             list.Add(line);
         }
-
-        Debug.Log("[PlayById] id=" + dialogueId + ", 표 전체 " + table.entries.Count()
-            + "줄, id 일치 " + idMatch + "줄, 캐릭터 통과 " + list.Count
-            + "줄, 선택 캐릭터 '" + playerKey + "'");
 
         if (list.Count == 0) return false;
         lines = list.ToArray();
