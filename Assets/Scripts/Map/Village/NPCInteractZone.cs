@@ -4,6 +4,8 @@ using UnityEngine.InputSystem;
 
 public class NpcInteractZone : MonoBehaviour
 {
+    const int NpcCount = 3;
+
     [SerializeField] NPCWander npc;
     [SerializeField] GameObject interactButton;
     [SerializeField] DialogueUI dialogue;
@@ -23,11 +25,22 @@ public class NpcInteractZone : MonoBehaviour
         if (pressed && !dialogue.IsPlaying) Talk();
     }
 
+    int GetOtherStage()
+    {
+        int best = 0;
+        for (int n = 1; n <= NpcCount; n++)
+        {
+            if (n == npcNumber) continue;
+            best = Mathf.Max(best, SaveData.GetNpcStage(n));
+        }
+        return best;
+    }
+
     void Talk()
     {
         bool cleared = SaveData.ClearCount > 0;
         int stage = SaveData.GetNpcStage(npcNumber);
-        int otherStage = SaveData.GetNpcStage(npcNumber == 1 ? 2 : 1);
+        int otherStage = GetOtherStage();
         string suffix;
         int newStage = stage;
 

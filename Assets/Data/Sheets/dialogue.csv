@@ -159,53 +159,118 @@ npc2_after1,Left,{player},Zero,그러면 감사하죠. 아저씨는 무었을 �
 npc2_after1,Right,{npc},Zero,"나는 너가가 강해질수 있는 물건을 팔고 있어
 안타깝지만 너에게도 돈을 받아야해"
 npc2_repeat,Right,{npc},all,강해질 물건을 보러 왔니?
-stage_select_intro,Left,{player},all,이상한 빛으로 왔더니 이 어두컴컴한곳은 어디고 저 위에 있는 해골은 또 뭐야
+stage_select_intro,Left,{player},Aren,이상한 빛으로 왔더니 이 어두컴컴한곳은 어디고 저 위에 있는 해골은 또 뭐야
+stage_select_intro,Left,{player},Kyle,이상한 빛으로 들어왔더니 어두컴컴한 곳이구만. 저 위에 있는 해골은 또 뭡니까?
+stage_select_intro,Left,{player},Zero,빛을 따라 들어왔는데 여기는 어디지? 저 위에 있는 해골은 뭐예요?
 stage_select_intro,None,Nobody,all,마을에서는 아무것도 듣지 못했나봐?
-stage_select_intro,Left,{player},all,엥? 당신은 누구야? 당신이 보이지 않는데?
+stage_select_intro,Left,{player},Aren,엥? 당신은 누구야? 당신이 보이지 않는데?
+stage_select_intro,Left,{player},Kyle,응? 누구십니까? 목소리만 들리고 보이지가 않는데요?
+stage_select_intro,Left,{player},Zero,"누, 누구세요? 목소리만 들리고 보이지가 않아요."
 stage_select_intro,None,Nobody,all,마을에서도 조금 교육은 받고 오라니까.. 이건 내가 다 교육해야 하잖아
-stage_select_intro,Left,{player},all,한번만 알려주면 그 다음부터는 알아서 할게
+stage_select_intro,Left,{player},Aren,한번만 알려주면 그 다음부터는 알아서 할게
+stage_select_intro,Left,{player},Kyle,한 번만 알려 주십시오. 그다음부터는 알아서 하겠습니다.
+stage_select_intro,Left,{player},Zero,한 번만 알려 주세요. 그다음부터는 제가 알아서 할게요.
 stage_select_intro,None,Nobody,all,저 위에 있는 해골은 너가 클리어해야 하는 구역이야. 점차 늘겠지만 지금은 5개의 구역밖에 없어
-stage_select_intro,Left,{player},all,그럼 한번에 5단계를 확 깨버리는게 어때?
+stage_select_intro,Left,{player},Aren,그럼 한번에 5단계를 확 깨버리는게 어때?
+stage_select_intro,Left,{player},Kyle,그럼 5단계를 한 번에 깨 버리면 안 됩니까?
+stage_select_intro,Left,{player},Zero,그럼 5단계를 한꺼번에 해 버리면 안 돼요?
 stage_select_intro,None,Nobody,all,아무것도 못하고 그냥 날리려면 그렇게 하던가?
-stage_select_intro,Left,{player},all,그럼 어쩌라고..
+stage_select_intro,Left,{player},Aren,그럼 어쩌라고..
+stage_select_intro,Left,{player},Kyle,그럼 어쩌란 말입니까..
+stage_select_intro,Left,{player},Zero,그럼 어떻게 해야 해요..?
 stage_select_intro,None,Nobody,all,일단 1단계부터 깨봐
 stage_select_repeat,None,Nobody,all,이번엔 어디를 깰꺼야? 그리고 이번에는 stage1에서 내 설명이 필요없다면 설정에서 꺼줘
-stage1_zone1,Left,{player},all,너가 들어오라고 해서 들어왔는데 여기는 도대체 어디야? 마을보다 더 음침하네
+stage1_zone1,Left,{player},Aren,너가 들어오라고 해서 들어왔는데 여기는 도대체 어디야? 마을보다 더 음침하네
+stage1_zone1,Left,{player},Kyle,들어오라고 해서 들어왔는데 여기는 도대체 어디요? 마을보다 더 음침하구만.
+stage1_zone1,Left,{player},Zero,들어오라고 해서 들어왔는데 여기가 어디예요? 우리 마을보다 훨씬 음침해요.
 stage1_zone1,None,Nobody,all,여기에서 이제 전투가 시작될꺼야
 stage1_zone1,Right,해골전사,all,켈켈켈
 stage1_zone1,None,Nobody,all,이제 나타났네. 어라? 박쥐는 또 자고있나? 왜이리 늦어?
-stage1_zone1,Left,{player},all,저 무시무시하게 생긴 해골은 또 뭐고. 박쥐? 장난하냐?
+stage1_zone1,Left,{player},Aren,저 무시무시하게 생긴 해골은 또 뭐고. 박쥐? 장난하냐?
+stage1_zone1,Left,{player},Kyle,"저 무시무시한 해골은 또 뭡니까. 박쥐까지 있고, 장난이 아니구만."
+stage1_zone1,Left,{player},Zero,저 무서운 해골은 뭐예요? 박쥐도 있어요...
 stage1_zone1,None,Nobody,all,"일단 잡기나 해. 그래야지 다음으로 넘어갈수 있는 구역이 나오니까
 아! 저기 넓게 빠질거 같은 곳은 들어가지마렴. 체력이 깎일테니까 ㅎㅎ"
-stage1_zone1,Left,{player},all,그게 설명 끝이야? 어떻게 싸우라고!!
+stage1_zone1,Left,{player},Aren,그게 설명 끝이야? 어떻게 싸우라고!!
+stage1_zone1,Left,{player},Kyle,그게 설명 끝입니까? 어떻게 싸우라는 겁니까!
+stage1_zone1,Left,{player},Zero,그게 설명의 전부예요? 어떻게 싸워야 하는데요!
 stage1_zone1,None,Nobody,all,마을에서 혼자 잘하더니만? 일단 눌러보던가? 그러면 괜찮아질수 있을테니
-stage1_zone2,Left,{player},all,엄청 힘들었네.. 이번엔 또 뭐야.. 이런걸 얼마나 더 계속 반복해야 하는거야?
+stage1_zone2,Left,{player},Aren,엄청 힘들었네.. 이번엔 또 뭐야.. 이런걸 얼마나 더 계속 반복해야 하는거야?
+stage1_zone2,Left,{player},Kyle,허억.. 엄청 힘들구만.. 이번엔 또 뭡니까? 이걸 얼마나 더 반복해야 합니까?
+stage1_zone2,Left,{player},Zero,너무 힘들었어요.. 이번엔 또 뭐예요? 이걸 얼마나 더 해야 해요?
 stage1_zone2,None,Nobody,all,야.. 이걸 힘들다고 하면 안될텐데? 이제부터 더 어려울껄?
-stage1_zone2,Left,{player},all,이런 젠장할..
-stage1_zone3,Left,{player},all,저 엄청난 높이에 떨어졌는데도 아프지도 않다니.. 꿈은 꿈인갑다?
+stage1_zone2,Left,{player},Aren,이런 젠장할..
+stage1_zone2,Left,{player},Kyle,이런.. 제길..
+stage1_zone2,Left,{player},Zero,으으.. 어떡하지..
+stage1_zone3,Left,{player},Aren,저 엄청난 높이에 떨어졌는데도 아프지도 않다니.. 꿈은 꿈인갑다?
+stage1_zone3,Left,{player},Kyle,이 높이에서 떨어졌는데 아프지도 않다니.. 꿈은 꿈인가 보오.
+stage1_zone3,Left,{player},Zero,이렇게 높은 데서 떨어졌는데 안 아프네요.. 정말 꿈인가 봐요.
 stage1_zone3,None,Nobody,all,오! 아직 쌩쌩하네? 더 해도 될꺼 같다?
-stage1_zone3,Left,{player},all,힘들어 죽겠구만 무슨소리야..
+stage1_zone3,Left,{player},Aren,힘들어 죽겠구만 무슨소리야..
+stage1_zone3,Left,{player},Kyle,힘들어 죽겠는데 무슨 소립니까..
+stage1_zone3,Left,{player},Zero,힘들어 죽겠는데 무슨 말씀이세요..
 stage1_zone3,None,Nobody,all,또 약한소리.. 이번엔 다 나온다!
-stage1_zone3,Left,{player},all,으아아아아!!
-stage1_zone4,Left,{player},all,간신히 다 잡았네.. 이번에는 진짜 끝이지?
+stage1_zone3,Left,{player},Aren,으아아아아!!
+stage1_zone3,Left,{player},Kyle,으헉!! 온다!!
+stage1_zone3,Left,{player},Zero,으아아앗!!
+stage1_zone4,Left,{player},Aren,간신히 다 잡았네.. 이번에는 진짜 끝이지?
+stage1_zone4,Left,{player},Kyle,간신히 다 잡았구만.. 이번에는 진짜 끝이지요?
+stage1_zone4,Left,{player},Zero,간신히 다 잡았어요.. 이번에는 정말 끝이죠?
 stage1_zone4,None,Nobody,all,올~ 잘했는걸?
 stage1_zone4,Right,보스,all,나를 만나다니 운도 더럽게도 없구나.. 감히 내구역으로 처들어오다니..
-stage1_zone4,Left,{player},all,끝났다며?
+stage1_zone4,Left,{player},Aren,끝났다며?
+stage1_zone4,Left,{player},Kyle,끝났다고 하지 않았습니까?
+stage1_zone4,Left,{player},Zero,끝났다고 하셨잖아요?
 stage1_zone4,None,Nobody,all,엥? 왜 나왔지? 저건 아직 나올 생각이 없는거였는데?
-stage1_zone4,Left,{player},all,그럼 어떻게해? 저거 어떻게 싸우라는거야?
+stage1_zone4,Left,{player},Aren,그럼 어떻게해? 저거 어떻게 싸우라는거야?
+stage1_zone4,Left,{player},Kyle,그럼 어떻게 합니까? 저걸 어떻게 상대하라는 겁니까?
+stage1_zone4,Left,{player},Zero,그럼 어떡해요? 저걸 어떻게 이기라는 거예요?
 stage1_zone4,None,Nobody,all,몰라.. 나도 데이터가 없어.. 갑자기 나온 애야.. 뭐야 저거
-stage1_zone4,Left,{player},all,너도 모르면 어떻게해!!!!!!
+stage1_zone4,Left,{player},Aren,너도 모르면 어떻게해!!!!!!
+stage1_zone4,Left,{player},Kyle,당신도 모르면 어쩝니까!!!!
+stage1_zone4,Left,{player},Zero,모르시면 어떡해요!!!!!
 stage1_zone4,None,Nobody,all,지금까지 연습했던걸로 해보던가
-stage1_clear,Left,{player},all,진짜 저건 뭐야.. 엄청 커다란 지팡이를 휘두르지 않나 불도 쏴재끼고..
+stage1_clear,Left,{player},Aren,진짜 저건 뭐야.. 엄청 커다란 지팡이를 휘두르지 않나 불도 쏴재끼고..
+stage1_clear,Left,{player},Kyle,저건 대체 뭡니까.. 커다란 지팡이를 휘두르질 않나 불도 쏴 대질 않나..
+stage1_clear,Left,{player},Zero,저건 대체 뭐예요.. 커다란 지팡이를 휘두르고 불도 쏘고..
 stage1_clear,None,Nobody,all,오.. 진짜 진짜 잡을수 있을지 몰랐는데? 너도 꽤나 썰고 다녔구나
-stage1_clear,Left,{player},all,그게 무슨소리야.. 어쩔수 없으니까 잡았지
+stage1_clear,Left,{player},Aren,그게 무슨소리야.. 어쩔수 없으니까 잡았지
+stage1_clear,Left,{player},Kyle,무슨 소립니까.. 어쩔 수 없으니 잡은 겁니다.
+stage1_clear,Left,{player},Zero,무슨 말씀이세요.. 어쩔 수 없어서 잡은 거예요.
 stage1_clear,None,Nobody,all,"그래 이제 마을로 보내줄테니까 아저씨들이랑 이야기 잘해봐
 그리고 얼마나 잘했는지는 이제 나올꺼야"
 npc1_first_met,Right,{npc},all,저쪽 사람한테 이야기는 들었겠지? 나한테서 더 들을 건 없네.
-npc1_first_met,Left,{player},all,그래도 뭔가 도와주실 수 있는 건 없나요?
+npc1_first_met,Left,{player},Aren,그래도 뭔가 도와주실 수 있는 건 없나요?
+npc1_first_met,Left,{player},Kyle,그래도 뭔가 도와주실 수 있는 건 없습니까?
+npc1_first_met,Left,{player},Zero,그래도 도와주실 수 있는 건 없나요?
 npc1_first_met,Right,{npc},all,나는 물약을 파는데 돈이 있어야 팔지. 마을 오른쪽 빛으로 가서 싸우고 오게.
 npc1_wait,Right,{npc},all,전투를 하고 오면 더 알려줄게. 마을 오른쪽 빛으로 가 보게.
 npc2_first_met,Right,{npc},all,저쪽 사람이랑 얘기했구만? 그럼 설명은 들었겠네.
-npc2_first_met,Left,{player},all,"네, 오른쪽 빛으로 가라고 하던데요. 아저씨는 뭘 파세요?"
+npc2_first_met,Left,{player},Aren,"네, 오른쪽 빛으로 가라고 하던데요. 아저씨는 뭘 파세요?"
+npc2_first_met,Left,{player},Kyle,네. 오른쪽 빛으로 가라고 하더군요. 형님은 뭘 파십니까?
+npc2_first_met,Left,{player},Zero,네. 오른쪽 빛으로 가라고 하셨어요. 아저씨는 뭘 파세요?
 npc2_first_met,Right,{npc},all,강해질 물건을 팔지. 돈을 벌어서 오면 그때 보여주겠네.
 npc2_wait,Right,{npc},all,전투를 하고 오면 더 알려줄게. 먼저 싸우고 돈부터 벌어 오게.
+npc3_first,Right,{npc},all,처음 보는 얼굴이구나. 이곳에 온 걸 환영하마.
+npc3_first,Left,{player},Aren,아저씨는 누구세요? 여기는 이상한 사람들뿐이네요.
+npc3_first,Left,{player},Kyle,어르신은 뭐 하시는 분이세요? 여기는 다 수상한 분들뿐이네요.
+npc3_first,Left,{player},Zero,할아버지는 누구세요? 마을에서는 본 적이 없는데요.
+npc3_first,Right,{npc},Aren,나는 스킬을 가르친다. 공부는 싫어해도 이건 재미있을 게다.
+npc3_first,Right,{npc},Kyle,나는 스킬을 가르친다. 게임을 좀 해 봤다니 금방 익히겠구나.
+npc3_first,Right,{npc},Zero,나는 스킬을 가르친다. 마을 사람들 눈에는 안 보이는데 너는 보이는구나.
+npc3_first,Left,{player},Aren,스킬이요? 진짜 게임 같네요. 그건 어떻게 배워요?
+npc3_first,Left,{player},Kyle,스킬이라니 진짜 게임 같구만요. 어떻게 배웁니까?
+npc3_first,Left,{player},Zero,스킬이요? 저도 배울 수 있나요?
+npc3_first,Right,{npc},all,점수가 있어야 가르쳐 주지. 마을 오른쪽 빛으로 가서 싸우고 오거라.
+npc3_first_met,Right,{npc},all,저쪽 사람들한테 이야기는 들었겠구나.
+npc3_first_met,Left,{player},Aren,네. 오른쪽 빛으로 가라고 하던데요. 아저씨는 뭘 하세요?
+npc3_first_met,Left,{player},Kyle,네. 오른쪽 빛으로 가라고 하더군요. 어르신은 뭘 하십니까?
+npc3_first_met,Left,{player},Zero,네. 오른쪽 길로 가라고 하셨어요. 할아버지는 무슨 일을 하세요?
+npc3_first_met,Right,{npc},all,나는 스킬을 가르친다. 먼저 싸우고 점수부터 쌓아 오거라.
+npc3_wait,Right,{npc},all,점수가 없는 자에게는 가르칠 것이 없다. 오른쪽 빛으로 가서 싸우고 오거라.
+npc3_after1,Right,{npc},all,살아 돌아왔구나. 그 정도 점수라면 가르칠 수 있는 기술이 있다.
+npc3_after1,Left,{player},Aren,죽는 줄 알았어요. 그래서 스킬은 어떻게 배워요?
+npc3_after1,Left,{player},Kyle,해골이 정말 만만치 않더군요. 그래서 스킬은 어떻게 배웁니까?
+npc3_after1,Left,{player},Zero,무서웠지만 해냈어요. 이제 가르쳐 주실 수 있나요?
+npc3_after1,Right,{npc},all,점수로 기술을 살 수 있다. 점수가 모자라면 더 싸우고 오거라.
+npc3_repeat,Right,{npc},all,새로운 기술이 필요하냐?

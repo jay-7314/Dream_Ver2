@@ -51,6 +51,12 @@ public class DialogueUI : MonoBehaviour
             return;
         }
 
+        if (lines == null || lines.Length == 0)
+        {
+            onFinished.Invoke();
+            return;
+        }
+
         index = 0;
         playing = true;
         startFrame = Time.frameCount;

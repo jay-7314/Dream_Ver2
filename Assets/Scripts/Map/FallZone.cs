@@ -15,4 +15,9 @@ public class FallZone : MonoBehaviour
         Vector3 pos = GameSession.hasRespawn ? GameSession.respawnPosition : respawnPoint.position;
         other.GetComponent<PlayerController>().Respawn(pos);
     }
+
+    public void SetRespawn(Transform point)
+    {
+        respawnPoint = point;
+    }
 }

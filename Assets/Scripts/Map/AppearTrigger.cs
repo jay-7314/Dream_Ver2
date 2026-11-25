@@ -8,6 +8,9 @@ public class AppearTrigger : MonoBehaviour
     [SerializeField] string dialogueId;
     [SerializeField] ZoneTitleUI titleUI;
     [SerializeField] string title;
+    [SerializeField] FallZone fallZone;
+    [SerializeField] Transform newRespawnPoint;
+    [SerializeField] PlayerDeath playerDeath;
 
     private bool used;
 
@@ -16,9 +19,15 @@ public class AppearTrigger : MonoBehaviour
         if (used || !other.CompareTag("Player")) return;
         used = true;
 
+        if (newRespawnPoint != null)
+        {
+            if (fallZone != null) fallZone.SetRespawn(newRespawnPoint);
+            if (playerDeath != null) playerDeath.SetRespawn(newRespawnPoint);
+        }
         foreach (GameObject t in targets)
         {
             t.SetActive(true);
+            Debug.Log($"[Appear] {name} → {t.name} 켜짐: {t.activeSelf}, 씬 오브젝트: {t.scene.IsValid()}");
         }
         StartCoroutine(Run());
     }
@@ -27,7 +36,7 @@ public class AppearTrigger : MonoBehaviour
     {
         if (titleUI != null && !string.IsNullOrEmpty(title))
         {
-            yield return titleUI.Show(title);
+            StartCoroutine(titleUI.Show(title));
         }
 
         if (dialogue == null) yield break;

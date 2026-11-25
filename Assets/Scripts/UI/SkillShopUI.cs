@@ -5,8 +5,6 @@ using UnityEngine.UI;
 public class SkillShopUI : MonoBehaviour
 {
     [SerializeField] GameObject panel;
-    [SerializeField] GameObject shopPanel;
-    [SerializeField] ShopUI shopUI;
     [SerializeField] SkillData[] skills;
     [SerializeField] Button[] skillButtons;
     [SerializeField] TextMeshProUGUI scoreText;
@@ -29,7 +27,6 @@ public class SkillShopUI : MonoBehaviour
 
     public void Open()
     {
-        shopPanel.SetActive(false);
         panel.SetActive(true);
         messageText.text = "";
         selected = -1;
@@ -40,8 +37,6 @@ public class SkillShopUI : MonoBehaviour
     public void Close()
     {
         panel.SetActive(false);
-        shopPanel.SetActive(true);
-        shopUI.Refresh();
     }
 
     void Refresh()

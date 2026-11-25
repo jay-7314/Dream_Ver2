@@ -20,6 +20,11 @@ public class PlayerDeath : MonoBehaviour
         anim = GetComponent<Animator>();
     }
 
+    public void SetRespawn(Transform point)
+    {
+        respawnPoint = point;
+    }
+
     public void OnDamage()
     {
         if (health.IsDead) return;

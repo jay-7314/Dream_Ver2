@@ -2,15 +2,12 @@ using UnityEngine;
 
 public class BossAI : MonoBehaviour, IAttacker
 {
-    [Header("이동")]
+    [Header("방향")]
     [SerializeField] Transform player;
-    [SerializeField] float moveSpeed = 1.5f;
-    [SerializeField] float stopRange = 1.5f;
     [SerializeField] float spriteFacing = 1f;
 
     [Header("공격 선택")]
     [SerializeField] float meleeRange = 2f;
-    [SerializeField] float rangedRange = 5f;
     [SerializeField] float attack1Time = 0.6f;
     [SerializeField] float attack2Time = 0.6f;
     [SerializeField] float attackCooldown = 2f;
@@ -32,7 +29,7 @@ public class BossAI : MonoBehaviour, IAttacker
     [SerializeField] AudioClip meleeSound;
     [SerializeField] AudioClip magicSound;
 
-    float facing; 
+    float facing;
     Rigidbody2D rb;
     Animator anim;
     float attackTimer;
@@ -50,13 +47,13 @@ public class BossAI : MonoBehaviour, IAttacker
 
     void FixedUpdate()
     {
+        rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+
         if (cooldownTimer > 0f) cooldownTimer -= Time.fixedDeltaTime;
 
         if (attackTimer > 0f)
         {
             attackTimer -= Time.fixedDeltaTime;
-            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
-            anim.SetBool("isMoving", false);
             return;
         }
 
@@ -69,24 +66,26 @@ public class BossAI : MonoBehaviour, IAttacker
         s.x = Mathf.Abs(s.x) * dir * spriteFacing;
         transform.localScale = s;
 
-        if (cooldownTimer <= 0f)
-        {
-            if (dist <= meleeRange) { StartAttack("attack1", attack1Time); return; }
-            if (dist >= rangedRange) { StartAttack("attack2", attack2Time); return; }
-        }
+        if (cooldownTimer > 0f) return;
 
-        bool move = dist > stopRange;
-        rb.linearVelocity = new Vector2(move ? dir * moveSpeed : 0f, rb.linearVelocity.y);
-        anim.SetBool("isMoving", move);
+        if (dist <= meleeRange)
+        {
+            Debug.Log("[Boss] 거리 " + dist.ToString("F2") + " / 근접 범위 " + meleeRange);
+            StartAttack("attack1", attack1Time);
+        }
+        else
+        {
+            Debug.Log("[Boss] 거리 " + dist.ToString("F2") + " / 원거리");
+            StartAttack("attack2", attack2Time);
+        }
     }
 
     void StartAttack(string trigger, float time)
     {
+        Debug.Log("[Boss] 공격 시작: " + trigger);
         anim.SetTrigger(trigger);
         attackTimer = time;
         cooldownTimer = attackCooldown;
-        rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
-        anim.SetBool("isMoving", false);
     }
 
     public void OnAttackHit()
@@ -110,6 +109,7 @@ public class BossAI : MonoBehaviour, IAttacker
 
     public void OnShoot()
     {
+        Debug.Log("[Boss] OnShoot 호출됨");
         SoundManager.Play(magicSound);
         BossProjectile p = Instantiate(projectilePrefab, firePoint.position, Quaternion.identity);
 
@@ -126,8 +126,5 @@ public class BossAI : MonoBehaviour, IAttacker
 
         Gizmos.color = Color.yellow;
         Gizmos.DrawLine(transform.position + Vector3.left * meleeRange, transform.position + Vector3.right * meleeRange);
-        Gizmos.color = Color.cyan;
-        Gizmos.DrawLine(transform.position + Vector3.up * 0.2f + Vector3.left * rangedRange,
-                        transform.position + Vector3.up * 0.2f + Vector3.right * rangedRange);
     }
 }
