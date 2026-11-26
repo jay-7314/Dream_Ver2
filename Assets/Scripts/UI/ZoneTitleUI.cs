@@ -16,7 +16,7 @@ public class ZoneTitleUI : MonoBehaviour
     {
         label.text = title;
         label.gameObject.SetActive(true);
-        yield return CoroutineData.GetWaitForSeconds(showTime);
+        yield return new WaitForSecondsRealtime(showTime);
         label.gameObject.SetActive(false);
     }
 }
