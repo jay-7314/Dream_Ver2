@@ -45,6 +45,7 @@ MonoBehaviour:
   - {fileID: -1381387944, guid: 262b9d32f6cff96458014abcc93c4966, type: 3}
   - {fileID: -995567508, guid: dfd01c2334d6d4f4199ea14f0c8ac1e6, type: 3}
   - {fileID: 1178559246, guid: 3daa36664bd412346af865f13ce1dbd0, type: 3}
+  hpBarOffsetY: 1
   colliderOffset: {x: 0, y: 0.5163}
   colliderSize: {x: 0.328125, y: 1.135715}
   weaponKind: 2

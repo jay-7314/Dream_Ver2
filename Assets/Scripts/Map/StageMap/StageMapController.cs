@@ -9,6 +9,7 @@ public class StageMapController : MonoBehaviour
     [SerializeField] StageNode[] nodes;
     [SerializeField] TMP_Text titleText;
     [SerializeField] Button enterButton;
+    [SerializeField] GameObject infoPanel;
 
     [Header("플레이어 마커")]
     [SerializeField] MapPlayerMarker marker;
@@ -20,6 +21,7 @@ public class StageMapController : MonoBehaviour
     RectTransform markerRect;
     int currentIndex;
     bool moving;
+    bool infoReady;
 
     void Awake()
     {
@@ -29,6 +31,7 @@ public class StageMapController : MonoBehaviour
         }
         enterButton.onClick.AddListener(OnEnterPressed);
         enterButton.gameObject.SetActive(false);
+        if (infoPanel != null) infoPanel.SetActive(false);
         markerRect = marker.GetComponent<RectTransform>();
     }
 
@@ -42,7 +45,6 @@ public class StageMapController : MonoBehaviour
 
         selected = nodes[0];
         selected.SetSelected(true);
-        ShowResult(selected);
     }
 
     void OnDestroy()
@@ -53,6 +55,16 @@ public class StageMapController : MonoBehaviour
         }
     }
 
+    // 대사가 끝났을 때(또는 대사가 없을 때) 안내창을 켠다
+    public void ShowInfo()
+    {
+        if (infoReady) return;
+        infoReady = true;
+
+        if (infoPanel != null) infoPanel.SetActive(true);
+        ShowResult(selected);
+    }
+
     Vector2 NodePosition(int index)
     {
         RectTransform rt = (RectTransform)nodes[index].transform;
@@ -61,6 +73,7 @@ public class StageMapController : MonoBehaviour
 
     void OnNodeClicked(StageNode node)
     {
+        if (!infoReady) return;
         if (moving) return;
 
         if (selected != null) selected.SetSelected(false);

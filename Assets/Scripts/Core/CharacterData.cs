@@ -23,6 +23,7 @@ public class CharacterData : ScriptableObject
     public AnimatorOverrideController overrideController;
     public Sprite mapIdle;
     public Sprite[] mapRunFrames;
+    public float hpBarOffsetY = 0.65f;
 
     [Header("충돌영역")]
     public Vector2 colliderOffset = new Vector2(0f, 0.5163f);
