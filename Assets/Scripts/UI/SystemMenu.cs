@@ -10,12 +10,14 @@ public class SystemMenu : MonoBehaviour
     [SerializeField] TextMeshProUGUI skipLabel;
     [SerializeField] GameObject unSavedText;
     [SerializeField] BagUI bagUI;
+    [SerializeField] EquipUI equipUI;
     [SerializeField] GameObject confirmPanel;
     [SerializeField] TextMeshProUGUI confirmText;
     [SerializeField] TextMeshProUGUI confirmYesText;
 
     float prevTimeScale = 1f;
     Action pendingConfirm;
+    bool hiddenForEquip;
 
     private void Awake()
     {
@@ -26,10 +28,21 @@ public class SystemMenu : MonoBehaviour
         RefreshUnSaved();
     }
 
+    private void Update()
+    {
+        // 장비창 때문에 메뉴를 숨긴 상태에서 장비창이 닫히면 메뉴를 다시 보여준다
+        if (hiddenForEquip && (equipUI == null || !equipUI.IsOpen))
+        {
+            hiddenForEquip = false;
+            menuPanel.SetActive(true);
+        }
+    }
+
     public void Open()
     {
         if (menuPanel.activeSelf) return;
         if (bagUI != null && bagUI.IsOpen) return;
+        if (equipUI != null && equipUI.IsOpen) return;
 
         prevTimeScale = Time.timeScale;
         Time.timeScale = 0f;
@@ -40,8 +53,20 @@ public class SystemMenu : MonoBehaviour
 
     public void Close()
     {
+        hiddenForEquip = false;
+        if (equipUI != null && equipUI.IsOpen) equipUI.Close();
         menuPanel.SetActive(false);
         Time.timeScale = prevTimeScale;
+    }
+
+    // ---------- 장비 ----------
+    public void OnEquipPressed()
+    {
+        if (equipUI == null) return;
+
+        hiddenForEquip = true;
+        menuPanel.SetActive(false);
+        equipUI.Open();
     }
 
     public void OnSkipTogglePressed()
