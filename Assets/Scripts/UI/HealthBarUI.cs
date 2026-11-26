@@ -28,6 +28,8 @@ public class HealthBarUI : MonoBehaviour
 
     void Update()
     {
+        if (target == null) return;
+
         int cur = Mathf.Max(0, target.Current);
         float ratio = (float)cur / target.Max;
         fill.fillAmount = ratio;
