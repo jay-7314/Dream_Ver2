@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "821011973347",
+    "project_id": "dream-b0a70",
+    "storage_bucket": "dream-b0a70.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:821011973347:android:400b4f07e9b1460f5571d6",
+        "android_client_info": {
+          "package_name": "com.jay7314.dream"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "821011973347-k8qvulh1kmafobc3mo4p7skqkra2e8ge.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.jay7314.dream",
+            "certificate_hash": "451b71e47ef80aac9d26ac394299e2ed849d26e0"
+          }
+        },
+        {
+          "client_id": "821011973347-9ldm46cddea1qdo4rh12a79slq1c131i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAT-zOzVCE_8BZEvrBTSQrxaGcDUOT4se0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "821011973347-9ldm46cddea1qdo4rh12a79slq1c131i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

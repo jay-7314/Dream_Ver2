@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id,@string/default_android_client_id,@string/default_web_client_id">
+  <string name="gcm_defaultSenderId" translatable="false">821011973347</string>
+  <string name="google_storage_bucket" translatable="false">dream-b0a70.firebasestorage.app</string>
+  <string name="project_id" translatable="false">dream-b0a70</string>
+  <string name="google_api_key" translatable="false">AIzaSyAT-zOzVCE_8BZEvrBTSQrxaGcDUOT4se0</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAT-zOzVCE_8BZEvrBTSQrxaGcDUOT4se0</string>
+  <string name="google_app_id" translatable="false">1:821011973347:android:400b4f07e9b1460f5571d6</string>
+  <string name="default_android_client_id" translatable="false">821011973347-k8qvulh1kmafobc3mo4p7skqkra2e8ge.apps.googleusercontent.com</string>
+  <string name="default_web_client_id" translatable="false">821011973347-9ldm46cddea1qdo4rh12a79slq1c131i.apps.googleusercontent.com</string>
+</resources>

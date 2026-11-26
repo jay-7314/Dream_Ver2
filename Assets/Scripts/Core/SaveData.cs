@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using System.Collections.Generic;
 
 public enum StatType { Health, Attack, Defense }
 
@@ -19,6 +20,7 @@ public static class SaveData
     const string IntroKey = "IntroSeen";
     const string Npc1Key = "Npc1Talked";
     const string Npc2Key = "Npc2Talked";
+    const string Npc3Key = "Npc3Talked";
     const string StageSelectKey = "StageSelectSeen";
     const string LevelKey = "Level";
     const string ExpKey = "Exp";
@@ -29,6 +31,7 @@ public static class SaveData
     const string SpentScoreKey = "SpentScore";
     const string SkillOwnKey = "SkillOwn_";
     const string EquipKey = "EquipSkill_";
+    const string SavedAtKey = "CloudSavedAt";
 
     public const int SkillSlotCount = 3;
     public const int MaxLevel = 30;
@@ -46,7 +49,7 @@ public static class SaveData
         RewardDayKey,
         RewardCountKey + "1", RewardCountKey + "2", RewardCountKey + "3",
         RewardCountKey + "4", RewardCountKey + "5",
-        IntroKey, Npc1Key, Npc2Key, StageSelectKey,
+        IntroKey, Npc1Key, Npc2Key, Npc3Key,StageSelectKey,
         LevelKey, ExpKey, StatPointKey,
         StatHealthKey, StatAttackKey, StatDefenseKey,
         SpentScoreKey,
@@ -56,6 +59,7 @@ public static class SaveData
     };
 
     public static int CurrentSlot { get; private set; }
+    public static bool HasActiveSlot { get; private set; }
     public static bool IsTemporary => CurrentSlot == TempSlot;
 
     static readonly string[] SkillIds = { "rage", "fury", "guard", "bulwark", "swift", "gale", "heal" };
@@ -79,6 +83,7 @@ public static class SaveData
     public static void SelectSlot(int slot)
     {
         CurrentSlot = Mathf.Clamp(slot, 0, SlotCount - 1);
+        HasActiveSlot = true;
         Inventory.Reset();
     }
 
@@ -148,6 +153,48 @@ public static class SaveData
             PlayerPrefs.DeleteKey(Key(slot, name));
         }
         InventorySave.Delete(slot);
+        PlayerPrefs.DeleteKey(Key(slot, SavedAtKey));
+        PlayerPrefs.Save();
+    }
+
+    public static Dictionary<string, int> ExportSlot(int slot)
+    {
+        Dictionary<string, int> result = new Dictionary<string, int>();
+        foreach(string name in allKeys)
+        {
+            string key = Key(slot, name);
+            if (PlayerPrefs.HasKey(key))
+            {
+                result[name] = PlayerPrefs.GetInt(key);
+            }
+        }
+        return result;
+    }
+
+    public static void ImportSlot(int slot, Dictionary<string,int> values)
+    {
+        DeleteSlot(slot);
+
+        foreach(KeyValuePair<string, int> pair in values)
+        {
+            if (Array.IndexOf(allKeys, pair.Key) < 0) continue;
+            PlayerPrefs.SetInt(Key(slot, pair.Key), pair.Value);
+        }
+        PlayerPrefs.SetInt(Key(slot, ExistsKey), 1);
+        PlayerPrefs.Save();
+        Inventory.Reset();
+    }
+
+    // 서버와 마지막으로 맞춘 시각 (0이면 맞춘 적 없음)
+    public static long GetSavedAt(int slot)
+    {
+        string text = PlayerPrefs.GetString(Key(slot, SavedAtKey), "0");
+        return long.TryParse(text, out long value) ? value : 0;
+    }
+
+    public static void SetSavedAt(int slot, long ms)
+    {
+        PlayerPrefs.SetString(Key(slot, SavedAtKey), ms.ToString());
         PlayerPrefs.Save();
     }
 
@@ -260,14 +307,24 @@ public static class SaveData
         PlayerPrefs.Save();
     }
 
+    static string NpcKey(int npc)
+    {
+        switch (npc)
+        {
+            case 1: return Npc1Key;
+            case 2: return Npc2Key;
+            default: return Npc3Key;
+        }
+    }
+
     public static int GetNpcStage(int npc)
     {
-        return PlayerPrefs.GetInt(Key(npc == 1 ? Npc1Key : Npc2Key), 0);
+        return PlayerPrefs.GetInt(Key(NpcKey(npc)), 0);
     }
 
     public static void SetNpcStage(int npc, int stage)
     {
-        PlayerPrefs.SetInt(Key(npc == 1 ? Npc1Key : Npc2Key), stage);
+        PlayerPrefs.SetInt(Key(NpcKey(npc)), stage);
         PlayerPrefs.Save();
     }
 

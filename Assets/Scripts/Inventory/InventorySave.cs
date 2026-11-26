@@ -1,3 +1,4 @@
+using Unity.VisualScripting.Antlr3.Runtime.Tree;
 using UnityEngine;
 
 public static class InventorySave
@@ -23,6 +24,24 @@ public static class InventorySave
     public static void Save(int slot, Bag bag)
     {
         PlayerPrefs.SetString(Key(slot), JsonUtility.ToJson(bag));
+        PlayerPrefs.Save();
+    }
+
+    public static string GetJson(int slot)
+    {
+        return PlayerPrefs.GetString(Key(slot), "");
+    }
+
+    public static void SetJson(int slot, string json)
+    {
+        if (string.IsNullOrEmpty(json))
+        {
+            PlayerPrefs.DeleteKey(Key(slot));
+        }
+        else
+        {
+            PlayerPrefs.SetString (Key(slot), json);
+        }
         PlayerPrefs.Save();
     }
 
