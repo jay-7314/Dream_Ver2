@@ -2646,7 +2646,7 @@ MonoBehaviour:
     - {fileID: 2967514057748172828, guid: e2fa777ae452a39418a3016cacb17293, type: 3}
     platformOverride: {fileID: 0}
   - isBoss: 1
-    isFinal: 0
+    isFinal: 1
     enemies:
     - {fileID: 5816968885954972351, guid: 7044802db6fb63741aeecf0f5887576c, type: 3}
     - {fileID: 5266143644192087534, guid: ef68a5f20c7f06b45aa81db307dffe5f, type: 3}
@@ -4790,6 +4790,52 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 726510285}
   m_CullTransparentMesh: 1
+--- !u!1 &768486825
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 768486827}
+  - component: {fileID: 768486826}
+  m_Layer: 0
+  m_Name: StageIntro
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &768486826
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 768486825}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd8f48612c0aec84d86a3f3080fb7f52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StageIntro
+  dialogue: {fileID: 603593799}
+  dialogueId: stage2_intro
+--- !u!4 &768486827
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 768486825}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 16.48537, y: 33.50768, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &769657246
 GameObject:
   m_ObjectHideFlags: 0
@@ -13174,3 +13220,4 @@ SceneRoots:
   - {fileID: 240797840}
   - {fileID: 1322748682}
   - {fileID: 474963450}
+  - {fileID: 768486827}

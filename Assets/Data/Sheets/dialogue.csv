@@ -274,3 +274,20 @@ npc3_after1,Left,{player},Kyle,해골이 정말 만만치 않더군요. 그래�
 npc3_after1,Left,{player},Zero,무서웠지만 해냈어요. 이제 가르쳐 주실 수 있나요?
 npc3_after1,Right,{npc},all,점수로 기술을 살 수 있다. 점수가 모자라면 더 싸우고 오거라.
 npc3_repeat,Right,{npc},all,새로운 기술이 필요하냐?
+stage2_intro,None,Nobody,all,다음 구역이야. 이번에는 발판이 계속 왼쪽으로 흘러가. 가만히 서 있으면 밀려서 떨어질걸?
+stage2_intro,Left,{player},Aren,발판이 움직여? 장난해? 그냥 걸어가게 해 주면 안 돼?
+stage2_intro,Left,{player},Kyle,발판이 움직입니까? 게임 몇 년 차인데 이런 건 또 처음이구만. 그냥 걷게 해 주면 안 됩니까?
+stage2_intro,Left,{player},Zero,발판이 움직여요? 으으.. 떨어지면 어떡해요? 그냥 걸어가게 해 주시면 안 돼요?
+stage2_intro,None,Nobody,all,그러면 재미없잖아. 달리면서 몬스터도 잡아. 몬스터가 있는 발판을 밟으면 흐름이 조금 느려질 거야.
+stage2_intro,None,Nobody,all,"아, 발판 위의 가시는 밟으면 아프니까 뛰어서 피해. 그리고 맨 끝에는 아주 큰 녀석이 기다리고 있어."
+stage2_intro,Left,{player},Aren,"알았어, 알았다고. 떨어지지만 않으면 되는 거지? 점프는 자신 있다고!"
+stage2_intro,Left,{player},Kyle,알겠습니다. 점프 게임은 좀 해 봤으니 해 보지요. 떨어지지만 않으면 되는 겁니까?
+stage2_intro,Left,{player},Zero,알겠어요.. 무섭지만 해 볼게요. 떨어지지만 않으면 되는 거죠?
+stage2_clear,Left,{player},Aren,죽는 줄 알았네.. 어쨌든 이거 Stage2 클리어한 거 맞지?
+stage2_clear,Left,{player},Kyle,죽는 줄 알았습니다.. 어쨌든 이게 Stage2 클리어한 겁니까?
+stage2_clear,Left,{player},Zero,죽는 줄 알았어요.. 어쨌든 이게 Stage2 클리어한 거죠?
+stage2_clear,None,Nobody,all,"응, 클리어 맞아. 발판 위에서 뛰면서 싸우는 건 처음일 텐데 꽤 하는데?"
+stage2_clear,Left,{player},Aren,"칭찬이야, 놀리는 거야? 다리가 아직도 떨린다고.."
+stage2_clear,Left,{player},Kyle,칭찬으로 듣겠습니다. 다리가 아직도 떨리긴 합니다만.
+stage2_clear,Left,{player},Zero,"고, 고마워요.. 아직 다리가 덜덜 떨리지만요."
+stage2_clear,None,Nobody,all,다음 구역은 더 어려워질 테니까 푹 쉬고 와. 얼마나 잘했는지는 이제 나올 거야.

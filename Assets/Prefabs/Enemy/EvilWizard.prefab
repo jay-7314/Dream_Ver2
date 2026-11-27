@@ -182,7 +182,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &7030763562274782476
 Transform:
   m_ObjectHideFlags: 0
@@ -424,7 +424,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BossAI
   player: {fileID: 0}
   spriteFacing: 1
-  meleeRange: 30
+  meleeRange: 2.5
   attack1Time: 0.6
   attack2Time: 0.6
   attackCooldown: 2
@@ -453,7 +453,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 656f4bc5e2a73754fb71ec77895f828e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossBarLink
-  bar: {fileID: 0}
 --- !u!1 &8474527746368451786
 GameObject:
   m_ObjectHideFlags: 0
