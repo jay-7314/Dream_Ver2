@@ -54,6 +54,7 @@ public class BatAI : MonoBehaviour, IAttacker, IKnockbackable
         anim = GetComponentInChildren<Animator>();
         attackIntervalMin /= StageDifficulty.AttackSpeedMultiplier;
         attackIntervalMax /= StageDifficulty.AttackSpeedMultiplier;
+        attackDamage = StageDifficulty.ScaleDamage(attackDamage);
     }
 
     void Start()

@@ -16,6 +16,7 @@ public class BossProjectile : MonoBehaviour
     void Awake()
     {
         col = GetComponent<Collider2D>();
+        damage = StageDifficulty.ScaleDamage(damage);
     }
 
     public void Launch(Vector2 direction)

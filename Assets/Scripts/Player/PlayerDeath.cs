@@ -45,7 +45,12 @@ public class PlayerDeath : MonoBehaviour
         anim.SetBool("isDead", true);
         yield return CoroutineData.GetWaitForSeconds(respawnDelay);
 
-        Vector3 pos = GameSession.hasRespawn ? GameSession.respawnPosition : respawnPoint.position;
+        Vector3 pos;
+        if (!FlowPlatform.TryGetRespawn(out pos))
+        {
+            pos = GameSession.hasRespawn ? GameSession.respawnPosition : respawnPoint.position;
+            if (StartPlatform.Instance != null) StartPlatform.Instance.SetVisible(true);
+        }
         pc.Respawn(pos);
         health.ResetHealth();
         health.GiveInvincible(respawnInvincible);

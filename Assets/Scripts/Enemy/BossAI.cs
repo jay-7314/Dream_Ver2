@@ -43,6 +43,7 @@ public class BossAI : MonoBehaviour, IAttacker
         anim = GetComponentInChildren<Animator>();
         playerCol = player.GetComponent<Collider2D>();
         attackCooldown /= StageDifficulty.AttackSpeedMultiplier;
+        attackDamage = StageDifficulty.ScaleDamage(attackDamage);
     }
 
     void FixedUpdate()

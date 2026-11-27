@@ -423,11 +423,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossAI
   player: {fileID: 0}
-  moveSpeed: 1.5
-  stopRange: 1.5
   spriteFacing: 1
   meleeRange: 30
-  rangedRange: 5
   attack1Time: 0.6
   attack2Time: 0.6
   attackCooldown: 2

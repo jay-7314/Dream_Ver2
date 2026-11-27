@@ -44,6 +44,11 @@ public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
     public float Facing => facing;
     public bool IsAttacking => attackTimer > 0f;
 
+    public void Carry(float dx)
+    {
+        startX += dx;
+    }
+
     private void Awake()
     {
         if (player == null) player = GameObject.FindWithTag("Player").transform;
@@ -53,6 +58,7 @@ public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
         anim = GetComponentInChildren<Animator>();
         patrolTimer = Random.Range(walkTimeMin, walkTimeMax);
         attackCooldown /= StageDifficulty.AttackSpeedMultiplier;
+        attackDamage = StageDifficulty.ScaleDamage(attackDamage);
     }
 
     private void FixedUpdate()

@@ -12,7 +12,13 @@ public class FallZone : MonoBehaviour
         Health hp = other.GetComponent<Health>();
         if (hp != null) hp.FallPenalty(penaltyRatio);
 
-        Vector3 pos = GameSession.hasRespawn ? GameSession.respawnPosition : respawnPoint.position;
+        Vector3 pos;
+        if (!FlowPlatform.TryGetRespawn(out pos))
+        {
+            pos = GameSession.hasRespawn ? GameSession.respawnPosition : respawnPoint.position;
+            if (StartPlatform.Instance != null) StartPlatform.Instance.SetVisible(true);
+        }
+
         other.GetComponent<PlayerController>().Respawn(pos);
     }
 
