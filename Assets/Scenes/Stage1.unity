@@ -16357,6 +16357,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: EvilWizard
       objectReference: {fileID: 0}
+    - target: {fileID: 6158780128298851938, guid: 0ae1d62de12fa7640b34de0c6fff3058, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7030763562274782476, guid: 0ae1d62de12fa7640b34de0c6fff3058, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.66

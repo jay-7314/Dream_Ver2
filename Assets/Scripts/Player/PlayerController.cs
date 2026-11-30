@@ -185,6 +185,11 @@ public class PlayerController : MonoBehaviour
         rb.linearVelocity = Vector2.zero;
     }
 
+    public void SetFacing(float dir)
+    {
+        facing = dir;
+    }
+
     public void ApplyStats(CharacterData data)
     {
         moveSpeed = data.moveSpeed;

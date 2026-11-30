@@ -25,13 +25,15 @@ public class StageClear : MonoBehaviour
 
     [SerializeField] string clearDialogueId = "stage1_clear";
 
+    public bool IsClearing { get; private set; }
     bool done;
     int lastGold;
     bool doubled;
 
     public void OnBossDied()
     {
-        if (done) return;
+        if (done || IsClearing) return;
+        IsClearing = true;
         StartCoroutine(ClearRoutine());
     }
 

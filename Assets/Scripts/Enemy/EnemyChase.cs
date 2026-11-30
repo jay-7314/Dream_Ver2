@@ -22,6 +22,7 @@ public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
     [SerializeField] float knockbackTime = 0.2f;
     [SerializeField] LayerMask groundLayer;
     [SerializeField] Transform player;
+    [SerializeField] Transform castle;
     [SerializeField] Transform attackPoint;
     [SerializeField] Vector2 attackSize = new Vector2(1.2f, 1f);
     [SerializeField] LayerMask playerLayer;
@@ -39,6 +40,7 @@ public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
     float patrolTimer;
     bool patrolPausing;
     float facing = 1f;
+    Collider2D castleCol;
     #endregion
 
     public float Facing => facing;
@@ -49,6 +51,12 @@ public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
         startX += dx;
     }
 
+    public void SetCastle(Transform c)
+    {
+        castle = c;
+        castleCol = c != null ? c.GetComponent<Collider2D>() : null;
+    }
+
     private void Awake()
     {
         if (player == null) player = GameObject.FindWithTag("Player").transform;
@@ -56,6 +64,7 @@ public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
         col = GetComponent<Collider2D>();
         startX = col.bounds.center.x;
         anim = GetComponentInChildren<Animator>();
+        if (castle != null) castleCol = castle.GetComponent<Collider2D>();
         patrolTimer = Random.Range(walkTimeMin, walkTimeMax);
         attackCooldown /= StageDifficulty.AttackSpeedMultiplier;
         attackDamage = StageDifficulty.ScaleDamage(attackDamage);
@@ -64,7 +73,7 @@ public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
     private void FixedUpdate()
     {
         cooldownTimer -= Time.fixedDeltaTime;
-        if(knockbackTimer > 0f)
+        if (knockbackTimer > 0f)
         {
             knockbackTimer -= Time.fixedDeltaTime;
             anim.SetBool("isMoving", false);
@@ -94,6 +103,24 @@ public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
             face = Mathf.Sign(dx);
             if (dist > stopRange) dir = face;
             if (dist <= stopRange && cooldownTimer <= 0f)
+            {
+                attackTimer = attackTime;
+                cooldownTimer = attackCooldown;
+                anim.SetTrigger("attack");
+            }
+            if (dir != 0f && !HasGroundAgead(dir)) dir = 0f;
+        }
+        else if (castleCol != null)
+        {
+            // 성으로 행진
+            patrolPausing = false;
+
+            float cdx = castleCol.bounds.center.x - col.bounds.center.x;
+            float cdist = Mathf.Max(0f, Mathf.Abs(cdx) - castleCol.bounds.extents.x);
+
+            face = Mathf.Sign(cdx);
+            if (cdist > stopRange) dir = face;
+            else if (cooldownTimer <= 0f)
             {
                 attackTimer = attackTime;
                 cooldownTimer = attackCooldown;
@@ -146,18 +173,29 @@ public class EnemyChase : MonoBehaviour, IAttacker, IKnockbackable
     {
         SoundManager.Play(attackSound);
         Collider2D[] hits = Physics2D.OverlapBoxAll(attackPoint.position, attackSize, 0f, playerLayer);
-        foreach(Collider2D h in hits)
+        foreach (Collider2D h in hits)
         {
             if (!h.CompareTag("Player")) continue;
 
             Health hp = h.GetComponent<Health>();
-            if(hp == null || !hp.TakeDamage(attackDamage)) continue;
+            if (hp == null || !hp.TakeDamage(attackDamage)) continue;
 
             PlayerController pc = h.GetComponent<PlayerController>();
             if (pc != null)
             {
                 float dirX = Mathf.Sign(h.transform.position.x - transform.position.x);
                 pc.KnockBack(new Vector2(dirX * knockbackPower, knockbackUp), knockbackTime);
+            }
+        }
+
+        if (castleCol != null)
+        {
+            foreach (Collider2D h in Physics2D.OverlapBoxAll(attackPoint.position, attackSize, 0f))
+            {
+                if (h != castleCol) continue;
+                Health castleHp = castle.GetComponent<Health>();
+                if (castleHp != null) castleHp.TakeDamage(attackDamage);
+                break;
             }
         }
     }

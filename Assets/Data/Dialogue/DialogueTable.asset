@@ -1778,3 +1778,212 @@ MonoBehaviour:
     text: "\uB2E4\uC74C \uAD6C\uC5ED\uC740 \uB354 \uC5B4\uB824\uC6CC\uC9C8 \uD14C\uB2C8\uAE4C
       \uD479 \uC26C\uACE0 \uC640. \uC5BC\uB9C8\uB098 \uC798\uD588\uB294\uC9C0\uB294
       \uC774\uC81C \uB098\uC62C \uAC70\uC57C."
+  - dialogueId: stage3_intro
+    order: 247
+    side: 0
+    speaker: '{player}'
+    character: Aren
+    text: "\uC774\uBC88\uC5D0\uB294 \uBB34\uC2A8 \uC2A4\uD14C\uC774\uC9C0\uC57C?
+      \uC65C \uC774\uB7F0 \uAD6C\uC870\uB85C \uB418\uC5B4\uC788\uC9C0? \uC774 \uC131\uC740
+      \uBB50\uACE0?"
+  - dialogueId: stage3_intro
+    order: 248
+    side: 0
+    speaker: '{player}'
+    character: Kyle
+    text: "\uC774\uBC88\uC5D0\uB294 \uBB34\uC2A8 \uC2A4\uD14C\uC774\uC9C0\uC785\uB2C8\uAE4C?
+      \uC65C \uC774\uB7F0 \uAD6C\uC870\uB85C \uB418\uC5B4 \uC788\uB294 \uAC81\uB2C8\uAE4C?
+      \uC774 \uC131\uC740 \uB610 \uBB50\uACE0\uC694?"
+  - dialogueId: stage3_intro
+    order: 249
+    side: 0
+    speaker: '{player}'
+    character: Zero
+    text: "\uC774\uBC88\uC5D0\uB294 \uBB34\uC2A8 \uC2A4\uD14C\uC774\uC9C0\uC608\uC694?
+      \uC65C \uC774\uB7F0 \uAD6C\uC870\uB85C \uB418\uC5B4 \uC788\uC5B4\uC694? \uC774
+      \uC131\uC740 \uBB50\uC608\uC694?"
+  - dialogueId: stage3_intro
+    order: 250
+    side: 2
+    speaker: Nobody
+    character: all
+    text: "\uC774\uC804 \uC2A4\uD14C\uC774\uC9C0\uC5D0\uC11C \uC774\uB3D9 \uC798
+      \uD588\uC9C0? \uC9C0\uAE08\uAE4C\uC9C0 \uC6B0\uB9AC\uB294 \uC774 \uC131\uC5D0
+      \uB3C4\uB2EC\uD558\uAE30 \uC704\uD574\uC11C \uB3C4\uCC29\uD55C\uAC70\uC57C"
+  - dialogueId: stage3_intro
+    order: 251
+    side: 0
+    speaker: '{player}'
+    character: Aren
+    text: "\uC774 \uC131\uC774 \uBB54\uB370?"
+  - dialogueId: stage3_intro
+    order: 252
+    side: 0
+    speaker: '{player}'
+    character: Kyle
+    text: "\uB300\uCCB4 \uC774 \uC131\uC774 \uBB61\uB2C8\uAE4C?"
+  - dialogueId: stage3_intro
+    order: 253
+    side: 0
+    speaker: '{player}'
+    character: Zero
+    text: "\uC774 \uC131\uC774 \uBB54\uB370\uC694..?"
+  - dialogueId: stage3_intro
+    order: 254
+    side: 2
+    speaker: Nobody
+    character: all
+    text: "\uC774 \uC131\uC740 \uB9C8\uC744\uC5D0 \uBAAC\uC2A4\uD130\uB4E4\uC774
+      \uB4E4\uC5B4\uC624\uC9C0 \uBABB\uD558\uAC8C \uD558\uB294 \uCD5C\uD6C4\uC758
+      \uBCF4\uB8E8\uC600\uC5B4. \uADF8\uB7F0\uB370 \uBAAC\uC2A4\uD130\uB4E4\uC774
+      \uBC14\uBCF4\uAC00 \uC544\uB2CC\uAC8C \uC774 \uC131\uC744 \uC9C1\uC811 \uACF5\uACA9
+      \uD55C\uB2E4\uACE0 \uD558\uB354\uB77C\uACE0?"
+  - dialogueId: stage3_intro
+    order: 255
+    side: 0
+    speaker: '{player}'
+    character: Aren
+    text: "\uC5E5? \uADF8\uB7EC\uBA74 \uC9C0\uAE08\uAE4C\uC9C0 \uB098\uC628 \uBAAC\uC2A4\uD130\uB4E4\uC740
+      \uBB54\uB370?"
+  - dialogueId: stage3_intro
+    order: 256
+    side: 0
+    speaker: '{player}'
+    character: Kyle
+    text: "\uC5E5? \uADF8\uB7EC\uBA74 \uC9C0\uAE08\uAE4C\uC9C0 \uB098\uC628 \uBAAC\uC2A4\uD130\uB4E4\uC740
+      \uBB61\uB2C8\uAE4C?"
+  - dialogueId: stage3_intro
+    order: 257
+    side: 0
+    speaker: '{player}'
+    character: Zero
+    text: "\uB124? \uADF8\uB7EC\uBA74 \uC9C0\uAE08\uAE4C\uC9C0 \uB098\uC628 \uBAAC\uC2A4\uD130\uB4E4\uC740
+      \uBB50\uC608\uC694?"
+  - dialogueId: stage3_intro
+    order: 258
+    side: 2
+    speaker: Nobody
+    character: all
+    text: "\uC9C0\uAE08\uAE4C\uC9C0 \uB108\uAC00 \uB9CC\uB09C \uBAAC\uC2A4\uD130\uB4E4\uC740
+      \uC774 \uBCBD\uC774 \uD5C8\uBB3C\uC5B4\uC838\uC11C \uC57D\uAC04\uC529 \uB098\uC654\uB358
+      \uBAAC\uC2A4\uD130\uB4E4\uC774\uC57C. \uC9C0\uAE08\uBD80\uD130\uB294 \uC7A5\uB09C\uC544\uB2D0\uAEBC\uC57C."
+  - dialogueId: stage3_intro
+    order: 259
+    side: 0
+    speaker: '{player}'
+    character: Aren
+    text: "\uC9C0\uAE08\uB3C4 \uD798\uB4E4\uC5C8\uB294\uB370.. \u3160\u3160 \uC800\uAE30
+      \uBB34\uC11C\uC6B4\uAC83\uB3C4 \uB9CE\uC774 \uBCF4\uC774\uB294\uB370?"
+  - dialogueId: stage3_intro
+    order: 260
+    side: 0
+    speaker: '{player}'
+    character: Kyle
+    text: "\uC9C0\uAE08\uB3C4 \uD798\uB4E4\uC5C8\uB294\uB370.. \uD5C8\uD5C8. \uC800\uAE30
+      \uBB34\uC11C\uC6CC \uBCF4\uC774\uB294 \uAC83\uB4E4\uC774 \uD55C\uB458\uC774
+      \uC544\uB2D9\uB2C8\uB2E4\uB9CC?"
+  - dialogueId: stage3_intro
+    order: 261
+    side: 0
+    speaker: '{player}'
+    character: Zero
+    text: "\uC9C0\uAE08\uB3C4 \uD798\uB4E4\uC5C8\uB294\uB370.. \uC73C\uC73C.. \uC800\uAE30
+      \uBB34\uC11C\uC6B4 \uAC83\uB3C4 \uB9CE\uC774 \uBCF4\uC5EC\uC694.."
+  - dialogueId: stage3_intro
+    order: 262
+    side: 2
+    speaker: Nobody
+    character: all
+    text: "\uC9C0\uAE08\uAE4C\uC9C0 \uC798 \uD574\uC654\uC73C\uBA74\uC11C \uB610
+      \uC57D\uD55C\uC18C\uB9AC \uD558\uACE0 \uC788\uB124? \uC774\uBC88\uC5D0\uB294
+      \uB108\uAC00 \uC9C1\uC811 \uC800 \uC55E\uC5D0 \uBCF4\uC774\uB294 \uC131\uBCBD\uC744
+      \uBD80\uC154\n\uD639\uC2DC\uB098 \uD558\uACE0 \uB9D0\uD558\uB294\uB370, \uC6B0\uB9AC
+      \uC131\uBCBD\uC774 \uD30C\uB780\uC0C9\uC774\uACE0, \uC801\uC758 \uC131\uBCBD\uC740
+      \uBE68\uAC04\uC0C9\uC774\uB2E4?"
+  - dialogueId: stage3_intro
+    order: 263
+    side: 0
+    speaker: '{player}'
+    character: Aren
+    text: "\uD2B9\uC0C9 \uC5C6\uB294\uAC70 \uC2E4\uD654\uC57C?"
+  - dialogueId: stage3_intro
+    order: 264
+    side: 0
+    speaker: '{player}'
+    character: Kyle
+    text: "\uD2B9\uC0C9\uC774 \uC5C6\uB294 \uAC74 \uC2E4\uD654\uC785\uB2C8\uAE4C?"
+  - dialogueId: stage3_intro
+    order: 265
+    side: 0
+    speaker: '{player}'
+    character: Zero
+    text: "\uADF8\uB0E5 \uC0C9\uAE54\uB9CC \uB2E4\uB978 \uAC70\uC608\uC694..?"
+  - dialogueId: stage3_intro
+    order: 266
+    side: 2
+    speaker: Nobody
+    character: all
+    text: "\uC77C\uB2E8 \uACC4\uC18D \uACF5\uACA9\uD574. \uC801\uC774 \uC5C4\uCCAD\uB098\uAC8C
+      \uC3DF\uC544\uC9C8\uD14C\uB2C8\uAE4C \uB2E8\uB2E8\uD788 \uC900\uBE44\uD574\uC11C
+      \uAC00\uC790!"
+  - dialogueId: stage3_clear
+    order: 267
+    side: 2
+    speaker: Nobody
+    character: all
+    text: "\uC774\uC820 \uC774 \uC131\uC548\uC744 \uACC4\uC18D \uACF5\uACA9\uD558\uC790.
+      \uB108\uB77C\uBA74 \uD560\uC218 \uC788\uC744\uAEBC\uC57C"
+  - dialogueId: stage3_clear
+    order: 268
+    side: 0
+    speaker: '{player}'
+    character: Aren
+    text: "\uC77C\uB2E8 \uB9C8\uC744\uC880 \uB2E4\uB140\uC624\uACE0.. \uC5EC\uAE30
+      \uB108\uBB34 \uD798\uB4DC\uB124.."
+  - dialogueId: stage3_clear
+    order: 269
+    side: 0
+    speaker: '{player}'
+    character: Kyle
+    text: "\uC77C\uB2E8 \uB9C8\uC744\uC5D0 \uC880 \uB2E4\uB140\uC624\uACA0\uC2B5\uB2C8\uB2E4..
+      \uC5EC\uAE30 \uB108\uBB34 \uD798\uB4E4\uAD6C\uB9CC\uC694."
+  - dialogueId: stage3_clear
+    order: 270
+    side: 0
+    speaker: '{player}'
+    character: Zero
+    text: "\uC77C\uB2E8 \uB9C8\uC744\uC5D0 \uB2E4\uB140\uC62C\uAC8C\uC694.. \uC5EC\uAE30
+      \uB108\uBB34 \uD798\uB4E4\uC5B4\uC694.."
+  - dialogueId: stage3_clear
+    order: 271
+    side: 2
+    speaker: Nobody
+    character: all
+    text: "\uC798 \uD574\uC654\uC5B4! \uC870\uAE08 \uC26C\uBA74\uC11C \uC815\uBE44\uB97C
+      \uD574. \uB0B4\uAC00 \uB9CE\uC774 \uBABB\uB3C4\uC640\uC918\uC11C \uBBF8\uC548\uD558\uACE0"
+  - dialogueId: stage3_clear
+    order: 272
+    side: 0
+    speaker: '{player}'
+    character: Aren
+    text: "\uB108\uAC00 \uC5B8\uC81C\uB294 \uB3C4\uC640\uC900\uAC83\uCC98\uB7FC \uC774\uC57C\uAE30
+      \uD55C\uB2E4?"
+  - dialogueId: stage3_clear
+    order: 273
+    side: 0
+    speaker: '{player}'
+    character: Kyle
+    text: "\uC5B8\uC81C\uB294 \uB3C4\uC640\uC8FC\uC2E0 \uAC83\uCC98\uB7FC \uB9D0\uC500\uD558\uC2DC\uB294\uAD70\uC694?"
+  - dialogueId: stage3_clear
+    order: 274
+    side: 0
+    speaker: '{player}'
+    character: Zero
+    text: "\uC5B8\uC81C \uB3C4\uC640\uC8FC\uC2E0 \uC801\uC774 \uC788\uC5C8\uB098\uC694..?"
+  - dialogueId: stage3_clear
+    order: 275
+    side: 2
+    speaker: Nobody
+    character: all
+    text: "\uC598\uB294 \uCE6D\uCC2C\uC744 \uD574\uC918\uB3C4 \uBB50\uB77C\uACE0
+      \uD558\uB124"

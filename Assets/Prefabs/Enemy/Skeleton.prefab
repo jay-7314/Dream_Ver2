@@ -236,6 +236,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   player: {fileID: 0}
+  castle: {fileID: 0}
   attackPoint: {fileID: 3476616296959041665}
   attackSize: {x: 1.2, y: 1}
   playerLayer:
@@ -265,6 +266,7 @@ MonoBehaviour:
     m_Bits: 0
   maxFallTime: 5
   disappearDelay: 1.5
+  expReward: 5
 --- !u!114 &1116828973026897090
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -373,7 +375,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: ae44d6ca9dc728943a492226b377d3f4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

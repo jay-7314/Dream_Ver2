@@ -291,3 +291,33 @@ stage2_clear,Left,{player},Aren,"칭찬이야, 놀리는 거야? 다리가 아�
 stage2_clear,Left,{player},Kyle,칭찬으로 듣겠습니다. 다리가 아직도 떨리긴 합니다만.
 stage2_clear,Left,{player},Zero,"고, 고마워요.. 아직 다리가 덜덜 떨리지만요."
 stage2_clear,None,Nobody,all,다음 구역은 더 어려워질 테니까 푹 쉬고 와. 얼마나 잘했는지는 이제 나올 거야.
+stage3_intro,Left,{player},Aren,이번에는 무슨 스테이지야? 왜 이런 구조로 되어있지? 이 성은 뭐고?
+stage3_intro,Left,{player},Kyle,이번에는 무슨 스테이지입니까? 왜 이런 구조로 되어 있는 겁니까? 이 성은 또 뭐고요?
+stage3_intro,Left,{player},Zero,이번에는 무슨 스테이지예요? 왜 이런 구조로 되어 있어요? 이 성은 뭐예요?
+stage3_intro,None,Nobody,all,이전 스테이지에서 이동 잘 했지? 지금까지 우리는 이 성에 도달하기 위해서 도착한거야
+stage3_intro,Left,{player},Aren,이 성이 뭔데?
+stage3_intro,Left,{player},Kyle,대체 이 성이 뭡니까?
+stage3_intro,Left,{player},Zero,이 성이 뭔데요..?
+stage3_intro,None,Nobody,all,이 성은 마을에 몬스터들이 들어오지 못하게 하는 최후의 보루였어. 그런데 몬스터들이 바보가 아닌게 이 성을 직접 공격 한다고 하더라고?
+stage3_intro,Left,{player},Aren,엥? 그러면 지금까지 나온 몬스터들은 뭔데?
+stage3_intro,Left,{player},Kyle,엥? 그러면 지금까지 나온 몬스터들은 뭡니까?
+stage3_intro,Left,{player},Zero,네? 그러면 지금까지 나온 몬스터들은 뭐예요?
+stage3_intro,None,Nobody,all,지금까지 너가 만난 몬스터들은 이 벽이 허물어져서 약간씩 나왔던 몬스터들이야. 지금부터는 장난아닐꺼야.
+stage3_intro,Left,{player},Aren,지금도 힘들었는데.. ㅠㅠ 저기 무서운것도 많이 보이는데?
+stage3_intro,Left,{player},Kyle,지금도 힘들었는데.. 허허. 저기 무서워 보이는 것들이 한둘이 아닙니다만?
+stage3_intro,Left,{player},Zero,지금도 힘들었는데.. 으으.. 저기 무서운 것도 많이 보여요..
+stage3_intro,None,Nobody,all,"지금까지 잘 해왔으면서 또 약한소리 하고 있네? 이번에는 너가 직접 저 앞에 보이는 성벽을 부셔
+혹시나 하고 말하는데, 우리 성벽이 파란색이고, 적의 성벽은 빨간색이다?"
+stage3_intro,Left,{player},Aren,특색 없는거 실화야?
+stage3_intro,Left,{player},Kyle,특색이 없는 건 실화입니까?
+stage3_intro,Left,{player},Zero,그냥 색깔만 다른 거예요..?
+stage3_intro,None,Nobody,all,일단 계속 공격해. 적이 엄청나게 쏟아질테니까 단단히 준비해서 가자!
+stage3_clear,None,Nobody,all,이젠 이 성안을 계속 공격하자. 너라면 할수 있을꺼야
+stage3_clear,Left,{player},Aren,일단 마을좀 다녀오고.. 여기 너무 힘드네..
+stage3_clear,Left,{player},Kyle,일단 마을에 좀 다녀오겠습니다.. 여기 너무 힘들구만요.
+stage3_clear,Left,{player},Zero,일단 마을에 다녀올게요.. 여기 너무 힘들어요..
+stage3_clear,None,Nobody,all,잘 해왔어! 조금 쉬면서 정비를 해. 내가 많이 못도와줘서 미안하고
+stage3_clear,Left,{player},Aren,너가 언제는 도와준것처럼 이야기 한다?
+stage3_clear,Left,{player},Kyle,언제는 도와주신 것처럼 말씀하시는군요?
+stage3_clear,Left,{player},Zero,언제 도와주신 적이 있었나요..?
+stage3_clear,None,Nobody,all,얘는 칭찬을 해줘도 뭐라고 하네
