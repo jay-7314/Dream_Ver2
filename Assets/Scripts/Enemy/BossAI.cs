@@ -70,20 +70,13 @@ public class BossAI : MonoBehaviour, IAttacker
         if (cooldownTimer > 0f) return;
 
         if (dist <= meleeRange)
-        {
-            Debug.Log("[Boss] 거리 " + dist.ToString("F2") + " / 근접 범위 " + meleeRange);
             StartAttack("attack1", attack1Time);
-        }
         else
-        {
-            Debug.Log("[Boss] 거리 " + dist.ToString("F2") + " / 원거리");
             StartAttack("attack2", attack2Time);
-        }
     }
 
     void StartAttack(string trigger, float time)
     {
-        Debug.Log("[Boss] 공격 시작: " + trigger);
         anim.SetTrigger(trigger);
         attackTimer = time;
         cooldownTimer = attackCooldown;
@@ -110,7 +103,6 @@ public class BossAI : MonoBehaviour, IAttacker
 
     public void OnShoot()
     {
-        Debug.Log("[Boss] OnShoot 호출됨");
         SoundManager.Play(magicSound);
         BossProjectile p = Instantiate(projectilePrefab, firePoint.position, Quaternion.identity);
 

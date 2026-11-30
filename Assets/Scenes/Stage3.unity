@@ -7548,7 +7548,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8129909a76d520408de0e62cb6f557a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StageClear
-  delay: 2
+  delay: 1
   clearDialogue: {fileID: 1033369538}
   clearSound: {fileID: 8300000, guid: 34dc6f4bdf61ab949b82033159e2f0fc, type: 3}
   doubleButton: {fileID: 1038948921}
@@ -7824,7 +7824,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StageIntro
   dialogue: {fileID: 603593799}
-  dialogueId: stage2_intro
+  dialogueId: stage3_intro
   delay: 2
 --- !u!4 &768486827
 Transform:

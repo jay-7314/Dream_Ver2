@@ -12,12 +12,10 @@ public class StartPlatform : MonoBehaviour
         Instance = this;
         sr = GetComponent<SpriteRenderer>();
         col = GetComponent<Collider2D>();
-        Debug.Log("[StartPlatform] 등록됨: " + name);
     }
 
     public void SetVisible(bool on)
     {
-        Debug.Log("[StartPlatform] SetVisible " + on + " / " + name);
         sr.enabled = on;
         col.enabled = on;
     }
