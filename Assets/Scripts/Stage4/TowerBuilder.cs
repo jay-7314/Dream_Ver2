@@ -4,7 +4,9 @@ using UnityEngine.Tilemaps;
 public class TowerBuilder : MonoBehaviour
 {
     [SerializeField] Tilemap tilemap;
-    [SerializeField] TileBase tile;
+    [SerializeField] TileBase[] slabTiles;
+    [SerializeField] TileBase[] wallTiles;
+    [SerializeField] TileBase ceilingTile;
     [SerializeField] Vector2Int origin = Vector2Int.zero;
     [SerializeField] int floors = 5;
     [SerializeField] int innerWidth = 28;
@@ -17,9 +19,9 @@ public class TowerBuilder : MonoBehaviour
     [ContextMenu("Build Tower")]
     void Build()
     {
-        if (tilemap == null || tile == null)
+        if (tilemap == null || slabTiles == null || slabTiles.Length == 0)
         {
-            Debug.LogWarning("Tilemap과 Tile을 먼저 연결하세요");
+            Debug.LogWarning("Tilemap과 Slab Tiles를 먼저 연결하세요");
             return;
         }
 
@@ -29,26 +31,28 @@ public class TowerBuilder : MonoBehaviour
         int totalW = innerWidth + wall * 2;
         int totalH = floors * pitch + thickness;
 
-        // 1) 전체를 꽉 채운다
         for (int x = 0; x < totalW; x++)
-            for (int y = 0; y < totalH; y++)
-                tilemap.SetTile(new Vector3Int(origin.x + x, origin.y + y, 0), tile);
-
-        // 2) 층마다 방을 파낸다
-        for (int f = 0; f < floors; f++)
         {
-            int roomY = thickness + f * pitch;
-
-            for (int x = wall; x < wall + innerWidth; x++)
-                for (int y = roomY; y < roomY + innerHeight; y++)
-                    Carve(x, y);
-
-            // 3) 마지막 층을 뺀 나머지는 천장 오른쪽에 구멍을 뚫는다
-            if (f < floors - 1)
+            for (int y = 0; y < totalH; y++)
             {
-                for (int x = wall + innerWidth - shaftWidth; x < wall + innerWidth; x++)
-                    for (int y = roomY + innerHeight; y < roomY + pitch; y++)
-                        Carve(x, y);
+                int band = y / pitch;
+                int rem = y % pitch;
+                bool sideWall = x < wall || x >= wall + innerWidth;
+                bool inSlab = rem < thickness;
+
+                // 방 안쪽은 비워 둔다
+                if (!inSlab && !sideWall) continue;
+
+                // 층 사이 천장 오른쪽 구멍
+                if (inSlab && !sideWall && band > 0 && band < floors
+                    && x >= wall + innerWidth - shaftWidth) continue;
+
+                TileBase t;
+                if (band >= floors) t = ceilingTile != null ? ceilingTile : Pick(slabTiles, floors - 1);
+                else if (sideWall) t = Pick(wallTiles, band);
+                else t = Pick(slabTiles, band);
+
+                tilemap.SetTile(new Vector3Int(origin.x + x, origin.y + y, 0), t);
             }
         }
 
@@ -61,8 +65,9 @@ public class TowerBuilder : MonoBehaviour
         if (tilemap != null) tilemap.ClearAllTiles();
     }
 
-    void Carve(int x, int y)
+    TileBase Pick(TileBase[] list, int index)
     {
-        tilemap.SetTile(new Vector3Int(origin.x + x, origin.y + y, 0), null);
+        if (list == null || list.Length == 0) return Pick(slabTiles, index);
+        return list[Mathf.Min(index, list.Length - 1)];
     }
 }

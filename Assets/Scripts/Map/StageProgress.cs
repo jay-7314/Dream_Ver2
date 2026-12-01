@@ -1,5 +1,4 @@
 using UnityEngine;
-//using UnityEngine.InputSystem;
 
 [System.Serializable]
 public class StepTarget
@@ -18,15 +17,17 @@ public class StageProgress : MonoBehaviour
         step++;
         Debug.Log($"진행 단계 : {step}");
 
-        foreach(StepTarget  t in targets)
+        foreach (StepTarget t in targets)
         {
-            if(t.appearStep == step) t.target.SetActive(true);
-        }
-    }
+            if (t.appearStep != step) continue;
 
-    //해골 처리 대신 k키
-    private void Update()
-    {
-        //if(Keyboard.current.kKey.wasPressedThisFrame) Advance();
+            if (t.target == null)
+            {
+                Debug.LogWarning($"단계 {step}의 Target이 비어 있습니다");
+                continue;
+            }
+
+            t.target.SetActive(true);
+        }
     }
 }

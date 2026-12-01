@@ -321,3 +321,45 @@ stage3_clear,Left,{player},Aren,너가 언제는 도와준것처럼 이야기 �
 stage3_clear,Left,{player},Kyle,언제는 도와주신 것처럼 말씀하시는군요?
 stage3_clear,Left,{player},Zero,언제 도와주신 적이 있었나요..?
 stage3_clear,None,Nobody,all,얘는 칭찬을 해줘도 뭐라고 하네
+stage4_intro,Left,{player},Aren,이제 성안에 간신히 들어왔네.. 이번에는 어떤 전투야?
+stage4_intro,Left,{player},Kyle,이제 성안에 간신히 들어왔군요.. 이번에는 어떤 전투입니까?
+stage4_intro,Left,{player},Zero,이제 성 안에 겨우 들어왔네요.. 이번에는 어떤 전투예요?
+stage4_intro,None,Nobody,all,지금까지 성안에 무사히 들어온걸 축하해~ 이번 전투는 쉽지 않을꺼야. 층마다 점점 더 강해지는 몬스터에 마지막은 오랜만에 보는 보스몬스터까지..
+stage4_intro,Left,{player},Aren,어후.. 또 그 불도 쓰는놈을 말하는거지? 어마무시하는구만..
+stage4_intro,Left,{player},Kyle,어휴.. 또 그 불도 쓰는 녀석을 말씀하시는 겁니까? 어마어마하구만요..
+stage4_intro,Left,{player},Zero,으으.. 또 그 불도 쓰는 애를 말하는 거예요? 너무 무서워요..
+stage4_intro,None,Nobody,all,맨날 약한소리.. 아니지.. 이번에는 진짜 힘들테니까 약한소리 낸다고 할수가 없겠구나
+stage4_intro,Left,{player},Aren,너가 이렇게까지 말하면 진심 어려워 진다는거네? 무섭구만..
+stage4_intro,Left,{player},Kyle,당신이 이렇게까지 말하면 정말 어려워진다는 뜻이군요? 무섭습니다..
+stage4_intro,Left,{player},Zero,이렇게까지 말씀하시면 정말 어려워진다는 거네요? 무서워요..
+stage4_intro,None,Nobody,all,내가 듣기로는 이곳 보스가 재정이 좋은가 한층을 접수하면 엘레베이터가 나타나서 올려준다고 하더라고?
+stage4_intro,Left,{player},Aren,오.. 엘레베이터!! 여기에도 그런게 있었나보네? 돈좀 많이 들었나보구만.. 엘레베이터가 꽤나 비싸다는걸로 알고 있는데
+stage4_intro,Left,{player},Kyle,오.. 엘레베이터!! 여기에도 그런 게 있었습니까? 돈이 꽤 들었겠구만.. 엘레베이터가 꽤 비싸다고 알고 있는데요
+stage4_intro,Left,{player},Zero,엘레베이터요? 여기에도 그런 게 있었어요? 꽤 비싸다고 들었는데..
+stage4_intro,None,Nobody,all,"시끄럽고, 어여 전투나 시작해. 마을에서 정비를 단단히 해왔기를 바란다. 아! 층에서 떨어지면 이번에는 조금 아플꺼야!"
+stage4_intro,Left,{player},Aren,얌마...
+stage4_intro,Left,{player},Kyle,이보게...
+stage4_intro,Left,{player},Zero,저기요...
+stage4_clear,Left,{player},Aren,어후.. 저놈의 보스는 싸울때마다 너무 아프다니까.. 또 한층을 클리어하면 꿈인데도 이렇게 아프다니.. 떨어지니까 체력이 쫙쫙 줄어드는 느낌이야..
+stage4_clear,Left,{player},Kyle,어휴.. 저 보스는 싸울 때마다 너무 아픕니다.. 한 층을 클리어할 때마다 꿈인데도 이렇게 아프다니.. 떨어지니까 체력이 쭉쭉 줄어드는 느낌입니다..
+stage4_clear,Left,{player},Zero,으으.. 저 보스는 싸울 때마다 너무 아파요.. 꿈인데도 이렇게 아프다니.. 떨어지니까 체력이 쭉쭉 줄어드는 느낌이에요..
+stage4_clear,None,Nobody,all,잘싸웠어. 이제 여기까지 해도 너는 마을의 영웅 소리 들을꺼야.
+stage4_clear,Left,{player},Aren,영웅소리 들으면 뭐해.. 꿈에서 깨지를 않는데..
+stage4_clear,Left,{player},Kyle,영웅 소리를 들으면 뭐합니까.. 꿈에서 깨지를 않는데..
+stage4_clear,Left,{player},Zero,영웅 소리를 들으면 뭐해요.. 꿈에서 깨지를 않는데..
+stage4_clear,None,Nobody,all,그건 내가 어떻게 해줄수 있는 방법이 없네. 미안. 어떻게 할래?
+stage4_clear,Left,{player},Aren,갑자기 어떻게 하냐니? 무슨소리야?
+stage4_clear,Left,{player},Kyle,갑자기 어떻게 하냐니요? 무슨 소립니까?
+stage4_clear,Left,{player},Zero,갑자기 어떻게 하냐니요? 무슨 말이에요?
+stage4_clear,None,Nobody,all,미안한데.. 다음은 진짜 장난 아니야.
+stage4_clear,Left,{player},Aren,뭐.. 지금은 장난이었냐? 뭔데 겁을 줘
+stage4_clear,Left,{player},Kyle,뭐.. 지금까지는 장난이었단 말입니까? 왜 겁을 줍니까
+stage4_clear,Left,{player},Zero,지금까지는 장난이었다는 거예요..? 왜 겁을 주세요..
+stage4_clear,None,Nobody,all,시스템이 종료되었습니다.
+stage4_clear,Left,{player},Aren,뭐지? 얌마!!
+stage4_clear,Left,{player},Kyle,뭡니까? 이보게!!
+stage4_clear,Left,{player},Zero,뭐예요? 저기요!!
+stage4_clear,None,Nobody,all,시스템이 종료되었습니다.
+stage4_clear,Left,{player},Aren,흠.. 마지막 전투를 해봐야 저녀석이 다시 등장하려나?
+stage4_clear,Left,{player},Kyle,흠.. 마지막 전투를 해 봐야 저 녀석이 다시 등장하려나요?
+stage4_clear,Left,{player},Zero,음.. 마지막 전투를 해 봐야 그 사람이 다시 나타날까요..?

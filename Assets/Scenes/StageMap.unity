@@ -1478,7 +1478,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StageNode
   stageTitle: Stage 4
-  sceneName: 
+  sceneName: Stage4
   selectedScale: 1.25
 --- !u!1 &1000665314
 GameObject:

@@ -3,7 +3,8 @@ using UnityEngine;
 
 public class AppearTrigger : MonoBehaviour
 {
-    [SerializeField] private GameObject[] targets;
+    [SerializeField] GameObject[] targets;
+    [SerializeField] GameObject[] hideTargets;
     [SerializeField] DialogueUI dialogue;
     [SerializeField] string dialogueId;
     [SerializeField] ZoneTitleUI titleUI;
@@ -12,9 +13,9 @@ public class AppearTrigger : MonoBehaviour
     [SerializeField] Transform newRespawnPoint;
     [SerializeField] PlayerDeath playerDeath;
 
-    private bool used;
+    bool used;
 
-    private void OnTriggerEnter2D(Collider2D other)
+    void OnTriggerEnter2D(Collider2D other)
     {
         if (used || !other.CompareTag("Player")) return;
         used = true;
@@ -24,11 +25,17 @@ public class AppearTrigger : MonoBehaviour
             if (fallZone != null) fallZone.SetRespawn(newRespawnPoint);
             if (playerDeath != null) playerDeath.SetRespawn(newRespawnPoint);
         }
+
         foreach (GameObject t in targets)
         {
-            t.SetActive(true);
-            Debug.Log($"[Appear] {name} → {t.name} 켜짐: {t.activeSelf}, 씬 오브젝트: {t.scene.IsValid()}");
+            if (t != null) t.SetActive(true);
         }
+
+        foreach (GameObject h in hideTargets)
+        {
+            if (h != null) h.SetActive(false);
+        }
+
         StartCoroutine(Run());
     }
 
