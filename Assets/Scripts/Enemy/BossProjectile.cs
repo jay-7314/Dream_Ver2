@@ -19,6 +19,11 @@ public class BossProjectile : MonoBehaviour
         damage = StageDifficulty.ScaleDamage(damage);
     }
 
+    public void MultiplyDamage(float multiplier)
+    {
+        damage = Mathf.RoundToInt(damage * multiplier);
+    }
+
     public void Launch(Vector2 direction)
     {
         dir = direction.normalized;

@@ -175,6 +175,7 @@ GameObject:
   - component: {fileID: 1886583418239670728}
   - component: {fileID: 2268521275214038775}
   - component: {fileID: 5703761910363671049}
+  - component: {fileID: 306751440124802421}
   m_Layer: 8
   m_Name: SpearKnight
   m_TagString: Untagged
@@ -421,3 +422,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyRegistry
   isBat: 0
+--- !u!114 &306751440124802421
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2967514057748172828}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f77f6f9ca4c1db049baffd1a7331331d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoftSeparation
+  radius: 0.9
+  strength: 3
+  heightRange: 1

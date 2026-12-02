@@ -96,7 +96,7 @@ public class DialogueUI : MonoBehaviour
             return false;
         }
 
-        string playerKey = CharacterApplier.Current != null ? CharacterApplier.Current.name : "";
+        string playerKey = CharacterApplier.Current != null ? CharacterApplier.Current.name : "Aren";
         string playerName = CharacterApplier.Current != null ? CharacterApplier.Current.displayName : leftName;
 
         List<DialogueLine> list = new List<DialogueLine>();

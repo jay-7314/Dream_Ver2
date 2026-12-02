@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 5050255219333259480}
   - component: {fileID: 3169588701311464915}
   - component: {fileID: 522693817882097234}
+  - component: {fileID: 923846178232813785}
   m_Layer: 8
   m_Name: Bat
   m_TagString: Untagged
@@ -270,6 +271,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyRegistry
   isBat: 1
+--- !u!114 &923846178232813785
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 690877613039641070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f77f6f9ca4c1db049baffd1a7331331d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoftSeparation
+  radius: 0.9
+  strength: 3
+  heightRange: 1
 --- !u!1 &4842713733685764003
 GameObject:
   m_ObjectHideFlags: 0

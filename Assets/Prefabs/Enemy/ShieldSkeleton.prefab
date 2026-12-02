@@ -145,6 +145,7 @@ GameObject:
   - component: {fileID: 1415365071015528460}
   - component: {fileID: 7041692484792462582}
   - component: {fileID: 1520852660792868328}
+  - component: {fileID: 5419452219869033732}
   m_Layer: 8
   m_Name: ShieldSkeleton
   m_TagString: Untagged
@@ -404,6 +405,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShieldGuard
   bolckSound: {fileID: 8300000, guid: dcba9752ce33a5b4888e4306de085dad, type: 3}
+--- !u!114 &5419452219869033732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5012731301933582245}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f77f6f9ca4c1db049baffd1a7331331d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoftSeparation
+  radius: 0.9
+  strength: 3
+  heightRange: 1
 --- !u!1 &8503891226497290329
 GameObject:
   m_ObjectHideFlags: 0

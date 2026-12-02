@@ -363,3 +363,48 @@ stage4_clear,None,Nobody,all,시스템이 종료되었습니다.
 stage4_clear,Left,{player},Aren,흠.. 마지막 전투를 해봐야 저녀석이 다시 등장하려나?
 stage4_clear,Left,{player},Kyle,흠.. 마지막 전투를 해 봐야 저 녀석이 다시 등장하려나요?
 stage4_clear,Left,{player},Zero,음.. 마지막 전투를 해 봐야 그 사람이 다시 나타날까요..?
+stage5_intro,Left,{player},Aren,이제 드디어 성의 끝까지 왔다. 그런데 이녀석은 아직도 안돌아왔나?
+stage5_intro,Left,{player},Kyle,드디어 성의 끝까지 왔군요. 그런데 이 양반은 아직도 안 돌아왔습니까?
+stage5_intro,Left,{player},Zero,드디어 성의 끝까지 왔어요. 그런데 그 사람은 아직도 안 돌아왔나요?
+stage5_intro,None,Nobody,all,으아아아아아악(쫘아악)! 휴.. 다행이네.. 갑자기 해킹을 당해서 코드를 찢고 오느라.. 그래도 혼자 여기까지 들어왔네?
+stage5_intro,Left,{player},Aren,코드를 찢어? 무슨 조진고릴라가 사람을 찢어 같은 밈쓰고 있네.. 그나저나 마지막 stage까지 어떻게던 들어왔어
+stage5_intro,Left,{player},Kyle,코드를 찢다니요? 무슨 '조진 고릴라가 사람을 찢어' 같은 밈을 쓰고 계시는군요.. 그나저나 마지막 stage까지 어떻게든 들어왔습니다
+stage5_intro,Left,{player},Zero,코드를 찢다니요? 무슨 '조진 고릴라가 사람을 찢어' 같은 밈을 쓰고 계시네요.. 그나저나 마지막 stage까지 어떻게든 들어왔어요
+stage5_intro,None,Nobody,all,이번엔 내가 해줄말이 딱히 없어. 지금까지 싸웠던거랑 다르다는건 확실한데.. 내가 알기로는 보스가 전병력을 쏟아낸다고 하더라고..
+stage5_intro,Left,{player},Aren,전병력? 미친.. 얼마나 러쉬를 하려고 하는거지?? 그런데 얼마나?
+stage5_intro,Left,{player},Kyle,전병력이라니.. 미쳤군요.. 얼마나 러쉬를 하려는 겁니까?? 그런데 얼마나 말입니까?
+stage5_intro,Left,{player},Zero,전병력이요? 말도 안 돼요.. 얼마나 러쉬를 하려는 거예요?? 그런데 얼마나요?
+stage5_intro,None,Nobody,all,내가 알기로는 몇분정도 된다고 하는데.. 한번 해봐..
+stage5_intro,Left,{player},Aren,몇분? 무슨 전투를 몇분동안 하는걸 아주 쉬운줄 아나보네?
+stage5_intro,Left,{player},Kyle,몇 분이라니요? 전투를 몇 분 동안 하는 걸 아주 쉬운 줄 아시는 모양입니다?
+stage5_intro,Left,{player},Zero,몇 분이요? 전투를 몇 분 동안 하는 게 쉬운 줄 아시나 봐요?
+stage5_intro,None,Nobody,all,지금까지 해처온게 있으니까 한번 해봐.. 너라면 가능할꺼야
+stage5_boss_phase2,Right,보스,all,야.. 꼬맹아..
+stage5_boss_phase2,Left,{player},Aren,엥? 뭐야.. 말을 걸고 있어
+stage5_boss_phase2,Left,{player},Kyle,응? 뭡니까.. 말을 걸고 있습니다
+stage5_boss_phase2,Left,{player},Zero,어? 뭐예요.. 말을 걸고 있어요..
+stage5_boss_phase2,Right,보스,all,뭔가 쉽게 끝났다고 생각들지 않아? 명색에 마지막 판인데?
+stage5_boss_phase2,Left,{player},Aren,쉬운적은 단 한번도 없었어!!
+stage5_boss_phase2,Left,{player},Kyle,쉬웠던 적은 단 한 번도 없었습니다!!
+stage5_boss_phase2,Left,{player},Zero,쉬웠던 적은 한 번도 없었어요!!
+stage5_boss_phase2,Right,보스,all,약간 뻔한 레파토리이지만.. 다시 한번 간다!
+stage5_boss_phase2,Left,{player},Aren,이런 젠장할!!!!!
+stage5_boss_phase2,Left,{player},Kyle,이런.. 제길!!!!!
+stage5_boss_phase2,Left,{player},Zero,으아앗.. 어떡해!!!!!
+stage5_clear,Left,{player},Aren,보스가 갑자기 강해져서 깜짝 놀랐네
+stage5_clear,Left,{player},Kyle,보스가 갑자기 강해져서 깜짝 놀랐습니다
+stage5_clear,Left,{player},Zero,보스가 갑자기 강해져서 깜짝 놀랐어요
+stage5_clear,None,Nobody,all,강화보스는 나도 듣도보지 못했어
+stage5_clear,Left,{player},Aren,그럼 이제 꿈에서 깰수 있는거야?
+stage5_clear,Left,{player},Kyle,그럼 이제 꿈에서 깰 수 있는 겁니까?
+stage5_clear,Left,{player},Zero,그럼 이제 꿈에서 깰 수 있는 거예요?
+stage5_clear,None,Nobody,all,시스템이 종료됩니다.
+stage5_clear,Left,{player},Aren,얌마! 또 잡힌거야?
+stage5_clear,Left,{player},Kyle,이보게! 또 붙잡힌 겁니까?
+stage5_clear,Left,{player},Zero,저기요! 또 붙잡힌 거예요?
+stage5_clear,None,Nobody,Aren,(지.. 지직) 아..렌! (지.. 지직!) 여..기..(지.. 지직) 1000점.. (지..지직)을 모아..
+stage5_clear,None,Nobody,Kyle,(지.. 지직) 카..일! (지.. 지직!) 여..기..(지.. 지직) 1000점.. (지..지직)을 모아..
+stage5_clear,None,Nobody,Zero,(지.. 지직) 제..로! (지.. 지직!) 여..기..(지.. 지직) 1000점.. (지..지직)을 모아..
+stage5_clear,Left,{player},Aren,얌마!! 야!!
+stage5_clear,Left,{player},Kyle,이보게!! 이봐!!
+stage5_clear,Left,{player},Zero,저기요!! 저기요!!

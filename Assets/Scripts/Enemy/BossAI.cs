@@ -24,6 +24,7 @@ public class BossAI : MonoBehaviour, IAttacker
     [Header("원거리 공격")]
     [SerializeField] BossProjectile projectilePrefab;
     [SerializeField] Transform firePoint;
+    [SerializeField] float projectileDamageMultiplier = 1f;
 
     [Header("소리")]
     [SerializeField] AudioClip meleeSound;
@@ -105,6 +106,7 @@ public class BossAI : MonoBehaviour, IAttacker
     {
         SoundManager.Play(magicSound);
         BossProjectile p = Instantiate(projectilePrefab, firePoint.position, Quaternion.identity);
+        p.MultiplyDamage(projectileDamageMultiplier);
 
         Vector2 target = playerCol != null ? (Vector2)playerCol.bounds.center : (Vector2)player.position;
         Vector2 dir = target - (Vector2)firePoint.position;
