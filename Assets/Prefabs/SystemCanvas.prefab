@@ -3336,9 +3336,9 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 5706352122199661605}
   - {fileID: 1394946051907833341}
   - {fileID: 4272152484579473936}
-  - {fileID: 5706352122199661605}
   m_Father: {fileID: 5181486380373909342}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
@@ -3623,7 +3623,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 450, y: 200}
+  m_AnchoredPosition: {x: 450, y: 250}
   m_SizeDelta: {x: 420, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &9181036429426747593
@@ -4220,7 +4220,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &5978115515167168645
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5884,7 +5884,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &4956970642119562269
 RectTransform:
   m_ObjectHideFlags: 0
@@ -7147,6 +7147,7 @@ GameObject:
   - component: {fileID: 2493428794141791704}
   - component: {fileID: 5745948256055960920}
   - component: {fileID: 6734209307859273887}
+  - component: {fileID: 732958532954840812}
   m_Layer: 5
   m_Name: SystemCanvas
   m_TagString: Untagged
@@ -7278,6 +7279,20 @@ MonoBehaviour:
   buttons:
   - {fileID: 5962030983639736211}
 --- !u!114 &6734209307859273887
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8334230532512714143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ec8dd72bad23d44493382594c63a9cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueButtonLock
+  buttons:
+  - {fileID: 5962030983639736211}
+--- !u!114 &732958532954840812
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
