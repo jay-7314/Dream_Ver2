@@ -45,15 +45,21 @@ extern void Tilemap_HandleSyncTileCallback_mF1D8059E6F8ED90041313259D5DCFC3DBEB8
 extern void Tilemap_HandlePositionsChangedCallback_mCEC3B01A5328F6C83163C25CE9EDCD87E5895CD0 (void);
 extern void Tilemap_SendTilemapTileChangedCallback_m66E5D12B134C48E57EF4C1B29658CD61B75366EF (void);
 extern void Tilemap_SendTilemapPositionsChangedCallback_m8F1D0E0F18A797349A83465F5E68DF01972D75D4 (void);
+extern void Tilemap_SetTileAsset_m88D70B08B3D291F99EB34F01136C2D4EEBE45D4B (void);
+extern void Tilemap_SetTile_m880BD0CC6B69A4B15495C4FBD2CBEA50D1BE23BA (void);
 extern void Tilemap_RefreshTile_mEF4F94212FD9B311431DFFAFE092A4A6EBA580DF (void);
 extern void Tilemap_RefreshTilesNative_mD73E77DFD7C808A3665CA8389F728CBC08A52232 (void);
+extern void Tilemap_ClearAllTiles_m440B00506358103B65F7A2FE3B3AC44F621FE5B6 (void);
 extern void Tilemap_GetLoopEndedForTileAnimationCallbackSettings_mB19F0933D4E0BCBD4EC9BE836B064D25997FDDC8 (void);
 extern void Tilemap_DoLoopEndedForTileAnimationCallback_m30B429EAB1964CD0CD09E3043AA926DE715B2763 (void);
 extern void Tilemap_GetSyncTileCallbackSettings_m1630BBFA37F85D2E29E73EA92DB13C700CC86B29 (void);
 extern void Tilemap_DoSyncTileCallback_m7BF07E7C678E7A55BDF116FA7C5BEF29963402A2 (void);
 extern void Tilemap_DoPositionsChangedCallback_mCD3C79A37783BB7DD22454981E0B51394B7990F4 (void);
+extern void Tilemap__ctor_m1D0F3884F418FC0D39DE07F85E356B9A733F138C (void);
+extern void Tilemap_SetTileAsset_Injected_mC24A398B065AFB28E88A51F38DA4762DD5DCBD4E (void);
 extern void Tilemap_RefreshTile_Injected_m9EF6875C16B8F425284A6E681CD466C09B753643 (void);
 extern void Tilemap_RefreshTilesNative_Injected_m1CA76F21817AE189F616BA8585D219973222FAF6 (void);
+extern void Tilemap_ClearAllTiles_Injected_mA1907919D0EAE3FCD14370073669922F0944E530 (void);
 extern void TilemapRenderer_RegisterSpriteAtlasRegistered_m5D7676A05B0B16ABCCF4CEE57BA9E28FA4D171BC (void);
 extern void TilemapRenderer_UnregisterSpriteAtlasRegistered_mFE33C972CF738A50A631203D0DD7E325AADFCB08 (void);
 extern void TilemapRenderer_OnSpriteAtlasRegistered_m4348D78754045C8B10CEA76195A313790F412ED1 (void);
@@ -66,7 +72,7 @@ extern void TileData_set_flags_mEB46B1364D6DB7F77C2E1E43AFD31381B291BD30 (void);
 extern void TileData_set_colliderType_mE12359ADEF5F42CC0B635DCBAEC3035F0526FA96 (void);
 extern void TileData_CreateDefault_m13A39001A47B60635B10FFD06AD65082CBB7D12D (void);
 extern void TileData__cctor_mE2F5A802075C68DE978E46092DC8BF465182934A (void);
-static Il2CppMethodPointer s_methodPointers[59] = 
+static Il2CppMethodPointer s_methodPointers[65] = 
 {
 	ITilemap__ctor_m3281F6903F18F9B867E6B81E18BCCD0828084258,
 	ITilemap_RefreshTile_m4C4B0A062A13E986BD20AA87F056982D67FAF69D,
@@ -106,15 +112,21 @@ static Il2CppMethodPointer s_methodPointers[59] =
 	Tilemap_HandlePositionsChangedCallback_mCEC3B01A5328F6C83163C25CE9EDCD87E5895CD0,
 	Tilemap_SendTilemapTileChangedCallback_m66E5D12B134C48E57EF4C1B29658CD61B75366EF,
 	Tilemap_SendTilemapPositionsChangedCallback_m8F1D0E0F18A797349A83465F5E68DF01972D75D4,
+	Tilemap_SetTileAsset_m88D70B08B3D291F99EB34F01136C2D4EEBE45D4B,
+	Tilemap_SetTile_m880BD0CC6B69A4B15495C4FBD2CBEA50D1BE23BA,
 	Tilemap_RefreshTile_mEF4F94212FD9B311431DFFAFE092A4A6EBA580DF,
 	Tilemap_RefreshTilesNative_mD73E77DFD7C808A3665CA8389F728CBC08A52232,
+	Tilemap_ClearAllTiles_m440B00506358103B65F7A2FE3B3AC44F621FE5B6,
 	Tilemap_GetLoopEndedForTileAnimationCallbackSettings_mB19F0933D4E0BCBD4EC9BE836B064D25997FDDC8,
 	Tilemap_DoLoopEndedForTileAnimationCallback_m30B429EAB1964CD0CD09E3043AA926DE715B2763,
 	Tilemap_GetSyncTileCallbackSettings_m1630BBFA37F85D2E29E73EA92DB13C700CC86B29,
 	Tilemap_DoSyncTileCallback_m7BF07E7C678E7A55BDF116FA7C5BEF29963402A2,
 	Tilemap_DoPositionsChangedCallback_mCD3C79A37783BB7DD22454981E0B51394B7990F4,
+	Tilemap__ctor_m1D0F3884F418FC0D39DE07F85E356B9A733F138C,
+	Tilemap_SetTileAsset_Injected_mC24A398B065AFB28E88A51F38DA4762DD5DCBD4E,
 	Tilemap_RefreshTile_Injected_m9EF6875C16B8F425284A6E681CD466C09B753643,
 	Tilemap_RefreshTilesNative_Injected_m1CA76F21817AE189F616BA8585D219973222FAF6,
+	Tilemap_ClearAllTiles_Injected_mA1907919D0EAE3FCD14370073669922F0944E530,
 	TilemapRenderer_RegisterSpriteAtlasRegistered_m5D7676A05B0B16ABCCF4CEE57BA9E28FA4D171BC,
 	TilemapRenderer_UnregisterSpriteAtlasRegistered_mFE33C972CF738A50A631203D0DD7E325AADFCB08,
 	TilemapRenderer_OnSpriteAtlasRegistered_m4348D78754045C8B10CEA76195A313790F412ED1,
@@ -136,80 +148,86 @@ extern void TileData_set_flags_mEB46B1364D6DB7F77C2E1E43AFD31381B291BD30_Adjusto
 extern void TileData_set_colliderType_mE12359ADEF5F42CC0B635DCBAEC3035F0526FA96_AdjustorThunk (void);
 static Il2CppTokenAdjustorThunkPair s_adjustorThunks[6] = 
 {
-	{ 0x06000034, TileData_set_sprite_m3566544847F9C9C27EDB154324B6FBDB446EFE94_AdjustorThunk },
-	{ 0x06000035, TileData_set_color_m5E759823878243A226EF46419FAD7C0CC3D5F40A_AdjustorThunk },
-	{ 0x06000036, TileData_set_transform_m71074A780C066292F940002A7165658E9CC01F9F_AdjustorThunk },
-	{ 0x06000037, TileData_set_gameObject_m1CE5B2AAAB5BF5AEF36EBAF2BCE23E4D2E5A9E09_AdjustorThunk },
-	{ 0x06000038, TileData_set_flags_mEB46B1364D6DB7F77C2E1E43AFD31381B291BD30_AdjustorThunk },
-	{ 0x06000039, TileData_set_colliderType_mE12359ADEF5F42CC0B635DCBAEC3035F0526FA96_AdjustorThunk },
+	{ 0x0600003A, TileData_set_sprite_m3566544847F9C9C27EDB154324B6FBDB446EFE94_AdjustorThunk },
+	{ 0x0600003B, TileData_set_color_m5E759823878243A226EF46419FAD7C0CC3D5F40A_AdjustorThunk },
+	{ 0x0600003C, TileData_set_transform_m71074A780C066292F940002A7165658E9CC01F9F_AdjustorThunk },
+	{ 0x0600003D, TileData_set_gameObject_m1CE5B2AAAB5BF5AEF36EBAF2BCE23E4D2E5A9E09_AdjustorThunk },
+	{ 0x0600003E, TileData_set_flags_mEB46B1364D6DB7F77C2E1E43AFD31381B291BD30_AdjustorThunk },
+	{ 0x0600003F, TileData_set_colliderType_mE12359ADEF5F42CC0B635DCBAEC3035F0526FA96_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[59] = 
+static const int32_t s_InvokerIndices[65] = 
 {
-	16260,
-	12509,
-	28316,
-	18502,
-	18502,
-	16015,
-	12286,
-	15811,
-	12079,
-	15993,
-	12262,
-	16015,
-	12286,
-	15943,
-	12214,
-	15943,
-	12214,
-	2817,
-	16260,
-	6395,
-	2817,
-	4765,
-	2205,
-	4764,
-	1998,
-	2206,
-	1999,
-	16260,
-	15804,
-	28255,
-	5632,
-	11478,
-	28255,
-	28255,
-	12286,
-	5632,
-	12286,
-	11478,
-	12509,
-	5064,
-	12036,
-	5632,
-	12036,
-	12286,
-	5632,
-	23829,
-	21300,
-	16260,
-	16260,
-	12286,
-	23834,
-	12286,
-	12079,
-	12262,
-	12286,
-	12214,
-	12214,
-	28403,
-	28420,
+	16509,
+	12687,
+	28690,
+	18765,
+	18765,
+	16262,
+	12463,
+	16056,
+	12254,
+	16240,
+	12439,
+	16262,
+	12463,
+	16190,
+	12391,
+	16190,
+	12391,
+	2842,
+	16509,
+	6457,
+	2842,
+	4802,
+	2225,
+	4801,
+	2009,
+	2226,
+	2010,
+	16509,
+	16049,
+	28628,
+	5692,
+	11649,
+	28628,
+	28628,
+	12463,
+	5692,
+	12463,
+	11649,
+	6457,
+	6457,
+	12687,
+	5102,
+	16509,
+	12211,
+	5692,
+	12211,
+	12463,
+	5692,
+	16509,
+	21601,
+	24170,
+	21600,
+	27465,
+	16509,
+	16509,
+	12463,
+	24175,
+	12463,
+	12254,
+	12439,
+	12463,
+	12391,
+	12391,
+	28777,
+	28795,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_TilemapModule_CodeGenModule;
 const Il2CppCodeGenModule g_UnityEngine_TilemapModule_CodeGenModule = 
 {
 	"UnityEngine.TilemapModule.dll",
-	59,
+	65,
 	s_methodPointers,
 	6,
 	s_adjustorThunks,

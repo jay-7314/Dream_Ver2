@@ -15,7 +15,7 @@ public class ParallaxLayer : MonoBehaviour
     float tileY;
     float tileZ;
 
-    private void Start()
+    void Start()
     {
         cam = Camera.main;
         tileWidth = template.sprite.bounds.size.x * Mathf.Abs(template.transform.lossyScale.x);
@@ -27,26 +27,26 @@ public class ParallaxLayer : MonoBehaviour
         int count = Mathf.CeilToInt(viewWidth / tileWidth) + 9;
         tiles = new SpriteRenderer[count];
 
-        for(int i = 0; i<count; i++)
+        for (int i = 0; i < count; i++)
         {
             tiles[i] = Instantiate(template, transform);
         }
         template.enabled = false;
     }
 
-    private void LateUpdate()
+    void LateUpdate()
     {
         float camX = cam.transform.position.x;
         scroll = Mathf.Repeat(scroll + autoScroll * Time.deltaTime, tileWidth * 2f);
         float baseX = camX * parallax + scroll;
-        int center = Mathf.RoundToInt((camX / baseX) / tileWidth);
+        int center = Mathf.RoundToInt((camX - baseX) / tileWidth);
         int half = tiles.Length / 2;
 
-        for(int i = 0; i<tiles.Length; i++)
+        for (int i = 0; i < tiles.Length; i++)
         {
             int m = center + i - half;
-            tiles[i].transform.position = new Vector3(baseX +m *tileWidth, tileY, tileZ);
-            bool odd = (m & 1) != 0;
+            tiles[i].transform.position = new Vector3(baseX + m * tileWidth, tileY, tileZ);
+            bool odd = Mathf.Abs(m) % 2 != 0;
             tiles[i].flipX = odd ? !baseFlip : baseFlip;
         }
     }

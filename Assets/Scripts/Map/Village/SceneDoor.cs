@@ -12,11 +12,16 @@ public class SceneDoor : MonoBehaviour
     bool entering;
     Collider2D playerCol;
 
-    private void Update()
+    void Awake()
+    {
+        if (enterButton != null) enterButton.SetActive(false);
+    }
+
+    void Update()
     {
         if (!inRange || entering) return;
         var kb = Keyboard.current;
-        bool pressed = TouchInput.ConsumeInteract() || (kb != null && kb.eKey.wasPressedThisFrame);
+        bool pressed = TouchInput.ConsumeEnter() || (kb != null && kb.wKey.wasPressedThisFrame);
         if (pressed) StartCoroutine(EnterRoutine());
     }
 
@@ -38,16 +43,16 @@ public class SceneDoor : MonoBehaviour
         SceneManager.LoadScene(SceneName);
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    void OnTriggerEnter2D(Collider2D other)
     {
         if (other.GetComponent<PlayerController>() == null) return;
         inRange = true;
         playerCol = other;
-        TouchInput.ConsumeInteract();
-        if (!entering) enterButton.SetActive(true);
+        TouchInput.ConsumeEnter();
+        if (!entering && enterButton != null) enterButton.SetActive(true);
     }
 
-    private void OnTriggerExit2D(Collider2D other)
+    void OnTriggerExit2D(Collider2D other)
     {
         if (other.GetComponent<PlayerController>() == null) return;
         inRange = false;

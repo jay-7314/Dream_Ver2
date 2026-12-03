@@ -17,7 +17,12 @@
           {
             "name": "AnimationClip",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -28,7 +33,12 @@
           {
             "name": "Animator",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
             ],
@@ -38,7 +48,12 @@
           {
             "name": "AnimatorController",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -50,6 +65,10 @@
             "name": "AnimatorOverrideController",
             "scenes": [
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -106,7 +125,12 @@
           {
             "name": "AudioBehaviour",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -118,6 +142,10 @@
             "name": "AudioClip",
             "scenes": [
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/Village.unity"
             ],
             "dependencyType": 0,
@@ -126,7 +154,12 @@
           {
             "name": "AudioListener",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -144,6 +177,10 @@
             "name": "AudioResource",
             "scenes": [
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/Village.unity"
             ],
             "dependencyType": 0,
@@ -153,6 +190,10 @@
             "name": "AudioSource",
             "scenes": [
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/Village.unity"
             ],
             "dependencyType": 0,
@@ -169,6 +210,12 @@
             "scenes": [],
             "dependencyType": 2,
             "icon": "package/com.unity.modules.director"
+          },
+          {
+            "name": "Required by Video Module",
+            "scenes": [],
+            "dependencyType": 2,
+            "icon": "package/com.unity.modules.video"
           }
         ]
       },
@@ -190,7 +237,12 @@
           {
             "name": "Camera",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -231,7 +283,12 @@
           {
             "name": "EditorExtension",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -248,7 +305,12 @@
           {
             "name": "GameObject",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -283,7 +345,12 @@
           {
             "name": "LevelGameManager",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -318,7 +385,12 @@
           {
             "name": "LightmapSettings",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -335,7 +407,12 @@
           {
             "name": "Material",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -364,7 +441,12 @@
           {
             "name": "MonoBehaviour",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -381,7 +463,12 @@
           {
             "name": "MonoScript",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -392,7 +479,12 @@
           {
             "name": "NamedObject",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -433,7 +525,12 @@
           {
             "name": "RectTransform",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -450,7 +547,12 @@
           {
             "name": "RenderSettings",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -460,7 +562,9 @@
           },
           {
             "name": "RenderTexture",
-            "scenes": [],
+            "scenes": [
+              "Assets/Scenes/Splash.unity"
+            ],
             "dependencyType": 0,
             "icon": null
           },
@@ -485,7 +589,12 @@
           {
             "name": "Shader",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -514,7 +623,12 @@
           {
             "name": "Sprite",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -531,7 +645,12 @@
           {
             "name": "SpriteRenderer",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
             ],
@@ -552,19 +671,19 @@
           },
           {
             "name": "Texture",
-            "scenes": [
-              "Assets/Scenes/Stage1.unity",
-              "Assets/Scenes/StageMap.unity",
-              "Assets/Scenes/Title.unity",
-              "Assets/Scenes/Village.unity"
-            ],
-            "dependencyType": 0,
+            "scenes": [],
+            "dependencyType": 1,
             "icon": null
           },
           {
             "name": "Texture2D",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -855,6 +974,12 @@
             "icon": "package/com.unity.modules.vr"
           },
           {
+            "name": "Required by Video Module",
+            "scenes": [],
+            "dependencyType": 2,
+            "icon": "package/com.unity.modules.video"
+          },
+          {
             "name": "Required by XR Module",
             "scenes": [],
             "dependencyType": 2,
@@ -902,6 +1027,9 @@
             "name": "Grid",
             "scenes": [
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
             ],
@@ -1214,6 +1342,10 @@
             "name": "BoxCollider2D",
             "scenes": [
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
             ],
@@ -1224,6 +1356,10 @@
             "name": "CapsuleCollider2D",
             "scenes": [
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/Village.unity"
             ],
             "dependencyType": 0,
@@ -1232,7 +1368,11 @@
           {
             "name": "CircleCollider2D",
             "scenes": [
-              "Assets/Scenes/Stage1.unity"
+              "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1247,6 +1387,9 @@
             "name": "CompositeCollider2D",
             "scenes": [
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/Village.unity"
             ],
             "dependencyType": 0,
@@ -1268,6 +1411,10 @@
             "name": "PhysicsMaterial2D",
             "scenes": [
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/Village.unity"
             ],
             "dependencyType": 0,
@@ -1283,6 +1430,10 @@
             "name": "Rigidbody2D",
             "scenes": [
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/Village.unity"
             ],
             "dependencyType": 0,
@@ -1601,6 +1752,12 @@
             "icon": "package/com.unity.modules.vr"
           },
           {
+            "name": "Required by Video Module",
+            "scenes": [],
+            "dependencyType": 2,
+            "icon": "package/com.unity.modules.video"
+          },
+          {
             "name": "Required by XR Module",
             "scenes": [],
             "dependencyType": 2,
@@ -1666,6 +1823,12 @@
             "scenes": [],
             "dependencyType": 2,
             "icon": "package/com.unity.modules.unitywebrequest"
+          },
+          {
+            "name": "Required by Video Module",
+            "scenes": [],
+            "dependencyType": 2,
+            "icon": "package/com.unity.modules.video"
           }
         ]
       },
@@ -1726,8 +1889,13 @@
           {
             "name": "Font",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
-              "Assets/Scenes/Title.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
+              "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Village.unity"
             ],
             "dependencyType": 0,
@@ -1772,6 +1940,9 @@
             "name": "Tilemap",
             "scenes": [
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
             ],
@@ -1782,6 +1953,9 @@
             "name": "TilemapCollider2D",
             "scenes": [
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/Village.unity"
             ],
             "dependencyType": 0,
@@ -1791,6 +1965,9 @@
             "name": "TilemapRenderer",
             "scenes": [
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
             ],
@@ -1811,7 +1988,12 @@
           {
             "name": "Canvas",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -1828,7 +2010,12 @@
           {
             "name": "CanvasRenderer",
             "scenes": [
+              "Assets/Scenes/Splash.unity",
               "Assets/Scenes/Stage1.unity",
+              "Assets/Scenes/Stage2.unity",
+              "Assets/Scenes/Stage3.unity",
+              "Assets/Scenes/Stage4.unity",
+              "Assets/Scenes/Stage5.unity",
               "Assets/Scenes/StageMap.unity",
               "Assets/Scenes/Title.unity",
               "Assets/Scenes/Village.unity"
@@ -1841,6 +2028,12 @@
             "scenes": [],
             "dependencyType": 2,
             "icon": "package/com.unity.modules.uielements"
+          },
+          {
+            "name": "Required by Video Module",
+            "scenes": [],
+            "dependencyType": 2,
+            "icon": "package/com.unity.modules.video"
           }
         ]
       },
@@ -1961,6 +2154,12 @@
             "scenes": [],
             "dependencyType": 2,
             "icon": "package/com.unity.modules.unityanalytics"
+          },
+          {
+            "name": "Required by Video Module",
+            "scenes": [],
+            "dependencyType": 2,
+            "icon": "package/com.unity.modules.video"
           }
         ]
       },
@@ -2002,6 +2201,27 @@
       {
         "name": "VR",
         "dependencies": []
+      },
+      {
+        "name": "Video",
+        "dependencies": [
+          {
+            "name": "VideoClip",
+            "scenes": [
+              "Assets/Scenes/Splash.unity"
+            ],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
+            "name": "VideoPlayer",
+            "scenes": [
+              "Assets/Scenes/Splash.unity"
+            ],
+            "dependencyType": 0,
+            "icon": null
+          }
+        ]
       },
       {
         "name": "XR",

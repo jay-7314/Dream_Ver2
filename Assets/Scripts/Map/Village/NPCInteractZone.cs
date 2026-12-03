@@ -16,6 +16,11 @@ public class NpcInteractZone : MonoBehaviour
     bool inRange;
     bool openShopAfter;
 
+    void Awake()
+    {
+        if (interactButton != null) interactButton.SetActive(false);
+    }
+
     void Update()
     {
         if (!inRange) return;
@@ -88,8 +93,8 @@ public class NpcInteractZone : MonoBehaviour
         if (other.GetComponent<PlayerController>() == null) return;
         inRange = true;
         TouchInput.ConsumeInteract();
-        npc.Stop();
-        interactButton.SetActive(true);
+        if (npc != null) npc.Stop();
+        if (interactButton != null) interactButton.SetActive(true);
     }
 
     void OnTriggerExit2D(Collider2D other)

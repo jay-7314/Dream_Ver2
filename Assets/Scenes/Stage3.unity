@@ -6216,13 +6216,14 @@ GameObject:
   - component: {fileID: 543875531}
   - component: {fileID: 543875530}
   - component: {fileID: 543875534}
+  - component: {fileID: 543875535}
   m_Layer: 5
   m_Name: TouchCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &543875530
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6320,6 +6321,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TouchControlsVisibility
   controls: {fileID: 1154177424}
   showInEditor: 0
+--- !u!114 &543875535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 543875529}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7544a72aac49d284498a1ab7c8139ab4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TouchPanelHider
+  touchPanel: {fileID: 1154177424}
 --- !u!1 &543904677
 GameObject:
   m_ObjectHideFlags: 0

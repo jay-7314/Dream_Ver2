@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public enum TouchAction { Left, Right, Jump, Attack, Dash, Interact }
+public enum TouchAction { Left, Right, Jump, Attack, Dash, Interact, Enter }
 
 public class TouchButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
 {
@@ -17,6 +17,7 @@ public class TouchButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
             case TouchAction.Attack: TouchInput.PressAttack(); break;
             case TouchAction.Dash: TouchInput.PressDash(); break;
             case TouchAction.Interact: TouchInput.PressInteract(); break;
+            case TouchAction.Enter: TouchInput.PressEnter(); break;
         }
     }
 

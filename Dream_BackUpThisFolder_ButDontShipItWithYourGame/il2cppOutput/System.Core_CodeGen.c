@@ -11,6 +11,7 @@ extern void SR_GetString_m2213C501E26D6A1AE8D0644E9685AF8A4204CA7F (void);
 extern void SR_Format_m7198B645F5C0A5E33F30AEF003C1F1D1415A9F86 (void);
 extern void Error_ArgumentNull_m1141D2C9AF8AB6ACC45E7488789598C5283D4EEE (void);
 extern void Error_ArgumentOutOfRange_m7B22062E664153625DA782374A7CB9CBD3B2C01D (void);
+extern void Error_MoreThanOneMatch_mE8ABBCC1C5FBA4D7BBE5B0647992D20F005F7A97 (void);
 extern void Error_NoElements_m49C996124733B026EA2FDBE9382AAD136CA22362 (void);
 extern void Error_NoMatch_mD5BC0E5ED29A185D01A63F3C17EA2C29E32C2BE4 (void);
 extern void Enumerable_Range_m4FB9BBBA09BEF5177C13506DB385CF4467C15FD8 (void);
@@ -74,14 +75,18 @@ extern void ReaderWriterLockSlim_get_WaitingWriteCount_m8FE677BDB0E776125691C0A4
 extern void TimeoutTracker__ctor_mBFE73B99C5BBB93D251DF9731B9C5D824F30CDCE (void);
 extern void TimeoutTracker_get_RemainingMilliseconds_mDAA8A0E545F8E28D3688095CA346B0A04337BC23 (void);
 extern void TimeoutTracker_get_IsExpired_m5E08DCC01117EF66ADEBA5472B27833577289813 (void);
-static Il2CppMethodPointer s_methodPointers[245] = 
+static Il2CppMethodPointer s_methodPointers[261] = 
 {
 	SR_GetString_m2213C501E26D6A1AE8D0644E9685AF8A4204CA7F,
 	SR_Format_m7198B645F5C0A5E33F30AEF003C1F1D1415A9F86,
 	Error_ArgumentNull_m1141D2C9AF8AB6ACC45E7488789598C5283D4EEE,
 	Error_ArgumentOutOfRange_m7B22062E664153625DA782374A7CB9CBD3B2C01D,
+	Error_MoreThanOneMatch_mE8ABBCC1C5FBA4D7BBE5B0647992D20F005F7A97,
 	Error_NoElements_m49C996124733B026EA2FDBE9382AAD136CA22362,
 	Error_NoMatch_mD5BC0E5ED29A185D01A63F3C17EA2C29E32C2BE4,
+	NULL,
+	NULL,
+	NULL,
 	NULL,
 	NULL,
 	NULL,
@@ -116,8 +121,19 @@ static Il2CppMethodPointer s_methodPointers[245] =
 	NULL,
 	NULL,
 	NULL,
+	NULL,
 	Enumerable_Min_m3D3C3E5CE25D27D94448CA832FB5AB9F702D5443,
 	Enumerable_Max_mF33848068459BE74BF534D16F6B678BB677EE704,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
 	NULL,
 	NULL,
 	NULL,
@@ -321,24 +337,26 @@ static Il2CppMethodPointer s_methodPointers[245] =
 	TimeoutTracker__ctor_mBFE73B99C5BBB93D251DF9731B9C5D824F30CDCE,
 	TimeoutTracker_get_RemainingMilliseconds_mDAA8A0E545F8E28D3688095CA346B0A04337BC23,
 	TimeoutTracker_get_IsExpired_m5E08DCC01117EF66ADEBA5472B27833577289813,
+	NULL,
 };
 extern void TimeoutTracker__ctor_mBFE73B99C5BBB93D251DF9731B9C5D824F30CDCE_AdjustorThunk (void);
 extern void TimeoutTracker_get_RemainingMilliseconds_mDAA8A0E545F8E28D3688095CA346B0A04337BC23_AdjustorThunk (void);
 extern void TimeoutTracker_get_IsExpired_m5E08DCC01117EF66ADEBA5472B27833577289813_AdjustorThunk (void);
 static Il2CppTokenAdjustorThunkPair s_adjustorThunks[3] = 
 {
-	{ 0x060000F3, TimeoutTracker__ctor_mBFE73B99C5BBB93D251DF9731B9C5D824F30CDCE_AdjustorThunk },
-	{ 0x060000F4, TimeoutTracker_get_RemainingMilliseconds_mDAA8A0E545F8E28D3688095CA346B0A04337BC23_AdjustorThunk },
-	{ 0x060000F5, TimeoutTracker_get_IsExpired_m5E08DCC01117EF66ADEBA5472B27833577289813_AdjustorThunk },
+	{ 0x06000102, TimeoutTracker__ctor_mBFE73B99C5BBB93D251DF9731B9C5D824F30CDCE_AdjustorThunk },
+	{ 0x06000103, TimeoutTracker_get_RemainingMilliseconds_mDAA8A0E545F8E28D3688095CA346B0A04337BC23_AdjustorThunk },
+	{ 0x06000104, TimeoutTracker_get_IsExpired_m5E08DCC01117EF66ADEBA5472B27833577289813_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[245] = 
+static const int32_t s_InvokerIndices[261] = 
 {
-	26667,
-	23007,
-	26667,
-	26667,
-	28316,
-	28316,
+	27028,
+	23339,
+	27028,
+	27028,
+	28690,
+	28690,
+	28690,
 	-1,
 	-1,
 	-1,
@@ -363,22 +381,22 @@ static const int32_t s_InvokerIndices[245] =
 	-1,
 	-1,
 	-1,
-	22986,
-	22986,
 	-1,
 	-1,
 	-1,
+	23318,
+	23318,
 	-1,
 	-1,
 	-1,
 	-1,
 	-1,
-	26500,
-	26500,
 	-1,
 	-1,
 	-1,
 	-1,
+	26853,
+	26853,
 	-1,
 	-1,
 	-1,
@@ -449,14 +467,6 @@ static const int32_t s_InvokerIndices[245] =
 	-1,
 	-1,
 	-1,
-	12214,
-	16260,
-	15804,
-	15943,
-	16260,
-	16015,
-	16015,
-	16015,
 	-1,
 	-1,
 	-1,
@@ -471,6 +481,14 @@ static const int32_t s_InvokerIndices[245] =
 	-1,
 	-1,
 	-1,
+	12391,
+	16509,
+	16049,
+	16190,
+	16509,
+	16262,
+	16262,
+	16262,
 	-1,
 	-1,
 	-1,
@@ -487,17 +505,8 @@ static const int32_t s_InvokerIndices[245] =
 	-1,
 	-1,
 	-1,
-	15943,
-	28420,
-	26667,
-	16015,
-	16015,
-	16015,
-	26667,
-	16015,
 	-1,
 	-1,
-	28316,
 	-1,
 	-1,
 	-1,
@@ -510,8 +519,17 @@ static const int32_t s_InvokerIndices[245] =
 	-1,
 	-1,
 	-1,
+	16190,
+	28795,
+	27028,
+	16262,
+	16262,
+	16262,
+	27028,
+	16262,
 	-1,
 	-1,
+	28690,
 	-1,
 	-1,
 	-1,
@@ -538,112 +556,133 @@ static const int32_t s_InvokerIndices[245] =
 	-1,
 	-1,
 	-1,
-	16260,
-	16260,
-	16260,
-	12214,
-	26303,
-	8683,
-	10502,
-	16260,
-	8614,
-	9102,
-	9102,
-	16260,
-	5056,
-	1043,
-	16260,
-	16260,
-	16260,
-	16260,
-	16260,
-	16260,
-	16260,
-	16235,
-	16260,
-	16260,
-	16260,
-	27095,
-	16260,
-	12073,
-	15804,
-	15804,
-	15804,
-	15943,
-	15943,
-	15943,
-	15943,
-	15943,
-	15943,
-	12214,
-	15943,
-	15804,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	16509,
+	16509,
+	16509,
+	12391,
+	26651,
+	8796,
+	10646,
+	16509,
+	8727,
+	9219,
+	9219,
+	16509,
+	5094,
+	1048,
+	16509,
+	16509,
+	16509,
+	16509,
+	16509,
+	16509,
+	16509,
+	16484,
+	16509,
+	16509,
+	16509,
+	27463,
+	16509,
+	12248,
+	16049,
+	16049,
+	16049,
+	16190,
+	16190,
+	16190,
+	16190,
+	16190,
+	16190,
+	12391,
+	16190,
+	16049,
+	-1,
 };
-static const Il2CppTokenRangePair s_rgctxIndices[63] = 
+static const Il2CppTokenRangePair s_rgctxIndices[69] = 
 {
-	{ 0x02000005, { 208, 6 } },
-	{ 0x02000006, { 214, 14 } },
-	{ 0x02000007, { 232, 12 } },
-	{ 0x02000008, { 248, 17 } },
-	{ 0x02000009, { 269, 20 } },
-	{ 0x0200000A, { 295, 17 } },
-	{ 0x0200000B, { 318, 22 } },
-	{ 0x0200000C, { 346, 4 } },
-	{ 0x0200000D, { 350, 8 } },
-	{ 0x0200000E, { 358, 14 } },
-	{ 0x0200000F, { 372, 9 } },
-	{ 0x02000010, { 381, 7 } },
-	{ 0x02000012, { 388, 4 } },
-	{ 0x02000014, { 392, 14 } },
-	{ 0x02000016, { 406, 7 } },
-	{ 0x02000017, { 417, 10 } },
-	{ 0x02000018, { 427, 14 } },
-	{ 0x02000019, { 441, 5 } },
-	{ 0x0200001A, { 446, 15 } },
-	{ 0x0200001B, { 461, 11 } },
-	{ 0x02000028, { 472, 5 } },
-	{ 0x0200002B, { 477, 45 } },
-	{ 0x0200002D, { 522, 7 } },
-	{ 0x06000007, { 0, 12 } },
-	{ 0x06000008, { 12, 14 } },
-	{ 0x06000009, { 26, 5 } },
-	{ 0x0600000A, { 31, 7 } },
-	{ 0x0600000B, { 38, 6 } },
-	{ 0x0600000C, { 44, 4 } },
-	{ 0x0600000D, { 48, 3 } },
-	{ 0x0600000E, { 51, 4 } },
-	{ 0x0600000F, { 55, 2 } },
-	{ 0x06000010, { 57, 3 } },
-	{ 0x06000011, { 60, 3 } },
-	{ 0x06000012, { 63, 10 } },
-	{ 0x06000013, { 73, 6 } },
-	{ 0x06000014, { 79, 3 } },
-	{ 0x06000015, { 82, 6 } },
-	{ 0x06000016, { 88, 15 } },
-	{ 0x06000017, { 103, 2 } },
-	{ 0x06000018, { 105, 3 } },
-	{ 0x06000019, { 108, 9 } },
-	{ 0x0600001A, { 117, 7 } },
-	{ 0x0600001B, { 124, 9 } },
-	{ 0x0600001C, { 133, 7 } },
-	{ 0x0600001D, { 140, 9 } },
-	{ 0x0600001E, { 149, 7 } },
-	{ 0x06000021, { 156, 4 } },
-	{ 0x06000022, { 160, 3 } },
-	{ 0x06000023, { 163, 7 } },
-	{ 0x06000024, { 170, 7 } },
-	{ 0x06000025, { 177, 5 } },
-	{ 0x06000026, { 182, 7 } },
-	{ 0x06000027, { 189, 6 } },
-	{ 0x06000028, { 195, 10 } },
-	{ 0x0600002B, { 205, 3 } },
-	{ 0x0600003B, { 228, 4 } },
-	{ 0x06000040, { 244, 4 } },
-	{ 0x06000045, { 265, 4 } },
-	{ 0x0600004B, { 289, 6 } },
-	{ 0x06000050, { 312, 6 } },
-	{ 0x06000055, { 340, 6 } },
-	{ 0x06000087, { 413, 4 } },
+	{ 0x02000005, { 228, 6 } },
+	{ 0x02000006, { 234, 14 } },
+	{ 0x02000007, { 252, 12 } },
+	{ 0x02000008, { 268, 17 } },
+	{ 0x02000009, { 289, 20 } },
+	{ 0x0200000A, { 315, 17 } },
+	{ 0x0200000B, { 338, 22 } },
+	{ 0x0200000C, { 366, 4 } },
+	{ 0x0200000D, { 370, 8 } },
+	{ 0x0200000E, { 378, 11 } },
+	{ 0x0200000F, { 389, 14 } },
+	{ 0x02000010, { 403, 9 } },
+	{ 0x02000011, { 412, 7 } },
+	{ 0x02000013, { 419, 4 } },
+	{ 0x02000015, { 423, 14 } },
+	{ 0x02000017, { 437, 7 } },
+	{ 0x02000018, { 448, 10 } },
+	{ 0x02000019, { 458, 14 } },
+	{ 0x0200001A, { 472, 5 } },
+	{ 0x0200001B, { 477, 15 } },
+	{ 0x0200001C, { 492, 11 } },
+	{ 0x02000029, { 503, 5 } },
+	{ 0x0200002C, { 508, 45 } },
+	{ 0x0200002E, { 553, 7 } },
+	{ 0x06000008, { 0, 12 } },
+	{ 0x06000009, { 12, 14 } },
+	{ 0x0600000A, { 26, 5 } },
+	{ 0x0600000B, { 31, 7 } },
+	{ 0x0600000C, { 38, 6 } },
+	{ 0x0600000D, { 44, 4 } },
+	{ 0x0600000E, { 48, 2 } },
+	{ 0x0600000F, { 50, 3 } },
+	{ 0x06000010, { 53, 3 } },
+	{ 0x06000011, { 56, 4 } },
+	{ 0x06000012, { 60, 2 } },
+	{ 0x06000013, { 62, 3 } },
+	{ 0x06000014, { 65, 3 } },
+	{ 0x06000015, { 68, 10 } },
+	{ 0x06000016, { 78, 6 } },
+	{ 0x06000017, { 84, 3 } },
+	{ 0x06000018, { 87, 6 } },
+	{ 0x06000019, { 93, 15 } },
+	{ 0x0600001A, { 108, 2 } },
+	{ 0x0600001B, { 110, 3 } },
+	{ 0x0600001C, { 113, 9 } },
+	{ 0x0600001D, { 122, 7 } },
+	{ 0x0600001E, { 129, 9 } },
+	{ 0x0600001F, { 138, 7 } },
+	{ 0x06000020, { 145, 9 } },
+	{ 0x06000021, { 154, 7 } },
+	{ 0x06000022, { 161, 7 } },
+	{ 0x06000025, { 168, 4 } },
+	{ 0x06000026, { 172, 3 } },
+	{ 0x06000027, { 175, 7 } },
+	{ 0x06000028, { 182, 7 } },
+	{ 0x06000029, { 189, 5 } },
+	{ 0x0600002A, { 194, 7 } },
+	{ 0x0600002B, { 201, 6 } },
+	{ 0x0600002C, { 207, 10 } },
+	{ 0x0600002D, { 217, 8 } },
+	{ 0x06000030, { 225, 3 } },
+	{ 0x06000040, { 248, 4 } },
+	{ 0x06000045, { 264, 4 } },
+	{ 0x0600004A, { 285, 4 } },
+	{ 0x06000050, { 309, 6 } },
+	{ 0x06000055, { 332, 6 } },
+	{ 0x0600005A, { 360, 6 } },
+	{ 0x06000096, { 444, 4 } },
+	{ 0x06000105, { 560, 5 } },
 };
 extern const uint32_t g_rgctx_IEnumerable_1_t3AF8F557A5415169D4617DBCB1364D33309B7891;
 extern const uint32_t g_rgctx_Func_2_tD2F5833EE6E6464E0A5DF0D394FCC308F9B20D62;
@@ -693,6 +732,11 @@ extern const uint32_t g_rgctx_IOrderedEnumerable_1_tE159F36B861ADE6AFF40DE4B62A4
 extern const uint32_t g_rgctx_Func_2_t8D8722F1BF0A84E2569C81C8FD4E645FECFE8F3F;
 extern const uint32_t g_rgctx_IOrderedEnumerable_1_CreateOrderedEnumerable_TisTKey_tE566BC5F30D586A72EF9066D4835B59020C31C7D_m7464B73CF6332FE45471C72ECF4BB249382F0D01;
 extern const uint32_t g_rgctx_IComparer_1_t5112BFCDC575A74107526820B3E2328FECA467CE;
+extern const uint32_t g_rgctx_IEnumerable_1_tD6E1117EC513F8A33BE8FB965913E333AC915E8A;
+extern const uint32_t g_rgctx_Enumerable_ConcatIterator_TisTSource_t83DE0D78F8E1E27E37EDABBDAD56DF735504BA41_mFF7EFE61A3A1BDDBEE8F13221C43E09E9A5425D3;
+extern const uint32_t g_rgctx_U3CConcatIteratorU3Ed__59_1_tFA3D2A012D0586B1F7DCB2C8031D5BD14DC300F0;
+extern const uint32_t g_rgctx_U3CConcatIteratorU3Ed__59_1__ctor_m265B9BCE2FFEDCC5BA7B67DDA927A668E5520E52;
+extern const uint32_t g_rgctx_IEnumerable_1_tED8B70940A7458E8C2AE6986BFE99ADA582BEC6B;
 extern const uint32_t g_rgctx_IEnumerable_1_tE2FEA40721CEF0234550AEFA0F716A579F18AC61;
 extern const uint32_t g_rgctx_Enumerable_DistinctIterator_TisTSource_tE445F62DD15B96508EDA86F1C195536B774FFCDB_mFC41AF9DA3F7002B250E5752FE1C3033143A6D53;
 extern const uint32_t g_rgctx_IEqualityComparer_1_tACC8EB961CBAC89AAA7E16E50D5BA9E059C514C5;
@@ -794,6 +838,13 @@ extern const uint32_t g_rgctx_TSource_t9CDF1683BBAF6959730EB0E7BA6E1D017F28525F;
 extern const uint32_t g_rgctx_IEnumerable_1_GetEnumerator_mBD3501BF9140CF73945F0497493A6C3FD504A59B;
 extern const uint32_t g_rgctx_IEnumerator_1_t915DA07A8E8090EBFC5C149A9629615E0EDDA4C0;
 extern const uint32_t g_rgctx_IEnumerator_1_get_Current_m6AE3FC6684B1E871587122CAFA8744A391B247B5;
+extern const uint32_t g_rgctx_IEnumerable_1_tEF986F81DB6A3163CFD7CDAA423612D3C77639CC;
+extern const uint32_t g_rgctx_Func_2_t3B2B88FD78F5F69347CF2269307A59AC322C79C3;
+extern const uint32_t g_rgctx_TSource_tDB7560504D1444B04B810E21A8234D9890BD269C;
+extern const uint32_t g_rgctx_IEnumerable_1_GetEnumerator_m6FB8D118A5176C69DA8D12EE01C540A380D0CA88;
+extern const uint32_t g_rgctx_IEnumerator_1_t6F6571CF0B132A4B653D0A40A4193F23DEEC3FD9;
+extern const uint32_t g_rgctx_IEnumerator_1_get_Current_m69FFBE7376E424D93345AD43D1E5D533855DA21A;
+extern const uint32_t g_rgctx_Func_2_Invoke_mEB89293A67FE90E3AB9DAD0E7E982413D7D44A4D;
 extern const uint32_t g_rgctx_IEnumerable_1_t0E8ED1C5E9F9674EE412B3F4016F79FFC9A7B651;
 extern const uint32_t g_rgctx_IList_1_t7D2FB2D98511062B53ABE053BD8F986D0819B5A5;
 extern const uint32_t g_rgctx_IList_1_get_Item_m691C95F6BF5687B3996866CDCE5D41CB78556F82;
@@ -850,6 +901,14 @@ extern const uint32_t g_rgctx_IEnumerator_1_t9DF8767078BE055C6FAF64E02370FECE881
 extern const uint32_t g_rgctx_IEnumerator_1_get_Current_m552C8A44C35954659B21BF216ADCB1BDADDF7FB0;
 extern const uint32_t g_rgctx_TSource_tC696190237F12C25E3F829D6697FF5BC8E898502;
 extern const uint32_t g_rgctx_IEqualityComparer_1_Equals_mBA41CDA0188EDB9E4464E08B7C9FCE7BD9B6F3A4;
+extern const uint32_t g_rgctx_IEnumerable_1_t5D66A3AA48971C5DF2C35DE980FECD70FCBC1C77;
+extern const uint32_t g_rgctx_Func_3_t6A75EE863BAA1208C34730A3D7ABD44B854ABF05;
+extern const uint32_t g_rgctx_TAccumulate_tF1C3C1580805029D7D608FFA859A42A310E79981;
+extern const uint32_t g_rgctx_IEnumerable_1_GetEnumerator_m67887020B92CEDC047B36EFFAC5F1FE70C4F719C;
+extern const uint32_t g_rgctx_IEnumerator_1_t336D07D12BEC931CBF7E201C23B732465C546008;
+extern const uint32_t g_rgctx_IEnumerator_1_get_Current_m1BF615DD6BEA9891D31855ACB1AEB5D9186DE579;
+extern const uint32_t g_rgctx_TSource_tDF7E850D59011D381BAA9F149EB6C0386ACE6888;
+extern const uint32_t g_rgctx_Func_3_Invoke_mF668F571444C233C1C536E3273A324005BBA5986;
 extern const uint32_t g_rgctx_IEnumerable_1_tA1664FE27A3D2F0011A32FA06D8296D0C399B280;
 extern const uint32_t g_rgctx_Func_2_t0CDE3FC5519CE823271633D82D94085A13523C11;
 extern const uint32_t g_rgctx_Enumerable_Select_TisTSource_tF87D24CDBA550DEE35EB9FA1FA8D057E4B578FE1_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m352AFE4BDA32912D188376BEEC003C440A1ECEF6;
@@ -1003,6 +1062,17 @@ extern const uint32_t g_rgctx_Func_2_Invoke_m176EFBF601E4DFA96422134D1F9C9A90B94
 extern const uint32_t g_rgctx_TMiddle_t34F72DBAB95AE3EC84C8E5B47A243665C8CD6140;
 extern const uint32_t g_rgctx_Func_2_Invoke_mE58690AB3F029696906A136F1FFDCB60D54D4C85;
 extern const uint32_t g_rgctx_TResult_t91822A9663D50763CEE23B708B1DE99BAE9ED949;
+extern const uint32_t g_rgctx_U3CConcatIteratorU3Ed__59_1_t6B9159B2B6E6590053FFC4772E2700373B704BED;
+extern const uint32_t g_rgctx_U3CConcatIteratorU3Ed__59_1_U3CU3Em__Finally1_m855ECF262BF66EF779953B732DD51C49B8C253C9;
+extern const uint32_t g_rgctx_U3CConcatIteratorU3Ed__59_1_U3CU3Em__Finally2_mA55273A7F14F451E2E67CC208574DDFA0F0AEABC;
+extern const uint32_t g_rgctx_IEnumerable_1_tBA439928ABE381586F59C25AAC6F0A82D6A48074;
+extern const uint32_t g_rgctx_IEnumerable_1_GetEnumerator_mD859809C9A1D22E74E591BDEDC945F115CC35CEB;
+extern const uint32_t g_rgctx_IEnumerator_1_t6978666ACC6D0AC8CD44F1C28717C5B48599FA07;
+extern const uint32_t g_rgctx_IEnumerator_1_get_Current_m2D8693687F396085A6180DBAF60FF3F1D306BB99;
+extern const uint32_t g_rgctx_TSource_t77C0F1441A61CA737E90F29C2D4D86A97A3592B5;
+extern const uint32_t g_rgctx_U3CConcatIteratorU3Ed__59_1_System_IDisposable_Dispose_m859EA40F0E059E2988F395C5F4E462EC78C99126;
+extern const uint32_t g_rgctx_U3CConcatIteratorU3Ed__59_1__ctor_mBDA56E2CE67CB94C7362E8BDF0E6E1A25ECA51C3;
+extern const uint32_t g_rgctx_U3CConcatIteratorU3Ed__59_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m088A3B9B5DD75678CF64ED6CEBB3F3F50C984415;
 extern const uint32_t g_rgctx_U3CDistinctIteratorU3Ed__68_1_t9F1140F3B4BD52639A46DEAC9764A78092C97305;
 extern const uint32_t g_rgctx_U3CDistinctIteratorU3Ed__68_1_U3CU3Em__Finally1_m5A1FD8F557D9372B7207DA439D3F5400A5D680AB;
 extern const uint32_t g_rgctx_IEqualityComparer_1_t84EC52F09ECAEA4C618F813D107FD87A7F30C55F;
@@ -1174,7 +1244,12 @@ extern const uint32_t g_rgctx_SlotU5BU5D_t60EAC05F1274FA013F450CFD354680AA56C10E
 extern const uint32_t g_rgctx_Slot_t58F6F802D1D0CF12016B76609C3A54B33273FD13;
 extern const uint32_t g_rgctx_Enumerator_get_Current_m6F22509C5AEA1EA15942F7F9C9866256CB3EA347;
 extern const uint32_t g_rgctx_Enumerator_tB091A59F0E047A76EF2099D441944326FE3C0B97;
-static const Il2CppRGCTXDefinition s_rgctxValues[529] = 
+extern const uint32_t g_rgctx_Task_1_t469C83F4D45A95FDEBF803F34B9C5799CCFE87BC;
+extern const uint32_t g_rgctx_Task_1_get_Result_mF3C7FC01C2E5323C40953CC309EB9F123D198C64;
+extern const uint32_t g_rgctx_Task_1_t46A9CF1AE85919724373D21FA0A46C603A152238;
+extern const uint32_t g_rgctx_Task_FromCanceled_TisTResult_tDEC99DE5A2FCE1E0F89D438D15010530E50F66BA_mA744696BCE87DB77EA198527BAA6D7C7BADDC97C;
+extern const uint32_t g_rgctx_Task_CreateUnwrapPromise_TisTResult_tDEC99DE5A2FCE1E0F89D438D15010530E50F66BA_mC6FD58D47A69FFB032F6B8DA0D9727722780A9B9;
+static const Il2CppRGCTXDefinition s_rgctxValues[565] = 
 {
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerable_1_t3AF8F557A5415169D4617DBCB1364D33309B7891 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Func_2_tD2F5833EE6E6464E0A5DF0D394FCC308F9B20D62 },
@@ -1224,6 +1299,11 @@ static const Il2CppRGCTXDefinition s_rgctxValues[529] =
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Func_2_t8D8722F1BF0A84E2569C81C8FD4E645FECFE8F3F },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IOrderedEnumerable_1_CreateOrderedEnumerable_TisTKey_tE566BC5F30D586A72EF9066D4835B59020C31C7D_m7464B73CF6332FE45471C72ECF4BB249382F0D01 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IComparer_1_t5112BFCDC575A74107526820B3E2328FECA467CE },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerable_1_tD6E1117EC513F8A33BE8FB965913E333AC915E8A },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Enumerable_ConcatIterator_TisTSource_t83DE0D78F8E1E27E37EDABBDAD56DF735504BA41_mFF7EFE61A3A1BDDBEE8F13221C43E09E9A5425D3 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_U3CConcatIteratorU3Ed__59_1_tFA3D2A012D0586B1F7DCB2C8031D5BD14DC300F0 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_U3CConcatIteratorU3Ed__59_1__ctor_m265B9BCE2FFEDCC5BA7B67DDA927A668E5520E52 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerable_1_tED8B70940A7458E8C2AE6986BFE99ADA582BEC6B },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerable_1_tE2FEA40721CEF0234550AEFA0F716A579F18AC61 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Enumerable_DistinctIterator_TisTSource_tE445F62DD15B96508EDA86F1C195536B774FFCDB_mFC41AF9DA3F7002B250E5752FE1C3033143A6D53 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEqualityComparer_1_tACC8EB961CBAC89AAA7E16E50D5BA9E059C514C5 },
@@ -1325,6 +1405,13 @@ static const Il2CppRGCTXDefinition s_rgctxValues[529] =
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IEnumerable_1_GetEnumerator_mBD3501BF9140CF73945F0497493A6C3FD504A59B },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_t915DA07A8E8090EBFC5C149A9629615E0EDDA4C0 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IEnumerator_1_get_Current_m6AE3FC6684B1E871587122CAFA8744A391B247B5 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerable_1_tEF986F81DB6A3163CFD7CDAA423612D3C77639CC },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Func_2_t3B2B88FD78F5F69347CF2269307A59AC322C79C3 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TSource_tDB7560504D1444B04B810E21A8234D9890BD269C },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IEnumerable_1_GetEnumerator_m6FB8D118A5176C69DA8D12EE01C540A380D0CA88 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_t6F6571CF0B132A4B653D0A40A4193F23DEEC3FD9 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IEnumerator_1_get_Current_m69FFBE7376E424D93345AD43D1E5D533855DA21A },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Func_2_Invoke_mEB89293A67FE90E3AB9DAD0E7E982413D7D44A4D },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerable_1_t0E8ED1C5E9F9674EE412B3F4016F79FFC9A7B651 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IList_1_t7D2FB2D98511062B53ABE053BD8F986D0819B5A5 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IList_1_get_Item_m691C95F6BF5687B3996866CDCE5D41CB78556F82 },
@@ -1381,6 +1468,14 @@ static const Il2CppRGCTXDefinition s_rgctxValues[529] =
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IEnumerator_1_get_Current_m552C8A44C35954659B21BF216ADCB1BDADDF7FB0 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TSource_tC696190237F12C25E3F829D6697FF5BC8E898502 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IEqualityComparer_1_Equals_mBA41CDA0188EDB9E4464E08B7C9FCE7BD9B6F3A4 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerable_1_t5D66A3AA48971C5DF2C35DE980FECD70FCBC1C77 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Func_3_t6A75EE863BAA1208C34730A3D7ABD44B854ABF05 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TAccumulate_tF1C3C1580805029D7D608FFA859A42A310E79981 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IEnumerable_1_GetEnumerator_m67887020B92CEDC047B36EFFAC5F1FE70C4F719C },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_t336D07D12BEC931CBF7E201C23B732465C546008 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IEnumerator_1_get_Current_m1BF615DD6BEA9891D31855ACB1AEB5D9186DE579 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TSource_tDF7E850D59011D381BAA9F149EB6C0386ACE6888 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Func_3_Invoke_mF668F571444C233C1C536E3273A324005BBA5986 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerable_1_tA1664FE27A3D2F0011A32FA06D8296D0C399B280 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Func_2_t0CDE3FC5519CE823271633D82D94085A13523C11 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Enumerable_Select_TisTSource_tF87D24CDBA550DEE35EB9FA1FA8D057E4B578FE1_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m352AFE4BDA32912D188376BEEC003C440A1ECEF6 },
@@ -1534,6 +1629,17 @@ static const Il2CppRGCTXDefinition s_rgctxValues[529] =
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TMiddle_t34F72DBAB95AE3EC84C8E5B47A243665C8CD6140 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Func_2_Invoke_mE58690AB3F029696906A136F1FFDCB60D54D4C85 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TResult_t91822A9663D50763CEE23B708B1DE99BAE9ED949 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_U3CConcatIteratorU3Ed__59_1_t6B9159B2B6E6590053FFC4772E2700373B704BED },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_U3CConcatIteratorU3Ed__59_1_U3CU3Em__Finally1_m855ECF262BF66EF779953B732DD51C49B8C253C9 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_U3CConcatIteratorU3Ed__59_1_U3CU3Em__Finally2_mA55273A7F14F451E2E67CC208574DDFA0F0AEABC },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerable_1_tBA439928ABE381586F59C25AAC6F0A82D6A48074 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IEnumerable_1_GetEnumerator_mD859809C9A1D22E74E591BDEDC945F115CC35CEB },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_t6978666ACC6D0AC8CD44F1C28717C5B48599FA07 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IEnumerator_1_get_Current_m2D8693687F396085A6180DBAF60FF3F1D306BB99 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TSource_t77C0F1441A61CA737E90F29C2D4D86A97A3592B5 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_U3CConcatIteratorU3Ed__59_1_System_IDisposable_Dispose_m859EA40F0E059E2988F395C5F4E462EC78C99126 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_U3CConcatIteratorU3Ed__59_1__ctor_mBDA56E2CE67CB94C7362E8BDF0E6E1A25ECA51C3 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_U3CConcatIteratorU3Ed__59_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m088A3B9B5DD75678CF64ED6CEBB3F3F50C984415 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_U3CDistinctIteratorU3Ed__68_1_t9F1140F3B4BD52639A46DEAC9764A78092C97305 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_U3CDistinctIteratorU3Ed__68_1_U3CU3Em__Finally1_m5A1FD8F557D9372B7207DA439D3F5400A5D680AB },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEqualityComparer_1_t84EC52F09ECAEA4C618F813D107FD87A7F30C55F },
@@ -1705,21 +1811,26 @@ static const Il2CppRGCTXDefinition s_rgctxValues[529] =
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Slot_t58F6F802D1D0CF12016B76609C3A54B33273FD13 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Enumerator_get_Current_m6F22509C5AEA1EA15942F7F9C9866256CB3EA347 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Enumerator_tB091A59F0E047A76EF2099D441944326FE3C0B97 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Task_1_t469C83F4D45A95FDEBF803F34B9C5799CCFE87BC },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Task_1_get_Result_mF3C7FC01C2E5323C40953CC309EB9F123D198C64 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Task_1_t46A9CF1AE85919724373D21FA0A46C603A152238 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Task_FromCanceled_TisTResult_tDEC99DE5A2FCE1E0F89D438D15010530E50F66BA_mA744696BCE87DB77EA198527BAA6D7C7BADDC97C },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Task_CreateUnwrapPromise_TisTResult_tDEC99DE5A2FCE1E0F89D438D15010530E50F66BA_mC6FD58D47A69FFB032F6B8DA0D9727722780A9B9 },
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_System_Core_CodeGenModule;
 const Il2CppCodeGenModule g_System_Core_CodeGenModule = 
 {
 	"System.Core.dll",
-	245,
+	261,
 	s_methodPointers,
 	3,
 	s_adjustorThunks,
 	s_InvokerIndices,
 	0,
 	NULL,
-	63,
+	69,
 	s_rgctxIndices,
-	529,
+	565,
 	s_rgctxValues,
 	NULL,
 	NULL,
