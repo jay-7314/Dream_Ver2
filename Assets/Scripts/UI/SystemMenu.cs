@@ -78,7 +78,7 @@ public class SystemMenu : MonoBehaviour
     void RefreshSkipLabel()
     {
         if (skipLabel == null) return;
-        skipLabel.text = "Stage 1 설명 : " + (GameSettings.SkipStage1Talk ? "끔" : "켬");
+        skipLabel.text = "대사 : " + (GameSettings.SkipStage1Talk ? "건너뛰기" : "보기");
     }
 
     void RefreshUnSaved()

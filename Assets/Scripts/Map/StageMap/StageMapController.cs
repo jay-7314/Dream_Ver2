@@ -22,6 +22,7 @@ public class StageMapController : MonoBehaviour
     int currentIndex;
     bool moving;
     bool infoReady;
+    bool initialized;
 
     void Awake()
     {
@@ -37,6 +38,14 @@ public class StageMapController : MonoBehaviour
 
     void Start()
     {
+        Init();
+    }
+
+    void Init()
+    {
+        if (initialized) return;
+        initialized = true;
+
         int index = Mathf.Clamp(SaveData.SelectedCharacter, 0, characters.Length - 1);
         marker.Setup(characters[index]);
 
@@ -58,6 +67,8 @@ public class StageMapController : MonoBehaviour
     // 대사가 끝났을 때(또는 대사가 없을 때) 안내창을 켠다
     public void ShowInfo()
     {
+        Init();
+
         if (infoReady) return;
         infoReady = true;
 

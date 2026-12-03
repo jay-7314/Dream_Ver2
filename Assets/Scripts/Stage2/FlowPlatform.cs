@@ -67,13 +67,19 @@ public class FlowPlatform : MonoBehaviour
         Camera cam = Camera.main;
         if (cam == null) return false;
 
-        float leftEdge = cam.transform.position.x - cam.orthographicSize * cam.aspect;
+        float halfWidth = cam.orthographicSize * cam.aspect;
+        float leftEdge = cam.transform.position.x - halfWidth;
+        float rightEdge = cam.transform.position.x + halfWidth;
         FlowPlatform best = null;
 
         foreach (FlowPlatform p in all)
         {
-            if (p.transform.position.x < leftEdge + 1f) continue;
-            if (best == null || p.transform.position.x < best.transform.position.x) best = p;
+            if (p == null || p.col == null) continue;
+
+            float x = p.transform.position.x;
+            if (x < leftEdge + 1f) continue;
+            if (x > rightEdge) continue;
+            if (best == null || x < best.transform.position.x) best = p;
         }
 
         if (best == null) return false;

@@ -176,6 +176,7 @@ GameObject:
   - component: {fileID: 2268521275214038775}
   - component: {fileID: 5703761910363671049}
   - component: {fileID: 306751440124802421}
+  - component: {fileID: -8346854044676672084}
   m_Layer: 8
   m_Name: SpearKnight
   m_TagString: Untagged
@@ -437,3 +438,16 @@ MonoBehaviour:
   radius: 0.9
   strength: 3
   heightRange: 1
+--- !u!114 &-8346854044676672084
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2967514057748172828}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0eb8ae4bf71f9034ebf55ab46775f5d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyFallRecover
+  saveInterval: 0.3

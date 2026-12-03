@@ -5,17 +5,35 @@ public class FallZone : MonoBehaviour
     [SerializeField] Transform respawnPoint;
     [SerializeField] float penaltyRatio = 0.1f;
 
-    private void OnTriggerEnter2D(Collider2D other)
+    void OnTriggerEnter2D(Collider2D other)
     {
-        if (!other.CompareTag("Player")) return;
+        if (!other.CompareTag("Player"))
+        {
+            EnemyFallRecover enemy = other.GetComponentInParent<EnemyFallRecover>();
+            if (enemy != null) enemy.Recover();
+            return;
+        }
 
         Health hp = other.GetComponent<Health>();
         if (hp != null) hp.FallPenalty(penaltyRatio);
 
         Vector3 pos;
-        if (!FlowPlatform.TryGetRespawn(out pos))
+        if (FlowPlatform.TryGetRespawn(out pos))
         {
-            pos = GameSession.hasRespawn ? GameSession.respawnPosition : respawnPoint.position;
+            Debug.Log("[FallZone] " + name + " FlowPlatform 위치 사용: " + pos);
+        }
+        else
+        {
+            if (GameSession.hasRespawn)
+            {
+                pos = GameSession.respawnPosition;
+                Debug.Log("[FallZone] " + name + " GameSession 저장 위치 사용: " + pos);
+            }
+            else
+            {
+                pos = respawnPoint.position;
+                Debug.Log("[FallZone] " + name + " 기본 사용: " + respawnPoint.name + " " + pos);
+            }
             if (StartPlatform.Instance != null) StartPlatform.Instance.SetVisible(true);
         }
 
@@ -25,5 +43,6 @@ public class FallZone : MonoBehaviour
     public void SetRespawn(Transform point)
     {
         respawnPoint = point;
+        Debug.Log("[FallZone] " + name + " 리스폰 변경 -> " + point.name + " " + point.position);
     }
 }

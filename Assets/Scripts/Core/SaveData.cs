@@ -32,16 +32,19 @@ public static class SaveData
     const string SkillOwnKey = "SkillOwn_";
     const string EquipKey = "EquipSkill_";
     const string SavedAtKey = "CloudSavedAt";
+    const string SkipTalkKey = "SkipTalk";
 
     public const int SkillSlotCount = 3;
     public const int MaxLevel = 30;
-    public const int PointsPerLevel = 2;
+    public const int PointsPerLevel = 3;
     public static event Action LeveledUp;
+    public static bool IsLoadedGame { get; private set; }
 
     // 스탯 포인트 1개가 올려 주는 양
     public const int HealthPerPoint = 1;
     public const int AttackPerPoint = 1;
     public const int DefensePerPoint = 1;
+
 
     static readonly string[] allKeys =
     {
@@ -51,7 +54,7 @@ public static class SaveData
         RewardCountKey + "4", RewardCountKey + "5",
         IntroKey, Npc1Key, Npc2Key, Npc3Key,StageSelectKey,
         LevelKey, ExpKey, StatPointKey,
-        StatHealthKey, StatAttackKey, StatDefenseKey,
+        StatHealthKey, StatAttackKey, StatDefenseKey,SkipTalkKey,
         SpentScoreKey,
         SkillOwnKey + "rage", SkillOwnKey + "fury", SkillOwnKey + "guard",
         SkillOwnKey + "bulwark", SkillOwnKey + "swift", SkillOwnKey + "gale",
@@ -84,6 +87,7 @@ public static class SaveData
     {
         CurrentSlot = Mathf.Clamp(slot, 0, SlotCount - 1);
         HasActiveSlot = true;
+        IsLoadedGame = true;
         Inventory.Reset();
     }
 
@@ -91,6 +95,7 @@ public static class SaveData
     {
         DeleteSlot(slot);
         SelectSlot(slot);
+        GameSettings.SkipStage1Talk = false;
         PlayerPrefs.SetInt(Key(slot, ExistsKey), 1);
         PlayerPrefs.SetInt(Key(slot, CharacterKey), characterIndex);
         PlayerPrefs.Save();
@@ -100,6 +105,7 @@ public static class SaveData
     {
         DeleteSlot(TempSlot);
         CurrentSlot = TempSlot;
+        GameSettings.SkipStage1Talk = false;
         Inventory.Reset();
         PlayerPrefs.SetInt(Key(TempSlot, CharacterKey), characterIndex);
         PlayerPrefs.Save();
@@ -353,6 +359,17 @@ public static class SaveData
     public static int StatPoints
     {
         get { return PlayerPrefs.GetInt(Key(StatPointKey), 0); }
+    }
+
+    // 대사 건너뛰기 (슬롯별로 저장)
+    public static bool SkipTalk
+    {
+        get { return PlayerPrefs.GetInt(Key(SkipTalkKey), 0) == 1; }
+        set
+        {
+            PlayerPrefs.SetInt(Key(SkipTalkKey), value ? 1 : 0);
+            PlayerPrefs.Save();
+        }
     }
 
     // 다음 레벨로 가는 데 필요한 경험치 (50, 75, 100 ...)
