@@ -8921,6 +8921,7 @@ MonoBehaviour:
   moveSpeed: 4
   groundCheck: {fileID: 1267342097}
   groundCheckRadius: 0.2
+  groundBoxHeight: 0.15
   groundLayer:
     serializedVersion: 2
     m_Bits: 64

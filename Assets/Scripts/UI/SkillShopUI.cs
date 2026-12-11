@@ -62,6 +62,7 @@ public class SkillShopUI : MonoBehaviour
     {
         if (index >= skills.Length) return;
         selected = index;
+        messageText.text = "";
         ShowDetail(skills[index]);
     }
 
@@ -77,7 +78,11 @@ public class SkillShopUI : MonoBehaviour
 
         nameText.text = skill.displayName;
         descText.text = $"{skill.description}\nMP {skill.mpCost} / 쿨타임 {skill.cooldown}초";
-        priceText.text = SaveData.HasSkill(skill.skillId) ? "보유 중" : $"가격 {skill.scorePrice}점";
+
+        if (SaveData.HasSkill(skill.skillId))
+            priceText.text = "보유 중";
+        else
+            priceText.text = $"가격 {skill.scorePrice}점 (보유 {SaveData.AvailableScore}점)";
     }
 
     public void OnBuyPressed()
@@ -99,7 +104,8 @@ public class SkillShopUI : MonoBehaviour
         }
         else
         {
-            messageText.text = "점수가 부족합니다.";
+            int lack = skill.scorePrice - SaveData.AvailableScore;
+            messageText.text = $"점수가 부족합니다. ({lack}점 부족)";
         }
 
         Refresh();

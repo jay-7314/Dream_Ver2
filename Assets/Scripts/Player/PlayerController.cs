@@ -7,6 +7,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float moveSpeed = 6f;
     [SerializeField] private Transform groundCheck;
     [SerializeField] private float groundCheckRadius = 0.1f;
+    [SerializeField] float groundBoxHeight = 0.15f;
     [SerializeField] private LayerMask groundLayer;
     [SerializeField] private float jumpPower = 14f;
     [SerializeField] private float coyoteTime = 0.1f;
@@ -97,7 +98,7 @@ public class PlayerController : MonoBehaviour
         }
 
         // 3) 땅 판정
-        bool grounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
+        bool grounded = CheckGround();
         if (grounded != isGround)
         {
             isGround = grounded;
@@ -168,6 +169,15 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    // 캐릭터 충돌영역의 맨 아래를 기준으로 땅을 검사한다. (캐릭터마다 충돌영역이 달라도 같은 기준으로 동작)
+    bool CheckGround()
+    {
+        Bounds b = col.bounds;
+        Vector2 center = new Vector2(b.center.x, b.min.y - 0.05f);
+        Vector2 size = new Vector2(b.size.x * 0.9f, groundBoxHeight);
+        return Physics2D.OverlapBox(center, size, 0f, groundLayer);
+    }
+
     public void SetInputLocked(bool locked)
     {
         inputLocked = locked;
@@ -205,7 +215,7 @@ public class PlayerController : MonoBehaviour
         foreach (Collider2D h in hits)
         {
             ShieldGuard guard = h.GetComponent<ShieldGuard>();
-            if(guard!= null && guard.Blocks(transform.position))
+            if (guard != null && guard.Blocks(transform.position))
             {
                 guard.OnBlocked();
                 KnockBack(new Vector2(-facing * blockBouncePower, blockBounceUp), blockBounceTime);
@@ -215,10 +225,10 @@ public class PlayerController : MonoBehaviour
             if (hp == null || !hp.TakeDamage(attackDamage + (equipStats != null ? equipStats.AttackBonus : 0))) continue;
 
             IKnockbackable knockable = h.GetComponent<IKnockbackable>();
-            if(knockable != null && !hp.IsDead)
+            if (knockable != null && !hp.IsDead)
             {
                 knockable.KnockBack(new Vector2(facing * enemyKnockbackPower, enemyKnockbackUp), enemyKnockbackTime);
-            } 
+            }
         }
     }
 
@@ -235,6 +245,12 @@ public class PlayerController : MonoBehaviour
 
     private void OnDrawGizmosSelected()
     {
+        if (col != null)
+        {
+            Bounds b = col.bounds;
+            Gizmos.color = Color.green;
+            Gizmos.DrawWireCube(new Vector3(b.center.x, b.min.y - 0.05f, 0f), new Vector3(b.size.x * 0.9f, groundBoxHeight, 0f));
+        }
         if (attackPoint == null) return;
         Gizmos.color = Color.red;
         Gizmos.DrawWireCube(attackPoint.position, attackSize);
