@@ -483,6 +483,7 @@ extern void PlayerController_get_IsFalling_m9B645798333AB74042F83536AAA6FB52A5A7
 extern void PlayerController_Awake_m82639826DE098DC447C79B43900C5F2A630B3DC3 (void);
 extern void PlayerController_Update_m1F4051EB5BCBCCE5EEE2E3E49B7E278C3B14EC33 (void);
 extern void PlayerController_FixedUpdate_m6D906D8B13844542B81CC49BA19760F747CEC8C0 (void);
+extern void PlayerController_CheckGround_mBC449D9D86DAD1F7B6D2C51B63417A751028A6B5 (void);
 extern void PlayerController_SetInputLocked_m6D5545FFD171D8972F00DA0CE246132803FB1147 (void);
 extern void PlayerController_Respawn_mB8A098A2C019B383B998445DFFFEABDFA4ADEA6E (void);
 extern void PlayerController_SetFacing_m1CFC727217CAFAA569A4A4DE3D2FDDD76BA19A14 (void);
@@ -845,7 +846,7 @@ extern void U3CShowU3Ed__3_System_Collections_IEnumerator_Reset_m54A0AB7E99B90CD
 extern void U3CShowU3Ed__3_System_Collections_IEnumerator_get_Current_mED543E76A7C2F89B3CF2453BF8AC13FD3FACA736 (void);
 extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (void);
 extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (void);
-static Il2CppMethodPointer s_methodPointers[840] = 
+static Il2CppMethodPointer s_methodPointers[841] = 
 {
 	AdManager_Awake_m43FB07FA2AFD8129346852990F3C6BA0825E6A35,
 	AdManager_Start_m4E5948C8F51FF51E0323BADFECF66102FCDDD862,
@@ -1325,6 +1326,7 @@ static Il2CppMethodPointer s_methodPointers[840] =
 	PlayerController_Awake_m82639826DE098DC447C79B43900C5F2A630B3DC3,
 	PlayerController_Update_m1F4051EB5BCBCCE5EEE2E3E49B7E278C3B14EC33,
 	PlayerController_FixedUpdate_m6D906D8B13844542B81CC49BA19760F747CEC8C0,
+	PlayerController_CheckGround_mBC449D9D86DAD1F7B6D2C51B63417A751028A6B5,
 	PlayerController_SetInputLocked_m6D5545FFD171D8972F00DA0CE246132803FB1147,
 	PlayerController_Respawn_mB8A098A2C019B383B998445DFFFEABDFA4ADEA6E,
 	PlayerController_SetFacing_m1CFC727217CAFAA569A4A4DE3D2FDDD76BA19A14,
@@ -1715,7 +1717,7 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[12] =
 	{ 0x06000030, U3CUploadU3Ed__9_MoveNext_m1DD44500195AAFFBA892DE6DC7E53101D79745FC_AdjustorThunk },
 	{ 0x06000031, U3CUploadU3Ed__9_SetStateMachine_mF4EBFFC2B53B7F9D2FDBFE288E68C5BE6F0EBCD4_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[840] = 
+static const int32_t s_InvokerIndices[841] = 
 {
 	16509,
 	16509,
@@ -2033,7 +2035,7 @@ static const int32_t s_InvokerIndices[840] =
 	22827,
 	26853,
 	22827,
-	18925,
+	18926,
 	22796,
 	28795,
 	28795,
@@ -2195,6 +2197,7 @@ static const int32_t s_InvokerIndices[840] =
 	16509,
 	16509,
 	16509,
+	16049,
 	12248,
 	12684,
 	12569,
@@ -2562,7 +2565,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	840,
+	841,
 	s_methodPointers,
 	12,
 	s_adjustorThunks,

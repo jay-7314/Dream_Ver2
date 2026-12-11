@@ -51600,6 +51600,7 @@ struct PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95  : public Mono
 	float ___moveSpeed;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___groundCheck;
 	float ___groundCheckRadius;
+	float ___groundBoxHeight;
 	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___groundLayer;
 	float ___jumpPower;
 	float ___coyoteTime;
