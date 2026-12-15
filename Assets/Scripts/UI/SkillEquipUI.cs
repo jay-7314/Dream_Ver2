@@ -27,7 +27,7 @@ public class SkillEquipUI : MonoBehaviour
         {
             TextMeshProUGUI label = slotButtons[i].GetComponentInChildren<TextMeshProUGUI>();
             SkillData equipped = FindSkill(SaveData.GetEquippedSkill(i));
-            label.text = equipped != null ? equipped.displayName : "비어 있음";
+            label.text = equipped != null ? LocTr.Of(equipped.displayName) : Loc.Get("skill.empty");
         }
     }
 

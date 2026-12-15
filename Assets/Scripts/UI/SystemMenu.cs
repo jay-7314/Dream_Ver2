@@ -78,7 +78,7 @@ public class SystemMenu : MonoBehaviour
     void RefreshSkipLabel()
     {
         if (skipLabel == null) return;
-        skipLabel.text = "대사 : " + (GameSettings.SkipStage1Talk ? "건너뛰기" : "보기");
+        skipLabel.text = Loc.Get(GameSettings.SkipStage1Talk ? "menu.talk_skip" : "menu.talk_show");
     }
 
     void RefreshUnSaved()
@@ -125,14 +125,14 @@ public class SystemMenu : MonoBehaviour
     {
         if (!SaveData.IsTemporary && slot == SaveData.CurrentSlot)
         {
-            ShowConfirm("현재 슬롯은 진행할 때마다\n자동으로 저장되고 있습니다.", "확인", null);
+            ShowConfirm(Loc.Get("menu.autosaved"), Loc.Get("menu.ok"), null);
             return;
         }
 
         if (SaveData.HasSlot(slot))
         {
-            ShowConfirm("슬롯 " + (slot + 1) + "에 이미 저장된 데이터가 있습니다.\n덮어쓰시겠습니까?",
-                "덮어쓰기",
+            ShowConfirm(Loc.Format("menu.overwrite", slot + 1),
+                Loc.Get("menu.overwrite_yes"),
                 () => DoSave(slot));
             return;
         }
@@ -172,7 +172,7 @@ public class SystemMenu : MonoBehaviour
     {
         if (SaveData.IsTemporary)
         {
-            ShowConfirm("저장하지 않은 진행은 사라집니다.\n타이틀로 돌아갈까요?", "나가기", GoTitle);
+            ShowConfirm(Loc.Get("menu.leave_msg"), Loc.Get("menu.leave"), GoTitle);
             return;
         }
         GoTitle();

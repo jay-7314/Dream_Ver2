@@ -7,9 +7,6 @@ public class RushTimerUI : MonoBehaviour
 {
     [SerializeField] RushSpawner spawner;
     [SerializeField] TextMeshProUGUI label;
-    [SerializeField] string introText = "시작합니다.";
-    [SerializeField] string goText = "시작!";
-    [SerializeField] string bossText = "보스가 등장합니다!";
     [SerializeField] float introTime = 1.5f;
     [SerializeField] float goTime = 0.8f;
     [SerializeField] float bossDelay = 2f;
@@ -42,7 +39,7 @@ public class RushTimerUI : MonoBehaviour
             }
         }
 
-        label.text = introText;
+        label.text = Loc.Get("rush.intro");
         yield return CoroutineData.GetWaitForSeconds(introTime);
 
         for (int i = 3; i >= 1; i--)
@@ -51,7 +48,7 @@ public class RushTimerUI : MonoBehaviour
             yield return CoroutineData.GetWaitForSeconds(1f);
         }
 
-        label.text = goText;
+        label.text = Loc.Get("rush.go");
         spawner.StartRush();
         yield return CoroutineData.GetWaitForSeconds(goTime);
 
@@ -64,7 +61,7 @@ public class RushTimerUI : MonoBehaviour
         label.text = "0:00";
         yield return CoroutineData.GetWaitForSeconds(1f);
 
-        label.text = bossText;
+        label.text = Loc.Get("rush.boss");
         yield return CoroutineData.GetWaitForSeconds(bossDelay);
 
         onBossAppear.Invoke();

@@ -11,14 +11,11 @@ public class ShopUI : MonoBehaviour
     [SerializeField] ItemData[] potionItems;
     [SerializeField] TextMeshProUGUI[] buyButtonLabels;
 
+    static readonly string[] PotionNameKeys = { "shop.potion_small", "shop.potion_medium", "shop.potion_large" };
+
     void Awake()
     {
         panel.SetActive(false);
-
-        for (int i = 0; i < potionItems.Length && i < buyButtonLabels.Length; i++)
-        {
-            buyButtonLabels[i].text = potionItems[i].displayName + "  " + potionItems[i].price + "G";
-        }
     }
 
     public void Open()
@@ -43,18 +40,18 @@ public class ShopUI : MonoBehaviour
 
         if (!Inventory.CanAdd(item, 1))
         {
-            messageText.text = "가방이 가득 찼습니다.";
+            messageText.text = Loc.Get("shop.bagfull");
             return;
         }
 
         if (SaveData.SpendGold(item.price))
         {
             Inventory.Add(item, 1);
-            messageText.text = item.displayName + "을(를) 구매했습니다.";
+            messageText.text = Loc.Format("shop.bought", LocTr.Of(item.displayName));
         }
         else
         {
-            messageText.text = "골드가 부족합니다.";
+            messageText.text = Loc.Get("shop.nogold");
         }
 
         Refresh();
@@ -62,12 +59,23 @@ public class ShopUI : MonoBehaviour
 
     public void Refresh()
     {
-        goldText.text = "보유 골드 : " + SaveData.Gold;
+        goldText.text = Loc.Format("shop.gold", SaveData.Gold);
 
         int total = 0;
         foreach (ItemData item in potionItems)
             total += Inventory.Bag.CountOf(item.itemId);
 
-        potionText.text = "보유 물약 : " + total;
+        potionText.text = Loc.Format("shop.potions", total);
+
+        UpdateButtonLabels();
+    }
+
+    void UpdateButtonLabels()
+    {
+        for (int i = 0; i < potionItems.Length && i < buyButtonLabels.Length; i++)
+        {
+            string label = i < PotionNameKeys.Length ? Loc.Get(PotionNameKeys[i]) : potionItems[i].displayName;
+            buyButtonLabels[i].text = label + "  " + potionItems[i].price + "G";
+        }
     }
 }

@@ -25,7 +25,7 @@ public class SlotPanelUI : MonoBehaviour
     {
         loadMode = load;
         onChosen = chosen;
-        if (titleText != null) titleText.text = load ? "불러올 슬롯 선택" : "저장할 슬롯 선택";
+        if (titleText != null) titleText.text = Loc.Get(load ? "saveslot.title_load" : "saveslot.title_save");
         gameObject.SetActive(true);
         ReFresh();
     }
@@ -50,11 +50,11 @@ public class SlotPanelUI : MonoBehaviour
             if (has)
             {
                 int c = Mathf.Clamp(SaveData.GetCharacter(i), 0, characters.Length - 1);
-                label.text = $"슬롯 {i+1} : {characters[c].displayName} / 클리어 {SaveData.GetClearCount(i)}회 / 골드 {SaveData.GetGold(i)}";
+                label.text = Loc.Format("saveslot.line", i + 1, LocTr.Of(characters[c].displayName), SaveData.GetClearCount(i), SaveData.GetGold(i));
             }
             else
             {
-                label.text = $"슬롯 {i+1} : 비어있음";
+                label.text = Loc.Format("saveslot.empty", i + 1);
             }
 
             slotButtons[i].interactable = !loadMode || has;

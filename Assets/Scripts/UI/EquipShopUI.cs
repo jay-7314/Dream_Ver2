@@ -52,7 +52,7 @@ public class EquipShopUI : MonoBehaviour
         Time.timeScale = 0f;
         if (player != null) player.SetInputLocked(true);
         messageText.text = "";
-        goldText.text = $"보유 골드 : {SaveData.Gold}";
+        goldText.text = Loc.Format("shop.gold", SaveData.Gold);
         ShowTab(0);
     }
 
@@ -101,41 +101,41 @@ public class EquipShopUI : MonoBehaviour
     {
         if (item == null)
         {
-            nameText.text = "아이템을 선택하세요.";
+            nameText.text = Loc.Get("shop.selectitem");
             descText.text = "";
             priceText.text = "";
             return;
         }
-        nameText.text = item.displayName;
-        descText.text = item.description;
-        priceText.text = $"가격{item.price}G";
+        nameText.text = LocTr.Of(item.displayName);
+        descText.text = LocTr.Of(item.description);
+        priceText.text = Loc.Format("shop.price", item.price);
     }
 
     public void OnBuyPressed()
     {
         if (selected < 0 || current[selected] == null)
         {
-            messageText.text = "구매할 아이템을 선택하세요.";
+            messageText.text = Loc.Get("shop.selectbuy");
             return;
         }
 
         ItemData item = current[selected];
         if (!Inventory.CanAdd(item, 1))
         {
-            messageText.text = "가방이 가득 찼습니다.";
+            messageText.text = Loc.Get("shop.bagfull");
             return;
         }
 
         if (SaveData.SpendGold(item.price))
         {
             Inventory.Add(item, 1);
-            messageText.text = $"{item.displayName}을(를) 구매했습니다.";
+            messageText.text = Loc.Format("shop.bought", LocTr.Of(item.displayName));
         }
         else
         {
-            messageText.text = "골드가 부족합니다.";
+            messageText.text = Loc.Get("shop.nogold");
         }
-        goldText.text = $"보유 골드 : {SaveData.Gold}";
+        goldText.text = Loc.Format("shop.gold", SaveData.Gold);
     }
 
 }

@@ -126,6 +126,22 @@ public static class Loc
         return value;
     }
 
+    // 문구의 {0}, {1} 자리에 값을 넣는다. 예: Loc.Format("shop.gold", 500)
+    public static string Format(string key, params object[] args)
+    {
+        string text = Get(key);
+
+        try
+        {
+            return string.Format(text, args);
+        }
+        catch (FormatException)
+        {
+            Debug.LogWarning("[Loc] 형식이 맞지 않습니다: " + key);
+            return text;
+        }
+    }
+
     public static void SetLanguage(int index)
     {
         Init();

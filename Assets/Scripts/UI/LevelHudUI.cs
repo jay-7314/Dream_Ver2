@@ -51,7 +51,7 @@ public class LevelHudUI : MonoBehaviour
 
     IEnumerator PopupRoutine(int level)
     {
-        levelUpText.text = "레벨 업!  Lv " + level + "\n스탯 포인트 " + SaveData.StatPoints;
+        levelUpText.text = Loc.Format("level.up", level, SaveData.StatPoints);
         levelUpText.gameObject.SetActive(true);
         yield return new WaitForSecondsRealtime(popupTime);
         levelUpText.gameObject.SetActive(false);

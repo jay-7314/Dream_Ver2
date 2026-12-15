@@ -151,7 +151,7 @@ public class Bag
 
         if (bagIndex < 0 || bagIndex >= SlotCount || item == null)
         {
-            message = "장착할 수 없습니다.";
+            message = Loc.Get("bag.cannotequip");
             return false;
         }
 
@@ -159,19 +159,19 @@ public class Bag
 
         if (bagSlot.IsEmpty || bagSlot.itemId != item.itemId)
         {
-            message = "장착할 수 없습니다.";
+            message = Loc.Get("bag.cannotequip");
             return false;
         }
 
         if (item.type != ItemType.Equipment)
         {
-            message = "장비가 아닙니다.";
+            message = Loc.Get("bag.notequip");
             return false;
         }
 
         if (item.equipSlot == EquipSlot.Weapon && item.weaponKind != allowedWeapon)
         {
-            message = "이 캐릭터는 사용할 수 없는 무기입니다.";
+            message = Loc.Get("bag.wrongweapon");
             return false;
         }
 
@@ -197,7 +197,7 @@ public class Bag
             bagSlot.Clear();
         }
 
-        message = "장착했습니다.";
+        message = Loc.Get("bag.equipped");
         return true;
     }
 
@@ -210,7 +210,7 @@ public class Bag
 
         if (equipSlot.IsEmpty)
         {
-            message = "낀 장비가 없습니다.";
+            message = Loc.Get("bag.noequip");
             return false;
         }
 
@@ -223,11 +223,11 @@ public class Bag
             bagSlot.level = equipSlot.level;
             equipSlot.Clear();
 
-            message = "해제했습니다.";
+            message = Loc.Get("bag.unequipped");
             return true;
         }
 
-        message = "가방이 가득 찼습니다.";
+        message = Loc.Get("shop.bagfull");
         return false;
     }
 

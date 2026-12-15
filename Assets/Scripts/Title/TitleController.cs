@@ -44,9 +44,9 @@ public class TitleController : MonoBehaviour
         }
 
         CharacterData data = selected.Data;
-        nameText.text = data.displayName;
-        traitText.text = data.trait;
-        storyText.text = data.story;
+        nameText.text = LocTr.Of(data.displayName);
+        traitText.text = LocTr.Of(data.trait, "char." + data.name + ".trait");
+        storyText.text = LocTr.Of(data.story, "char." + data.name + ".story");
     }
 
     public void OnConfirmPressed()

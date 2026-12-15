@@ -66,12 +66,12 @@ public class StageClear : MonoBehaviour
         lastGold = gold;
         Debug.Log($"저장됨 : 클리어 {SaveData.ClearCount}회, 골드 {SaveData.Gold}, 누적 점수 {SaveData.TotalScore}, 오늘 {todayCount + 1}번째");
 
-        string total = " (누적 " + SaveData.TotalScore + "/500)";
+        string total = " " + Loc.Format("clear.total", SaveData.TotalScore);
         scoreText.text = scoreGiven
-            ? "점수 +" + score + total
-            : "점수 +0 · 오늘 한도 도달" + total;
-        goldText.text = "획득 골드 : " + gold;
-        deathText.text = "죽은 횟수 : " + GameSession.deathCount;
+            ? Loc.Format("clear.score", score) + total
+            : Loc.Get("clear.score_limit") + total;
+        goldText.text = Loc.Format("clear.gold", gold);
+        deathText.text = Loc.Format("clear.deaths", GameSession.deathCount);
         SoundManager.Play(clearSound);
         clearCanvas.SetActive(true);
         if (doubleButton != null) doubleButton.SetActive(AdManager.IsReady());
@@ -98,7 +98,7 @@ public class StageClear : MonoBehaviour
         doubled = true;
 
         SaveData.AddGold(lastGold);
-        goldText.text = $"획득 골드 : {lastGold * 2} (2배!)";
+        goldText.text = Loc.Format("clear.gold_double", lastGold * 2);
         doubleButton.SetActive(false);
 
         Debug.Log($"보너스 골드 {lastGold}저장. 총 골드 {SaveData.Gold}");

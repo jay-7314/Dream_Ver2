@@ -16,7 +16,7 @@ public class StatWindowUI : MonoBehaviour
 
     public void Refresh()
     {
-        pointText.text = $"남은 포인트: {SaveData.StatPoints}";
+        pointText.text = Loc.Format("stat.points", SaveData.StatPoints);
         healthValue.text = SaveData.GetStat(StatType.Health).ToString();
         attackValue.text = SaveData.GetStat(StatType.Attack).ToString();
         defenseValue.text = SaveData.GetStat(StatType.Defense).ToString();

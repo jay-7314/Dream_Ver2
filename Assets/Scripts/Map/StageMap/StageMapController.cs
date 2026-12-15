@@ -99,7 +99,7 @@ public class StageMapController : MonoBehaviour
     IEnumerator MoveRoutine(int target)
     {
         moving = true;
-        titleText.text = "이동 중...";
+        titleText.text = Loc.Get("map.moving");
 
         if (target != currentIndex)
         {
@@ -134,12 +134,12 @@ public class StageMapController : MonoBehaviour
     {
         if (node.IsReady)
         {
-            titleText.text = node.StageTitle + "\n해당 스테이지로 이동합니다.";
+            titleText.text = node.StageTitle + "\n" + Loc.Get("map.go");
             enterButton.gameObject.SetActive(true);
         }
         else
         {
-            titleText.text = node.StageTitle + "\n준비 중입니다.";
+            titleText.text = node.StageTitle + "\n" + Loc.Get("map.soon");
             enterButton.gameObject.SetActive(false);
         }
     }

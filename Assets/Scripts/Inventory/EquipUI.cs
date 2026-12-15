@@ -13,7 +13,7 @@ public class EquipUI : MonoBehaviour
     [SerializeField] TextMeshProUGUI priceText;
     [SerializeField] Button unequipButton;
 
-    static readonly string[] SlotNames = { "무기", "헬멧", "갑옷", "바지", "부치", "반지", "목걸이" };
+    static readonly string[] SlotKeys = { "slot.weapon", "slot.helmet", "slot.armor", "slot.pants", "slot.boots", "slot.ring", "slot.necklace" };
 
     int selected = -1;
     bool built;
@@ -85,7 +85,7 @@ public class EquipUI : MonoBehaviour
 
         if(selected < 0)
         {
-            nameText.text = "장비칸을 선택하세요";
+            nameText.text = Loc.Get("equip.select");
             descText.text = "";
             priceText.text = "";
             return;
@@ -95,7 +95,7 @@ public class EquipUI : MonoBehaviour
 
         if (slot.IsEmpty)
         {
-            nameText.text = $"{SlotName(selected)}(비어있음)";
+            nameText.text = Loc.Format("equip.empty", SlotName(selected));
             descText.text = "";
             priceText.text = "";
             return;
@@ -112,15 +112,15 @@ public class EquipUI : MonoBehaviour
         }
 
         unequipButton.interactable = true;
-        nameText.text = item.displayName;
-        descText.text = item.description;
-        priceText.text = $"가격 {item.price}G";
+        nameText.text = LocTr.Of(item.displayName);
+        descText.text = LocTr.Of(item.description);
+        priceText.text = Loc.Format("shop.price", item.price);
     }
 
 
     static string SlotName(int index)
     {
-        if (index >= 0 && index < SlotNames.Length) return SlotNames[index];
+        if (index >= 0 && index < SlotKeys.Length) return Loc.Get(SlotKeys[index]);
         return ((EquipSlot)index).ToString();
     }
 

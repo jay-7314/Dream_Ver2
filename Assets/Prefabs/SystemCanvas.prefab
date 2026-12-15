@@ -418,6 +418,7 @@ GameObject:
   - component: {fileID: 1796924516906471461}
   - component: {fileID: 7740485085144706995}
   - component: {fileID: 8529911861874595060}
+  - component: {fileID: 1840560858889608525}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -544,6 +545,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &1840560858889608525
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 465675937393464169}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: SystemCanvas.SystemCanvas.MenuPanel.ResumeButton.Text__TMP_
 --- !u!1 &575098220492180230
 GameObject:
   m_ObjectHideFlags: 0
@@ -809,6 +823,7 @@ GameObject:
   - component: {fileID: 1162285561368502548}
   - component: {fileID: 9151922935146227849}
   - component: {fileID: 3691548848955274412}
+  - component: {fileID: 3861350806408332511}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -935,6 +950,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &3861350806408332511
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 893389962186530556}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: SystemCanvas.SystemCanvas.MenuPanel.LeftLayout.TitleButton.Text__TMP_
 --- !u!1 &993959415422740472
 GameObject:
   m_ObjectHideFlags: 0
@@ -946,6 +974,7 @@ GameObject:
   - component: {fileID: 271477256190481446}
   - component: {fileID: 2039779191238571656}
   - component: {fileID: 2503808511459710214}
+  - component: {fileID: 7812695773201148242}
   m_Layer: 5
   m_Name: TitleText
   m_TagString: Untagged
@@ -1072,6 +1101,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &7812695773201148242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 993959415422740472}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: SystemCanvas.SystemCanvas.BagPanel.TitleText
 --- !u!1 &1346831510340071609
 GameObject:
   m_ObjectHideFlags: 0
@@ -1083,6 +1125,7 @@ GameObject:
   - component: {fileID: 5570551182255839525}
   - component: {fileID: 5807446170444437911}
   - component: {fileID: 6947366153827473772}
+  - component: {fileID: 898271312696841266}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -1209,6 +1252,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &898271312696841266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1346831510340071609}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: menu.close
 --- !u!1 &1986042519500385713
 GameObject:
   m_ObjectHideFlags: 0
@@ -1881,6 +1937,7 @@ GameObject:
   - component: {fileID: 3114607906286897424}
   - component: {fileID: 4360485586096778381}
   - component: {fileID: 5053440417705229972}
+  - component: {fileID: 6168606770399928061}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2007,6 +2064,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &6168606770399928061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2653349693913905019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: SystemCanvas.SystemCanvas.MenuButton.Text__TMP_
 --- !u!1 &3053853479083485831
 GameObject:
   m_ObjectHideFlags: 0
@@ -2151,6 +2221,7 @@ GameObject:
   - component: {fileID: 2773659782520162868}
   - component: {fileID: 5245951439184154651}
   - component: {fileID: 9154138880855493232}
+  - component: {fileID: 3542438916592343190}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2277,6 +2348,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &3542438916592343190
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3081106633972258229}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: SystemCanvas.SystemCanvas.ConfirmPanel.NoButton.Text__TMP_
 --- !u!1 &3231459884533814422
 GameObject:
   m_ObjectHideFlags: 0
@@ -2542,6 +2626,7 @@ GameObject:
   - component: {fileID: 7093414993460717529}
   - component: {fileID: 9194969898060362926}
   - component: {fileID: 6494936349591018368}
+  - component: {fileID: 2917062450191396113}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2668,6 +2753,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &2917062450191396113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3345630828385160463}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: SystemCanvas.SystemCanvas.BagPanel.TitleText
 --- !u!1 &3483877332224003897
 GameObject:
   m_ObjectHideFlags: 0
@@ -3048,6 +3146,7 @@ GameObject:
   - component: {fileID: 8019405474133517280}
   - component: {fileID: 9164830237122525391}
   - component: {fileID: 3185434981351310456}
+  - component: {fileID: 6079004483968829397}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -3174,6 +3273,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &6079004483968829397
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4066906820414314602}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: SystemCanvas.SystemCanvas.MenuPanel.LeftLayout.SaveButton.Text__TMP_
 --- !u!1 &4137609217854849218
 GameObject:
   m_ObjectHideFlags: 0
@@ -3461,6 +3573,7 @@ GameObject:
   - component: {fileID: 4566729712547330226}
   - component: {fileID: 3659236877988428927}
   - component: {fileID: 2926448247709497316}
+  - component: {fileID: 4467320565095405163}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -3587,6 +3700,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &4467320565095405163
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4218367596536373140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: menu.close
 --- !u!1 &4365921660907894156
 GameObject:
   m_ObjectHideFlags: 0
@@ -3731,6 +3857,7 @@ GameObject:
   - component: {fileID: 8132333440018784964}
   - component: {fileID: 8939398752155239726}
   - component: {fileID: 8785457757807572275}
+  - component: {fileID: 8178138769963784965}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -3857,6 +3984,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &8178138769963784965
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4408961693995278619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: SystemCanvas.SystemCanvas.EquipPanel.GameObject.UnequipButton.Text__TMP_
 --- !u!1 &4503605509594776047
 GameObject:
   m_ObjectHideFlags: 0
@@ -4722,6 +4862,7 @@ GameObject:
   - component: {fileID: 2055264356510434517}
   - component: {fileID: 2726748886616957667}
   - component: {fileID: 7523773606292198607}
+  - component: {fileID: 1368804718217692038}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -4848,6 +4989,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &1368804718217692038
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5286574684606741256}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: SystemCanvas.SystemCanvas.EquipPanel.TitleText
 --- !u!1 &5361637773085888254
 GameObject:
   m_ObjectHideFlags: 0
@@ -5346,6 +5500,7 @@ GameObject:
   - component: {fileID: 3920995345024261005}
   - component: {fileID: 5486772233429186717}
   - component: {fileID: 6263138209709434791}
+  - component: {fileID: 5822022083057333597}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -5472,6 +5627,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &5822022083057333597
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6016150354524386060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: SystemCanvas.SystemCanvas.MenuPanel.LeftLayout.TitleButton.Text__TMP_
 --- !u!1 &6463833869053472939
 GameObject:
   m_ObjectHideFlags: 0
@@ -5604,6 +5772,7 @@ GameObject:
   - component: {fileID: 3344120061769341696}
   - component: {fileID: 5922896409222302764}
   - component: {fileID: 3042555459496265357}
+  - component: {fileID: 6719475126069212572}
   m_Layer: 5
   m_Name: HeaderText
   m_TagString: Untagged
@@ -5730,6 +5899,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &6719475126069212572
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6471526962390111249}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: SystemCanvas.SystemCanvas.MenuButton.Text__TMP_
 --- !u!1 &6489680436795237827
 GameObject:
   m_ObjectHideFlags: 0
@@ -5741,6 +5923,7 @@ GameObject:
   - component: {fileID: 3534533363109232603}
   - component: {fileID: 6305479625371496961}
   - component: {fileID: 6959351753550542050}
+  - component: {fileID: 1378024067757720278}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -5867,6 +6050,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &1378024067757720278
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6489680436795237827}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: menu.load
 --- !u!1 &6490725862492169071
 GameObject:
   m_ObjectHideFlags: 0
@@ -6214,6 +6410,7 @@ GameObject:
   - component: {fileID: 5968516073961313954}
   - component: {fileID: 6054073559676238961}
   - component: {fileID: 5863128479063425414}
+  - component: {fileID: 1875272635983853485}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -6340,6 +6537,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &1875272635983853485
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6878232484777732993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: SystemCanvas.SystemCanvas.BagPanel.DetailPanel.EquipButton.Text__TMP_
 --- !u!1 &7146251003871912606
 GameObject:
   m_ObjectHideFlags: 0
@@ -6462,6 +6672,7 @@ GameObject:
   - component: {fileID: 5602996382773376552}
   - component: {fileID: 134080116566161052}
   - component: {fileID: 1504472850670187156}
+  - component: {fileID: 5610996441409610528}
   m_Layer: 5
   m_Name: TitleText
   m_TagString: Untagged
@@ -6588,6 +6799,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &5610996441409610528
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7208746689028137979}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: SystemCanvas.SystemCanvas.EquipPanel.TitleText
 --- !u!1 &7640314359516611861
 GameObject:
   m_ObjectHideFlags: 0
@@ -6869,6 +7093,7 @@ GameObject:
   - component: {fileID: 3208831520676376880}
   - component: {fileID: 7821480304865854905}
   - component: {fileID: 6458318500479799296}
+  - component: {fileID: 4720558989552092279}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -6995,6 +7220,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &4720558989552092279
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7942923281489249939}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd213c6b9e840f44987e7bfb46ad8aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: Title.TitleCanvas.InfoPanel.InfoBackButton.Text__TMP_
 --- !u!1 &8228850768384395862
 GameObject:
   m_ObjectHideFlags: 0

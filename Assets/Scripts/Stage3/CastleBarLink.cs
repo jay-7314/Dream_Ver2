@@ -18,6 +18,6 @@ public class CastleBarLink : MonoBehaviour
         bar.gameObject.SetActive(true);
         bar.Setup(GetComponent<Health>());
 
-        if (nameLabel != null) nameLabel.text = castleName;
+        if (nameLabel != null) nameLabel.text = LocTr.Of(castleName);
     }
 }

@@ -91,7 +91,7 @@ public class BagUI : MonoBehaviour
 
         if (selected < 0)
         {
-            nameText.text = "아이템을 선택하세요";
+            nameText.text = Loc.Get("bag.select");
             descText.text = "";
             priceText.text = "";
             return;
@@ -101,7 +101,7 @@ public class BagUI : MonoBehaviour
 
         if (slot.IsEmpty)
         {
-            nameText.text = "빈 칸";
+            nameText.text = Loc.Get("bag.emptyslot");
             descText.text = "";
             priceText.text = "";
             return;
@@ -118,8 +118,8 @@ public class BagUI : MonoBehaviour
         }
 
         equipButton.interactable = item.type == ItemType.Equipment;
-        nameText.text = item.displayName;
-        descText.text = item.description;
-        priceText.text = "가격 " + item.price + "G";
+        nameText.text = LocTr.Of(item.displayName);
+        descText.text = LocTr.Of(item.description);
+        priceText.text = Loc.Format("shop.price", item.price);
     }
 }

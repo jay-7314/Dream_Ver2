@@ -41,7 +41,7 @@ public class SkillShopUI : MonoBehaviour
 
     void Refresh()
     {
-        scoreText.text = $"사용 가능한 점수 : {SaveData.AvailableScore}";
+        scoreText.text = Loc.Format("skill.score", SaveData.AvailableScore);
 
         for (int i = 0; i < skillButtons.Length; i++)
         {
@@ -54,7 +54,7 @@ public class SkillShopUI : MonoBehaviour
             skillButtons[i].gameObject.SetActive(true);
             TextMeshProUGUI label = skillButtons[i].GetComponentInChildren<TextMeshProUGUI>();
             bool owned = SaveData.HasSkill(skills[i].skillId);
-            label.text = owned ? $"{skills[i].displayName} (보유)" : skills[i].displayName;
+            label.text = owned ? Loc.Format("skill.owned_name", LocTr.Of(skills[i].displayName)) : LocTr.Of(skills[i].displayName);
         }
     }
 
@@ -70,42 +70,42 @@ public class SkillShopUI : MonoBehaviour
     {
         if (skill == null)
         {
-            nameText.text = "스킬을 선택하세요.";
+            nameText.text = Loc.Get("skill.select");
             descText.text = "";
             priceText.text = "";
             return;
         }
 
-        nameText.text = skill.displayName;
-        descText.text = $"{skill.description}\nMP {skill.mpCost} / 쿨타임 {skill.cooldown}초";
+        nameText.text = LocTr.Of(skill.displayName);
+        descText.text = Loc.Format("skill.desc", LocTr.Of(skill.description), skill.mpCost, skill.cooldown);
 
         if (SaveData.HasSkill(skill.skillId))
-            priceText.text = "보유 중";
+            priceText.text = Loc.Get("skill.owned");
         else
-            priceText.text = $"가격 {skill.scorePrice}점 (보유 {SaveData.AvailableScore}점)";
+            priceText.text = Loc.Format("skill.price_have", skill.scorePrice, SaveData.AvailableScore);
     }
 
     public void OnBuyPressed()
     {
         if (selected < 0 || skills[selected] == null)
         {
-            messageText.text = "구매할 스킬을 선택하세요.";
+            messageText.text = Loc.Get("skill.selectbuy");
             return;
         }
 
         SkillData skill = skills[selected];
         if (SaveData.HasSkill(skill.skillId))
         {
-            messageText.text = "이미 가지고 있는 스킬입니다.";
+            messageText.text = Loc.Get("skill.already");
         }
         else if (SaveData.BuySkill(skill.skillId, skill.scorePrice))
         {
-            messageText.text = $"{skill.displayName}을(를) 구매했습니다.";
+            messageText.text = Loc.Format("shop.bought", LocTr.Of(skill.displayName));
         }
         else
         {
             int lack = skill.scorePrice - SaveData.AvailableScore;
-            messageText.text = $"점수가 부족합니다. ({lack}점 부족)";
+            messageText.text = Loc.Format("skill.nopoints_lack", lack);
         }
 
         Refresh();

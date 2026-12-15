@@ -5,3 +5,209 @@ menu.load,불러오기,Load
 title.name,Dream : 꿈의 모험,Dream : Adventure of Dreams
 menu.language,언어,Language
 menu.close,닫기,Close
+Stage1.HUDCanvas.StatButton.Text__TMP_,능력치,Stats
+Stage1.ClearCanvas.ClearPanel.ReTry.Text__TMP_,다시하기,Retry
+Stage1.ClearCanvas.ClearPanel.VillageButton.Text__TMP_,마을,Village
+Stage1.ClearCanvas.ClearPanel.DoubleButton.Text__TMP_,광고 보고 골드 2배,Watch Ad: 2x Gold
+Stage3.FailCanvas.FailPanel.Text__TMP_,성이 무너졌다!,The castle has fallen!
+Stage3.FailCanvas.FailPanel.RetryButton.Text__TMP_,다시 도전,Try Again
+StageMap.MapCanvas.InfoPanel.EnterButton.Text__TMP_,입장,Enter
+StageMap.MapCanvas.BackButton.Text__TMP_,마을로,To Village
+Title.TitleCanvas.InfoPanel.ConfirmButton.Text__TMP_,이 캐릭터로 시작,Start with this character
+Title.TitleCanvas.InfoPanel.InfoBackButton.Text__TMP_,뒤로,Back
+Village.ShopCanvas.ShopPanel.TitleText,상점,Shop
+Village.ShopCanvas.ShopPanel.BuySmallButton.Text__TMP_,구매,Buy
+Village.ShopCanvas.EquipShopPanel.TitleText,장비 상점,Equipment Shop
+Village.ShopCanvas.EquipShopPanel.TapRoot.Tap1.Text__TMP_,무기,Weapon
+Village.ShopCanvas.EquipShopPanel.TapRoot.Tap2.Text__TMP_,헬멧,Helmet
+Village.ShopCanvas.EquipShopPanel.TapRoot.Tap3.Text__TMP_,갑옷,Armor
+Village.ShopCanvas.EquipShopPanel.TapRoot.Tap4.Text__TMP_,바지,Pants
+Village.ShopCanvas.EquipShopPanel.TapRoot.Tap5.Text__TMP_,부츠,Boots
+Village.ShopCanvas.EquipShopPanel.TapRoot.Tap6.Text__TMP_,반지,Ring
+Village.ShopCanvas.EquipShopPanel.TapRoot.Tap7.Text__TMP_,목걸이,Necklace
+SystemCanvas.SystemCanvas.MenuButton.Text__TMP_,메뉴,Menu
+SystemCanvas.SystemCanvas.EquipPanel.TitleText,장비,Equipment
+SystemCanvas.SystemCanvas.EquipPanel.GameObject.UnequipButton.Text__TMP_,해제,Unequip
+SystemCanvas.SystemCanvas.BagPanel.TitleText,가방,Bag
+SystemCanvas.SystemCanvas.BagPanel.DetailPanel.EquipButton.Text__TMP_,장착,Equip
+SystemCanvas.SystemCanvas.MenuPanel.ResumeButton.Text__TMP_,계속하기,Resume
+SystemCanvas.SystemCanvas.MenuPanel.LeftLayout.TitleButton.Text__TMP_,타이틀,Title
+SystemCanvas.SystemCanvas.MenuPanel.LeftLayout.SaveButton.Text__TMP_,저장하기,Save
+SystemCanvas.SystemCanvas.ConfirmPanel.NoButton.Text__TMP_,취소,Cancel
+shop.bagfull,가방이 가득 찼습니다.,Your bag is full.
+shop.bought,{0}을(를) 구매했습니다.,Purchased {0}.
+shop.nogold,골드가 부족합니다.,Not enough gold.
+shop.gold,보유 골드 : {0},Gold: {0}
+shop.potions,보유 물약 : {0},Potions: {0}
+shop.selectitem,아이템을 선택하세요.,Select an item.
+shop.selectbuy,구매할 아이템을 선택하세요.,Select an item to buy.
+shop.price,가격 {0}G,Price: {0}G
+stat.points,남은 포인트: {0},Points left: {0}
+skill.empty,비어 있음,Empty
+skill.score,사용 가능한 점수 : {0},Available points: {0}
+skill.owned_name,{0} (보유),{0} (Owned)
+skill.select,스킬을 선택하세요.,Select a skill.
+skill.desc,{0}\nMP {1} / 쿨타임 {2}초,{0}\nMP {1} / Cooldown {2}s
+skill.owned,보유 중,Owned
+skill.price,가격 {0}점,Price: {0} pts
+skill.selectbuy,구매할 스킬을 선택하세요.,Select a skill to buy.
+skill.already,이미 가지고 있는 스킬입니다.,You already own this skill.
+skill.nopoints,점수가 부족합니다.,Not enough points.
+bag.cannotequip,장착할 수 없습니다.,Cannot equip.
+bag.notequip,장비가 아닙니다.,Not equipment.
+bag.wrongweapon,이 캐릭터는 사용할 수 없는 무기입니다.,This character cannot use this weapon.
+bag.equipped,장착했습니다.,Equipped.
+bag.noequip,낀 장비가 없습니다.,Nothing equipped.
+bag.unequipped,해제했습니다.,Unequipped.
+bag.select,아이템을 선택하세요,Select an item
+bag.emptyslot,빈 칸,Empty slot
+equip.select,장비칸을 선택하세요,Select an equipment slot
+equip.empty,{0}(비어있음),{0} (Empty)
+slot.weapon,무기,Weapon
+slot.helmet,헬멧,Helmet
+slot.armor,갑옷,Armor
+slot.pants,바지,Pants
+slot.boots,부츠,Boots
+slot.ring,반지,Ring
+slot.necklace,목걸이,Necklace
+skill.price_have,가격 {0}점 (보유 {1}점),Price: {0} pts (you have {1})
+skill.nopoints_lack,점수가 부족합니다. ({0}점 부족),Not enough points. ({0} more needed)
+shop.potion_small,체력 소,HP Small
+shop.potion_medium,체력 중,HP Medium
+shop.potion_large,체력 대,HP Large
+saveslot.title_load,불러올 슬롯 선택,Select a slot to load
+saveslot.title_save,저장할 슬롯 선택,Select a slot to save
+saveslot.line,슬롯 {0} : {1} / 클리어 {2}회 / 골드 {3},Slot {0}: {1} / Clears {2} / Gold {3}
+saveslot.empty,슬롯 {0} : 비어있음,Slot {0}: Empty
+menu.talk_skip,대사 : 건너뛰기,Dialogue: Skip
+menu.talk_show,대사 : 보기,Dialogue: Show
+menu.ok,확인,OK
+menu.autosaved,현재 슬롯은 진행할 때마다\n자동으로 저장되고 있습니다.,This slot is saved automatically as you play.
+menu.overwrite,슬롯 {0}에 이미 저장된 데이터가 있습니다.\n덮어쓰시겠습니까?,Slot {0} already has saved data.\nOverwrite it?
+menu.overwrite_yes,덮어쓰기,Overwrite
+menu.leave_msg,저장하지 않은 진행은 사라집니다.\n타이틀로 돌아갈까요?,Unsaved progress will be lost.\nReturn to the title?
+menu.leave,나가기,Leave
+clear.total,(누적 {0}/500),(Total {0}/500)
+clear.score,점수 +{0},Score +{0}
+clear.score_limit,점수 +0 · 오늘 한도 도달,Score +0 · Daily limit reached
+clear.gold,획득 골드 : {0},Gold earned: {0}
+clear.deaths,죽은 횟수 : {0},Deaths: {0}
+clear.gold_double,획득 골드 : {0} (2배!),Gold earned: {0} (x2!)
+map.moving,이동 중...,Moving...
+map.go,해당 스테이지로 이동합니다.,Heading to this stage.
+map.soon,준비 중입니다.,Coming soon.
+level.up,레벨 업!  Lv {0}\n스탯 포인트 {1},Level Up!  Lv {0}\nStat Points {1}
+rush.intro,시작합니다.,Get ready.
+rush.go,시작!,Go!
+rush.boss,보스가 등장합니다!,A boss appears!
+castle.enemy,적의 성,Enemy Castle
+ko:적의 성,적의 성,Enemy Castle
+ko:플레이어 성,플레이어 성,Your Castle
+ko:대형 체력 물약,대형 체력 물약,Large HP Potion
+ko:80% 체력이 채워집니다.,80% 체력이 채워집니다.,Restores 80% HP.
+ko:중형 체력 물약,중형 체력 물약,Medium HP Potion
+ko:50% 체력이 채워집니다.,50% 체력이 채워집니다.,Restores 50% HP.
+ko:소형 체력 물약,소형 체력 물약,Small HP Potion
+ko:20% 체력이 채워집니다.,20% 체력이 채워집니다.,Restores 20% HP.
+ko:도끼 1등급,도끼 1등급,Axe Grade 1
+ko:공격력 +3,공격력 +3,ATK +3
+ko:도끼 2등급,도끼 2등급,Axe Grade 2
+ko:공격력 +6,공격력 +6,ATK +6
+ko:도끼 3등급,도끼 3등급,Axe Grade 3
+ko:공격력 +9,공격력 +9,ATK +9
+ko:도끼 4등급,도끼 4등급,Axe Grade 4
+ko:공격력 +12,공격력 +12,ATK +12
+ko:도끼 5등급,도끼 5등급,Axe Grade 5
+ko:공격력 +15,공격력 +15,ATK +15
+ko:도끼 6등급,도끼 6등급,Axe Grade 6
+ko:공격력 +18,공격력 +18,ATK +18
+ko:도끼 7등급,도끼 7등급,Axe Grade 7
+ko:공격력 +21,공격력 +21,ATK +21
+ko:검 1등급,검 1등급,Sword Grade 1
+ko:검 2등급,검 2등급,Sword Grade 2
+ko:검 3등급,검 3등급,Sword Grade 3
+ko:검 4등급,검 4등급,Sword Grade 4
+ko:검 5등급,검 5등급,Sword Grade 5
+ko:검 6등급,검 6등급,Sword Grade 6
+ko:검 7등급,검 7등급,Sword Grade 7
+ko:헬멧 1등급,헬멧 1등급,Helmet Grade 1
+ko:방어력 +1,방어력 +1,DEF +1
+ko:헬멧 2등급,헬멧 2등급,Helmet Grade 2
+ko:방어력 +2,방어력 +2,DEF +2
+ko:헬멧 3등급,헬멧 3등급,Helmet Grade 3
+ko:방어력 +3,방어력 +3,DEF +3
+ko:헬멧 4등급,헬멧 4등급,Helmet Grade 4
+ko:방어력 +4,방어력 +4,DEF +4
+ko:헬멧 5등급,헬멧 5등급,Helmet Grade 5
+ko:방어력 +5,방어력 +5,DEF +5
+ko:헬멧 6등급,헬멧 6등급,Helmet Grade 6
+ko:방어력 +6,방어력 +6,DEF +6
+ko:헬멧 7등급,헬멧 7등급,Helmet Grade 7
+ko:방어력 +7,방어력 +7,DEF +7
+ko:갑옷 1등급,갑옷 1등급,Armor Grade 1
+ko:갑옷 2등급,갑옷 2등급,Armor Grade 2
+ko:갑옷 3등급,갑옷 3등급,Armor Grade 3
+ko:갑옷 4등급,갑옷 4등급,Armor Grade 4
+ko:방어력 +8,방어력 +8,DEF +8
+ko:갑옷 5등급,갑옷 5등급,Armor Grade 5
+ko:방어력 +10,방어력 +10,DEF +10
+ko:갑옷 6등급,갑옷 6등급,Armor Grade 6
+ko:방어력 +12,방어력 +12,DEF +12
+ko:갑옷 7등급,갑옷 7등급,Armor Grade 7
+ko:방어력 +14,방어력 +14,DEF +14
+ko:바지 1등급,바지 1등급,Pants Grade 1
+ko:바지 2등급,바지 2등급,Pants Grade 2
+ko:바지 3등급,바지 3등급,Pants Grade 3
+ko:바지 4등급,바지 4등급,Pants Grade 4
+ko:바지 5등급,바지 5등급,Pants Grade 5
+ko:바지 6등급,바지 6등급,Pants Grade 6
+ko:바지 7등급,바지 7등급,Pants Grade 7
+ko:부츠 1등급,부츠 1등급,Boots Grade 1
+ko:부츠 2등급,부츠 2등급,Boots Grade 2
+ko:부츠 3등급,부츠 3등급,Boots Grade 3
+ko:부츠 4등급,부츠 4등급,Boots Grade 4
+ko:부츠 5등급,부츠 5등급,Boots Grade 5
+ko:부츠 6등급,부츠 6등급,Boots Grade 6
+ko:부츠 7등급,부츠 7등급,Boots Grade 7
+ko:반지 1등급,반지 1등급,Ring Grade 1
+ko:공격력 +2,공격력 +2,ATK +2
+ko:반지 2등급,반지 2등급,Ring Grade 2
+ko:공격력 +4,공격력 +4,ATK +4
+ko:반지 3등급,반지 3등급,Ring Grade 3
+ko:반지 4등급,반지 4등급,Ring Grade 4
+ko:공격력 +8,공격력 +8,ATK +8
+ko:반지 5등급,반지 5등급,Ring Grade 5
+ko:공격력 +10,공격력 +10,ATK +10
+ko:반지 6등급,반지 6등급,Ring Grade 6
+ko:반지 7등급,반지 7등급,Ring Grade 7
+ko:공격력 +14,공격력 +14,ATK +14
+ko:목걸이 1등급,목걸이 1등급,Necklace Grade 1
+ko:목걸이 2등급,목걸이 2등급,Necklace Grade 2
+ko:목걸이 3등급,목걸이 3등급,Necklace Grade 3
+ko:목걸이 4등급,목걸이 4등급,Necklace Grade 4
+ko:목걸이 5등급,목걸이 5등급,Necklace Grade 5
+ko:목걸이 6등급,목걸이 6등급,Necklace Grade 6
+ko:목걸이 7등급,목걸이 7등급,Necklace Grade 7
+ko:철벽,철벽,Bulwark
+ko:광폭,광폭,Fury
+ko:질풍,질풍,Gale
+ko:수호,수호,Guard
+ko:치유,치유,Heal
+ko:분노,분노,Rage
+ko:신속,신속,Swift
+ko:방어력이 크게 증가한다.,방어력이 크게 증가한다.,Greatly increases DEF.
+ko:공격력이 크게 증가한다.,공격력이 크게 증가한다.,Greatly increases ATK.
+ko:이동속도가 크게 빨라진다.,이동속도가 크게 빨라진다.,Greatly increases move speed.
+ko:방어력이 잠시 증가한다.,방어력이 잠시 증가한다.,Briefly increases DEF.
+ko:체력을 즉시 회복한다.,체력을 즉시 회복한다.,Instantly restores HP.
+ko:공격력이 일정 시간 증가한다.,공격력이 일정 시간 증가한다.,Increases ATK for a while.
+ko:이동속도가 잠시 빨라진다.,이동속도가 잠시 빨라진다.,Briefly increases move speed.
+ko:아렌,아렌,Aren
+ko:카일,카일,Kyle
+ko:제로,제로,Zero
+char.Aren.trait,게임을 좋아하는 학생,A student who loves games
+char.Kyle.trait,지친 30대 아저씨,A worn-out man in his 30s
+char.Zero.trait,여기서 태어난 아이,A child born in this world
+char.Aren.story,"교복을 입은 채 잠이 든 소년.\n불만은 많아 보이지만, 알고 보면 착하고 \n자기 일은 확실히 해낸다","A boy who fell asleep in his school uniform. He looks full of complaints, but he is kind at heart and always gets his own job done."
+char.Kyle.story,아내에게 시달리다 게임을 하며 잠든 아저씨.\n단조로운 공격은 기대하지 마라. 도끼 한 자루로\n 강한 아저씨를 보여준다.,"A man who fell asleep playing games to escape his nagging wife. Do not expect dull attacks. With a single axe, he shows what a tough old man can do."
+char.Zero.story,"유일하게 게임에서 태어난 소녀.\n클리어하면 특별한 보상을 받는다는데, \n그 보상이 무엇인지는 직접 알아보자.",The only girl who was born inside the game. They say a special reward awaits whoever clears it. Find out what it is for yourself.
