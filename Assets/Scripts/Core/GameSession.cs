@@ -14,12 +14,20 @@ public class GameSession
     public static int CalcClearGold(int stage)
     {
         int index = Mathf.Clamp(stage, 1, baseGold.Length) - 1;
-        int gold = Mathf.Max(0, baseGold[index] - goldPerDeath * deathCount);
+        int baseValue = baseGold[index];
 
+        // 죽은 횟수만큼 깎은 골드
+        int afterDeath = Mathf.Max(0, baseValue - goldPerDeath * deathCount);
+
+        // 오늘 같은 스테이지를 깬 횟수만큼 깎은 비율
         int count = SaveData.GetTodayClearCount(stage);
         float rate = Mathf.Max(minRate, 1f - decayPerClear * count);
 
-        return Mathf.RoundToInt(gold * rate);
+        int gold = Mathf.RoundToInt(afterDeath * rate);
+
+        // 어떤 경우에도 기본 골드의 30% 밑으로는 내려가지 않게 한다
+        int floor = Mathf.RoundToInt(baseValue * minRate);
+        return Mathf.Max(floor, gold);
     }
 
     public static void ResetRun()

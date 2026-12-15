@@ -462,7 +462,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral04239DAF1C33C8C74E702306952EE82386ABC281
 IL2CPP_EXTERN_C String_t* _stringLiteral04335DAF77950866AAC8C1A44E245E48EF36C5EA;
 IL2CPP_EXTERN_C String_t* _stringLiteral0457BFCD3163FC4A1147D3CC38C79A6568D3A82D;
 IL2CPP_EXTERN_C String_t* _stringLiteral06431E1F2F73822FF070D23F93058D0B0259BBFB;
-IL2CPP_EXTERN_C String_t* _stringLiteral08B60F3726E07E84C9D26D48CC6A564E32CAA627;
 IL2CPP_EXTERN_C String_t* _stringLiteral08DC2B8D26E788656CFD51F72127763EC126BEA0;
 IL2CPP_EXTERN_C String_t* _stringLiteral090BC453B9CD6F97A53EE0DCAABA926F7E0BE3C9;
 IL2CPP_EXTERN_C String_t* _stringLiteral09D59F6155DFE5FCC3FFBA7C9F328AE0CD03A441;
@@ -490,6 +489,7 @@ IL2CPP_EXTERN_C String_t* _stringLiteral25C30C36A1B460BB7A45A46BE0BA91F74855527B
 IL2CPP_EXTERN_C String_t* _stringLiteral26C42D32DDE5141CA6F838813A5B0ADA00C7B939;
 IL2CPP_EXTERN_C String_t* _stringLiteral26EDBF1230F591C0156CBCF7352463E6A2F62E01;
 IL2CPP_EXTERN_C String_t* _stringLiteral29037BB9E25AB51BD7896995BB25292B326FF2BB;
+IL2CPP_EXTERN_C String_t* _stringLiteral2E3631C0D8FF2B7A92B53BF35F2A607019C32582;
 IL2CPP_EXTERN_C String_t* _stringLiteral2F00F2EBE0C588ACB3FB5D339C6E549214FF1F8E;
 IL2CPP_EXTERN_C String_t* _stringLiteral31DC53C58FBB07E6BCB153E87EADB79E4E39ABD3;
 IL2CPP_EXTERN_C String_t* _stringLiteral34CECD2DAFE3EC2873E4E7BAD26EFAD8072349B9;
@@ -511,7 +511,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral465D36DE2399F80427DF5746DF5CDC6C7818D907
 IL2CPP_EXTERN_C String_t* _stringLiteral4895D2882C3EAA7DD5503A1F372DCDD02287FA9E;
 IL2CPP_EXTERN_C String_t* _stringLiteral4965D8AFBA05A7E681AA059C73E8CF30F4616B5F;
 IL2CPP_EXTERN_C String_t* _stringLiteral4994DBB57484A327D6E842B6C819386D3FAE055E;
-IL2CPP_EXTERN_C String_t* _stringLiteral49C871665FC3A45C8580A526C4F8CB352FE0358A;
 IL2CPP_EXTERN_C String_t* _stringLiteral4A2D2A0223232657814D73D45C9A5F665F8C98A4;
 IL2CPP_EXTERN_C String_t* _stringLiteral4AA962E5DEECDE9A1F26F2548A7EE49C64EB145B;
 IL2CPP_EXTERN_C String_t* _stringLiteral4F919F3E69B88DC4A2D1CE688E8B85B16313C127;
@@ -523,7 +522,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral6853B00927EB8BAE6FD25AE411383457D8EC0D05
 IL2CPP_EXTERN_C String_t* _stringLiteral68CA362784F9E6C94CB2C21F3476F7FEF898FA96;
 IL2CPP_EXTERN_C String_t* _stringLiteral6B4C00B0D7DE598986F6D6605C6AEFA3B2EF7B86;
 IL2CPP_EXTERN_C String_t* _stringLiteral6B565FC4270260040628D3A006DC4961EFD7A4A6;
-IL2CPP_EXTERN_C String_t* _stringLiteral6BBBDBD781D6A042000F55F951DA0B10C42CFBDD;
 IL2CPP_EXTERN_C String_t* _stringLiteral6D0933C365D7AEBDF08B0C2E3A23AFD865B6AF18;
 IL2CPP_EXTERN_C String_t* _stringLiteral7593E93DAF5A0042EC799B3F97E23A83D0DF1B26;
 IL2CPP_EXTERN_C String_t* _stringLiteral76AD4AEAB8DD84DD3D79886D20A26860A1C9CCE7;
@@ -539,6 +537,7 @@ IL2CPP_EXTERN_C String_t* _stringLiteral83811A6A2F9D3961A0AC9E1848ADA265D1C448FA
 IL2CPP_EXTERN_C String_t* _stringLiteral853680F36373D85E1DB810E0941CC2861B2A1E86;
 IL2CPP_EXTERN_C String_t* _stringLiteral85B1A7D6EF26A0022DF41125B5F42907E75DDEF0;
 IL2CPP_EXTERN_C String_t* _stringLiteral8671D752496AABBB27588B5378E3AFC4A28000CD;
+IL2CPP_EXTERN_C String_t* _stringLiteral89E57BD96FFB84F3693D1512D730DCD8E31F4F14;
 IL2CPP_EXTERN_C String_t* _stringLiteral8A5D904F1DF5EA760BF915456B4B7E1DFE4CD3CE;
 IL2CPP_EXTERN_C String_t* _stringLiteral8AF464F3B1B6ADC51646AC7BB2193F97AC9166A0;
 IL2CPP_EXTERN_C String_t* _stringLiteral8B32CBF4BB79A75C746DC5075CF388E15131F29B;
@@ -570,7 +569,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteralADD7C8BC27416C45E1AB6C9FFE67A8414D88188E
 IL2CPP_EXTERN_C String_t* _stringLiteralAFF5456F6A52E4993512A9FCDF5214D53082418A;
 IL2CPP_EXTERN_C String_t* _stringLiteralB08008E24841EDD1A0E5CFE56534AB987125839D;
 IL2CPP_EXTERN_C String_t* _stringLiteralB224A2EFE789603DFDDB79BA6CD8E1B7A89B708B;
-IL2CPP_EXTERN_C String_t* _stringLiteralB2DD1844A07A98882849E831929D4E7668F8367C;
 IL2CPP_EXTERN_C String_t* _stringLiteralB32DE5DF0848C41BF67C090C3D4C6B3FA265DEF2;
 IL2CPP_EXTERN_C String_t* _stringLiteralB41124E3010DCBB2466C5A903D639201B42544A4;
 IL2CPP_EXTERN_C String_t* _stringLiteralB500E7C787E3487F172965F0C5C97D01527A94A9;
@@ -583,7 +581,9 @@ IL2CPP_EXTERN_C String_t* _stringLiteralBD0FE5BD198E1BBE6BD589443EC547530232F78E
 IL2CPP_EXTERN_C String_t* _stringLiteralC168008B4AFB254EE130EE7356398D05526A907D;
 IL2CPP_EXTERN_C String_t* _stringLiteralC5E4FB608C5B882E7E1D93CCE1F72E7174F0E83F;
 IL2CPP_EXTERN_C String_t* _stringLiteralC663F01033EE1A070A5FF0A59BF698F280A41C62;
+IL2CPP_EXTERN_C String_t* _stringLiteralC667200B6E19E3A3EEEA4954D4B74CD74B51ABBE;
 IL2CPP_EXTERN_C String_t* _stringLiteralC99FED100920181E347EC2B32757DF5D0E328E34;
+IL2CPP_EXTERN_C String_t* _stringLiteralCA3CBF35F9203723CDB534980588C0DBFF84A91B;
 IL2CPP_EXTERN_C String_t* _stringLiteralCAF8804297181FF007CA835529DD4477CFD94A70;
 IL2CPP_EXTERN_C String_t* _stringLiteralCD6987E9D17A8D8D2DFBB58AF2621B259006D018;
 IL2CPP_EXTERN_C String_t* _stringLiteralCEC744C5F54333E7B4E786CDFF798A76EF8DD3E9;
@@ -5720,6 +5720,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SaveData_get_AvailableScore_m17FFFC62
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SaveData_GetEquippedSkill_mE4D03A7DA5F2648AA1D347E11094AE9687C6BDB4 (int32_t ___0_slot, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331 (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameSession_ResetRun_mAFBE233F202228AC0F2E21737746F12FA080B55F (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E (String_t* ___0_sceneName, const RuntimeMethod* method) ;
 inline AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* Component_GetComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m42DA4DEA19EB60D80CBED7413ADEB27FA033C77B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
 {
@@ -6121,7 +6122,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GameSession_CalcClearGold_m2203F2BDCA
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SaveData_AddClearResult_m7130330CBE9131A4D7924ED9AAEB6ABF922A0B4F (int32_t ___0_gold, int32_t ___1_score, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SaveData_AddTodayClearCount_mED8679D3D6BC5235EDE5A4DCB17F7A11E892AF05 (int32_t ___0_stage, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_m918500C1EFB475181349A79989BB79BB36102894 (String_t* ___0_format, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameSession_ResetRun_mAFBE233F202228AC0F2E21737746F12FA080B55F (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Scene_tA1DC762B79745EB5140F054C884855B922318356 SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8 (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Scene_get_name_m3C818DFA663E159274DAD823B780C7616C5E2A8C (Scene_tA1DC762B79745EB5140F054C884855B922318356* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
@@ -9573,7 +9573,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GameSession_CalcClearGold_m2203F2BDCA
 	}
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
-	float V_2 = 0.0f;
+	int32_t V_2 = 0;
+	float V_3 = 0.0f;
+	int32_t V_4 = 0;
 	{
 		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:16>
 		int32_t L_0 = ___0_stage;
@@ -9589,25 +9591,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GameSession_CalcClearGold_m2203F2BDCA
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		int32_t L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
-		int32_t L_7 = ((GameSession_t6C93A96218B360AC6AFFE5E83F30689A335EACD8_StaticFields*)il2cpp_codegen_static_fields_for(GameSession_t6C93A96218B360AC6AFFE5E83F30689A335EACD8_il2cpp_TypeInfo_var))->___deathCount;
-		int32_t L_8;
-		L_8 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(0, ((int32_t)il2cpp_codegen_subtract(L_6, ((int32_t)il2cpp_codegen_multiply(((int32_t)100), L_7)))), NULL);
-		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:19>
-		int32_t L_9 = ___0_stage;
-		il2cpp_codegen_runtime_class_init_inline(SaveData_tD8A7BA38011DB392E3FC7630525E745AED3AAF29_il2cpp_TypeInfo_var);
-		int32_t L_10;
-		L_10 = SaveData_GetTodayClearCount_m67C35C1614F0002415567B0826D53EBB44C37FCE(L_9, NULL);
-		V_1 = L_10;
+		V_1 = L_6;
 		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:20>
-		int32_t L_11 = V_1;
-		float L_12;
-		L_12 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.300000012f), ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_multiply((0.200000003f), ((float)L_11))))), NULL);
-		V_2 = L_12;
-		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:22>
-		float L_13 = V_2;
-		int32_t L_14;
-		L_14 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)il2cpp_codegen_multiply(((float)L_8), L_13)), NULL);
-		return L_14;
+		int32_t L_7 = V_1;
+		int32_t L_8 = ((GameSession_t6C93A96218B360AC6AFFE5E83F30689A335EACD8_StaticFields*)il2cpp_codegen_static_fields_for(GameSession_t6C93A96218B360AC6AFFE5E83F30689A335EACD8_il2cpp_TypeInfo_var))->___deathCount;
+		int32_t L_9;
+		L_9 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(0, ((int32_t)il2cpp_codegen_subtract(L_7, ((int32_t)il2cpp_codegen_multiply(((int32_t)100), L_8)))), NULL);
+		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:23>
+		int32_t L_10 = ___0_stage;
+		il2cpp_codegen_runtime_class_init_inline(SaveData_tD8A7BA38011DB392E3FC7630525E745AED3AAF29_il2cpp_TypeInfo_var);
+		int32_t L_11;
+		L_11 = SaveData_GetTodayClearCount_m67C35C1614F0002415567B0826D53EBB44C37FCE(L_10, NULL);
+		V_2 = L_11;
+		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:24>
+		int32_t L_12 = V_2;
+		float L_13;
+		L_13 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.300000012f), ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_multiply((0.200000003f), ((float)L_12))))), NULL);
+		V_3 = L_13;
+		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:26>
+		float L_14 = V_3;
+		int32_t L_15;
+		L_15 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)il2cpp_codegen_multiply(((float)L_9), L_14)), NULL);
+		V_4 = L_15;
+		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:29>
+		int32_t L_16 = V_1;
+		int32_t L_17;
+		L_17 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)il2cpp_codegen_multiply(((float)L_16), (0.300000012f))), NULL);
+		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:30>
+		int32_t L_18 = V_4;
+		int32_t L_19;
+		L_19 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(L_17, L_18, NULL);
+		return L_19;
 	}
 }
 // Method Definition Index: 72094
@@ -9620,16 +9634,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameSession_ResetRun_mAFBE233F202228AC0F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:27>
+		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:35>
 		il2cpp_codegen_runtime_class_init_inline(GameSession_t6C93A96218B360AC6AFFE5E83F30689A335EACD8_il2cpp_TypeInfo_var);
 		((GameSession_t6C93A96218B360AC6AFFE5E83F30689A335EACD8_StaticFields*)il2cpp_codegen_static_fields_for(GameSession_t6C93A96218B360AC6AFFE5E83F30689A335EACD8_il2cpp_TypeInfo_var))->___deathCount = 0;
-		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:28>
+		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:36>
 		((GameSession_t6C93A96218B360AC6AFFE5E83F30689A335EACD8_StaticFields*)il2cpp_codegen_static_fields_for(GameSession_t6C93A96218B360AC6AFFE5E83F30689A335EACD8_il2cpp_TypeInfo_var))->___hasRespawn = (bool)0;
-		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:29>
+		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:37>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
 		L_0 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		((GameSession_t6C93A96218B360AC6AFFE5E83F30689A335EACD8_StaticFields*)il2cpp_codegen_static_fields_for(GameSession_t6C93A96218B360AC6AFFE5E83F30689A335EACD8_il2cpp_TypeInfo_var))->___respawnPosition = L_0;
-		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:30>
+		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/GameSession.cs:38>
 		return;
 	}
 }
@@ -12930,6 +12944,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneLoader_Load_m752452C16AD94ABCC44011
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameSession_t6C93A96218B360AC6AFFE5E83F30689A335EACD8_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -12937,10 +12952,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneLoader_Load_m752452C16AD94ABCC44011
 		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/SceneLoader.cs:8>
 		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
 		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/SceneLoader.cs:9>
+		il2cpp_codegen_runtime_class_init_inline(GameSession_t6C93A96218B360AC6AFFE5E83F30689A335EACD8_il2cpp_TypeInfo_var);
+		GameSession_ResetRun_mAFBE233F202228AC0F2E21737746F12FA080B55F(NULL);
+		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/SceneLoader.cs:10>
 		String_t* L_0 = ___0_sceneName;
 		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
 		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(L_0, NULL);
-		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/SceneLoader.cs:10>
+		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Core/SceneLoader.cs:11>
 		return;
 	}
 }
@@ -25509,12 +25527,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StageClear_ShowResult_mB04B1839124E57A6C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SaveData_tD8A7BA38011DB392E3FC7630525E745AED3AAF29_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral08B60F3726E07E84C9D26D48CC6A564E32CAA627);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral49C871665FC3A45C8580A526C4F8CB352FE0358A);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2E3631C0D8FF2B7A92B53BF35F2A607019C32582);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4F9F5503A2F2ADAE7076CDBE1AFF90BF1E683369);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6BBBDBD781D6A042000F55F951DA0B10C42CFBDD);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7FDBF58F2ADA1BDE5CD7C425C3BE5F9EEF9CCE64);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB2DD1844A07A98882849E831929D4E7668F8367C);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral89E57BD96FFB84F3693D1512D730DCD8E31F4F14);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC667200B6E19E3A3EEEA4954D4B74CD74B51ABBE);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCA3CBF35F9203723CDB534980588C0DBFF84A91B);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE928CE7F7CDD1A8535A62B87A042004C5E6EDFC4);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -25657,7 +25675,7 @@ IL_003d:
 		String_t* L_33;
 		L_33 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_5), NULL);
 		String_t* L_34;
-		L_34 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral08B60F3726E07E84C9D26D48CC6A564E32CAA627, L_33, _stringLiteral49C871665FC3A45C8580A526C4F8CB352FE0358A, NULL);
+		L_34 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralCA3CBF35F9203723CDB534980588C0DBFF84A91B, L_33, _stringLiteral2E3631C0D8FF2B7A92B53BF35F2A607019C32582, NULL);
 		V_4 = L_34;
 		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Map/StageClear.cs:70>
 		//<source_info:C:/Users/HULIAC/Desktop/Github/Dream_Ver2/Assets/Scripts/Map/StageClear.cs:71>
@@ -25674,7 +25692,7 @@ IL_003d:
 	{
 		String_t* L_37 = V_4;
 		String_t* L_38;
-		L_38 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral6BBBDBD781D6A042000F55F951DA0B10C42CFBDD, L_37, NULL);
+		L_38 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral89E57BD96FFB84F3693D1512D730DCD8E31F4F14, L_37, NULL);
 		G_B11_0 = L_38;
 		G_B11_1 = G_B9_0;
 		goto IL_00f3;
@@ -25686,7 +25704,7 @@ IL_00e0:
 		L_39 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_2), NULL);
 		String_t* L_40 = V_4;
 		String_t* L_41;
-		L_41 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralB2DD1844A07A98882849E831929D4E7668F8367C, L_39, L_40, NULL);
+		L_41 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralC667200B6E19E3A3EEEA4954D4B74CD74B51ABBE, L_39, L_40, NULL);
 		G_B11_0 = L_41;
 		G_B11_1 = G_B10_0;
 	}

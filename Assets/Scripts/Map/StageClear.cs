@@ -66,10 +66,10 @@ public class StageClear : MonoBehaviour
         lastGold = gold;
         Debug.Log($"저장됨 : 클리어 {SaveData.ClearCount}회, 골드 {SaveData.Gold}, 누적 점수 {SaveData.TotalScore}, 오늘 {todayCount + 1}번째");
 
-        string total = "  (누적 " + SaveData.TotalScore + " / 500)";
+        string total = " (누적 " + SaveData.TotalScore + "/500)";
         scoreText.text = scoreGiven
-            ? "클리어 점수 : " + score + total
-            : "클리어 점수 : 0 (오늘 점수 한도 도달)" + total;
+            ? "점수 +" + score + total
+            : "점수 +0 · 오늘 한도 도달" + total;
         goldText.text = "획득 골드 : " + gold;
         deathText.text = "죽은 횟수 : " + GameSession.deathCount;
         SoundManager.Play(clearSound);
