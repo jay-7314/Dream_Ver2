@@ -98,18 +98,25 @@ public class DialogueUI : MonoBehaviour
         }
 
         string playerKey = CharacterApplier.Current != null ? CharacterApplier.Current.name : "Aren";
-        string playerName = CharacterApplier.Current != null ? CharacterApplier.Current.displayName : leftName;
+        string playerName = LocTr.Of(CharacterApplier.Current != null ? CharacterApplier.Current.displayName : leftName);
+        string npcDisplay = LocTr.Of(npcName);
 
         List<DialogueLine> list = new List<DialogueLine>();
+        int number = 0;
         foreach (DialogueEntry e in table.entries)
         {
             if (e.dialogueId != dialogueId) continue;
+
+            // 번역 열쇠용 번호 : 캐릭터 걸러내기 전에 센다
+            number++;
             if (e.character != "" && e.character != "all" && e.character != playerKey) continue;
 
             DialogueLine line = new DialogueLine();
             line.side = e.side;
-            line.speaker = e.speaker.Replace("{player}", playerName).Replace("{npc}", npcName);
-            line.text = e.text.Replace("{player}", playerName).Replace("{npc}", npcName);
+            string speaker = LocTr.Of(e.speaker);
+            string body = LocTr.Of(e.text, "dlg." + dialogueId + "." + number);
+            line.speaker = speaker.Replace("{player}", playerName).Replace("{npc}", npcDisplay);
+            line.text = body.Replace("{player}", playerName).Replace("{npc}", npcDisplay);
             list.Add(line);
         }
 
@@ -152,7 +159,7 @@ public class DialogueUI : MonoBehaviour
         portraitLeft.color = line.side == Side.Left ? Color.white : dim;
         portraitRight.color = line.side == Side.Right ? Color.white : dim;
 
-        string defaultName = line.side == Side.Left ? leftName : rightName;
+        string defaultName = LocTr.Of(line.side == Side.Left ? leftName : rightName);
         nameText.text = string.IsNullOrEmpty(line.speaker) ? defaultName : line.speaker;
     }
 }
